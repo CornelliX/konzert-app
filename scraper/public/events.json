@@ -52,23 +52,11 @@
     "addedAt": "2026-11-01"
   },
   {
-    "id": 967850024,
-    "title": "THE HAND CUTS - GÜNTHER AND THE JAUCHS - BLUTCYPHER",
-    "date": "2026-11-28",
-    "time": "18:00",
-    "type": "konzert",
-    "locationId": 7,
-    "source": "monarch",
-    "ticketUrl": "https://vvk.link/xxpjx",
-    "spotifyUrl": "",
-    "addedAt": "2026-11-18"
-  },
-  {
     "id": 15045955,
     "title": "The Luxorium – Grand Varieté",
     "date": "2026-11-28",
     "time": "18:00",
-    "type": "konzert",
+    "type": "sonstige",
     "locationId": 42,
     "source": "theater-im-delphi",
     "ticketUrl": "https://theater-im-delphi.de/programm/",
@@ -86,7 +74,12 @@
     "ticketUrl": "https://www.so36.com/produkte/98298-tickets-bloody-hawk-so36-berlin-am-28-11-2026",
     "spotifyUrl": "",
     "source": "so36",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Hip Hop",
+      "text": "Musiker*in aus Xanthi (Griechenland).",
+      "wiki": ""
+    }
   },
   {
     "id": 825893680,
@@ -99,7 +92,12 @@
     "ticketUrl": "https://loveyourartist.com/de/profiles/privatclub-3ZRNPW/events/der-elegante-rest-alles-berlin-K1TBNB",
     "spotifyUrl": "",
     "source": "privatclub",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 2141124726,
@@ -112,7 +110,12 @@
     "ticketUrl": "https://www.uber-eats-music-hall.de/events/detail/schrotthagen/2026-11-28-1900",
     "spotifyUrl": "",
     "source": "ubereatsmusichall",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Melodic Techno · Techno",
+      "text": "",
+      "wiki": ""
+    }
   },
   {
     "id": 1738269480,
@@ -125,7 +128,12 @@
     "ticketUrl": "https://badehaus-berlin.com/events/skyline-green-2/",
     "spotifyUrl": "",
     "source": "badehaus",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Nürnberg (Deutschland), gegründet 2015.",
+      "wiki": ""
+    }
   },
   {
     "id": 1362685066,
@@ -138,7 +146,12 @@
     "ticketUrl": "https://plattenbau.stager.co/shop/default",
     "spotifyUrl": "",
     "source": "neue-zukunft",
-    "addedAt": "2026-11-18"
+    "addedAt": "2026-11-18",
+    "bandInfo": {
+      "genre": "Noise Rock · Post-Punk",
+      "text": "Band aus Berlin (Deutschland), gegründet 2011.",
+      "wiki": ""
+    }
   },
   {
     "id": 1196332138,
@@ -190,7 +203,12 @@
     "ticketUrl": "https://tickets.loft.de/event/muff-potter-rant4o",
     "spotifyUrl": "",
     "source": "festsaal",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Punk · Punk Rock",
+      "text": "Muff Potter ist eine deutsche Band aus Rheine bzw. Münster, die 1993 gegründet wurde. Am 12. Dezember 2009 löste die Band sich nach einer Abschiedstournee auf, ist jedoch seit dem 25. August 2018 wieder öffentlich aktiv.",
+      "wiki": "https://de.wikipedia.org/wiki/Muff_Potter"
+    }
   },
   {
     "id": 1705135842,
@@ -203,20 +221,25 @@
     "ticketUrl": "https://horns-erben.de/event/paula-paula-indiepop-2/",
     "spotifyUrl": "",
     "source": "hornserben",
-    "addedAt": "2026-11-07"
+    "addedAt": "2026-11-07",
+    "bandInfo": {
+      "genre": "Indie Pop",
+      "text": "Band aus Deutschland, gegründet 2022.",
+      "wiki": ""
+    }
   },
   {
-    "id": 1424571216,
-    "title": "WILDE HERZEN",
+    "id": 785994113,
+    "title": "WILDE HERZEN DIE INDIE POP PARTY MIT DEUTSCHEN TEXTEN",
     "date": "2026-11-28",
     "time": "20:00",
     "locationId": 1,
-    "type": "konzert",
+    "type": "party",
     "description": "",
     "ticketUrl": "https://www.lido-berlin.de/events/2026-11-28-wilde-herzen",
     "spotifyUrl": "",
     "source": "lido",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-28"
   },
   {
     "id": 747506592,
@@ -229,7 +252,12 @@
     "ticketUrl": "https://www.taeubchenthal.com/programm/terror-leipzig-2026",
     "spotifyUrl": "",
     "source": "taeubchenthal",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Hardcore Punk · Beatdown Hardcore · Tough Guy Hardcore",
+      "text": "Terror ist eine 2002 gegründete, US-amerikanische Band aus Los Angeles, die Hardcore mit Metal-Einflüssen verbindet.",
+      "wiki": "https://de.wikipedia.org/wiki/Terror_(Band)"
+    }
   },
   {
     "id": 127983021,
@@ -242,7 +270,12 @@
     "ticketUrl": "https://spirittickets.de/produkt/perkele-theater-tour-2026-leipzig/",
     "spotifyUrl": "",
     "source": "felsenkeller",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Punk",
+      "text": "Perkele ist eine Punk- und Oi!-Band aus Göteborg, die sich 1993 dort gründete. Perkele ist ein in wenig gehobenen Kreisen gebräuchlicher finnischer Fluch.",
+      "wiki": "https://de.wikipedia.org/wiki/Perkele_(Band)"
+    }
   },
   {
     "id": 1215742851,
@@ -255,7 +288,12 @@
     "ticketUrl": "https://felsenkeller.ticket.io/s4XLxZqJ/",
     "spotifyUrl": "",
     "source": "felsenkeller",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Metalcore · Post-Hardcore",
+      "text": "Band aus Deutschland, gegründet 2012.",
+      "wiki": ""
+    }
   },
   {
     "id": 631251134,
@@ -294,7 +332,12 @@
     "ticketUrl": "https://www.urbanspree.com/program/concerts/banda-entopica-urban-spree-berlin.html",
     "spotifyUrl": "",
     "source": "urbanspree",
-    "addedAt": "2026-11-21"
+    "addedAt": "2026-11-21",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Griechenland.",
+      "wiki": ""
+    }
   },
   {
     "id": 1533325692,
@@ -320,7 +363,12 @@
     "ticketUrl": "https://www.tempodrom.de/event/helge_schneider_2026-11-28_20/",
     "spotifyUrl": "",
     "source": "tempodrom",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Comedy · Jazz · Kabarett",
+      "text": "Helge Schneider ist ein deutscher Musiker, Komiker, Kabarettist, Schriftsteller, Film- und Theaterregisseur und Schauspieler.",
+      "wiki": "https://de.wikipedia.org/wiki/Helge_Schneider"
+    }
   },
   {
     "id": 402982523,
@@ -333,7 +381,12 @@
     "ticketUrl": "https://www.tempodrom.de/event/oliver_polak_2026-11-28_20/",
     "spotifyUrl": "",
     "source": "tempodrom",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Oliver Isaak Polak ist ein deutscher Komiker, Autor, Podcaster und Fernsehmoderator.",
+      "wiki": "https://de.wikipedia.org/wiki/Oliver_Polak"
+    }
   },
   {
     "id": 1123762902,
@@ -385,7 +438,12 @@
     "ticketUrl": "https://fatoni.shop/product/85804/",
     "spotifyUrl": "",
     "source": "columbiahalle",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Hip Hop",
+      "text": "Fatoni ist ein deutscher Rapper und Schauspieler.",
+      "wiki": "https://de.wikipedia.org/wiki/Fatoni"
+    }
   },
   {
     "id": 295024558,
@@ -410,7 +468,12 @@
     "ticketUrl": "https://larkberlin.com/event/ciao-lucifer/",
     "spotifyUrl": "",
     "source": "lark",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus den Niederlanden.",
+      "wiki": ""
+    }
   },
   {
     "id": 709388024,
@@ -501,7 +564,12 @@
     "ticketUrl": "https://www.tixforgigs.com/de-de/Event/72442",
     "spotifyUrl": "",
     "source": "moritzbastei",
-    "addedAt": "2026-10-25"
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "",
+      "text": "Oskar Haag ist ein österreichischer Singer-Songwriter und Schauspieler.",
+      "wiki": "https://de.wikipedia.org/wiki/Oskar_Haag"
+    }
   },
   {
     "id": 994313134,
@@ -527,7 +595,12 @@
     "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#cel-ray",
     "spotifyUrl": "",
     "source": "nbl",
-    "addedAt": "2026-10-25"
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus den USA.",
+      "wiki": ""
+    }
   },
   {
     "id": 818869793,
@@ -543,19 +616,6 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 1800531529,
-    "title": "berq",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "locationId": 54,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/berq-max-schmeling-halle-2026-11-28",
-    "spotifyUrl": "",
-    "source": "max-schmeling-halle",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 654070612,
     "title": "Filow",
     "date": "2026-11-28",
@@ -566,7 +626,12 @@
     "ticketUrl": "https://filow.shop/products/tour-2026-28-11-2026-potsdam",
     "spotifyUrl": "",
     "source": "waschhaus",
-    "addedAt": "2026-11-06"
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "",
+      "text": "Filow ist ein deutscher Webvideoproduzent und Rapper.",
+      "wiki": "https://de.wikipedia.org/wiki/Filow"
+    }
   },
   {
     "id": 1459913765,
@@ -580,6 +645,24 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 1800531529,
+    "title": "berq",
+    "date": "2026-11-28",
+    "time": "20:00",
+    "locationId": 54,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/berq-max-schmeling-halle-2026-11-28",
+    "spotifyUrl": "",
+    "source": "max-schmeling-halle",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "",
+      "text": "Berq ist ein deutscher Popsänger aus Hamburg.",
+      "wiki": "https://de.wikipedia.org/wiki/Berq"
+    }
   },
   {
     "id": 1038888214,
@@ -631,7 +714,12 @@
     "ticketUrl": "https://www.wildatheartberlin.de/concerts.php",
     "spotifyUrl": "",
     "source": "wildatheart",
-    "addedAt": "2026-11-01"
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Cowpunk",
+      "text": "The Waltons sind eine „Cow-Punk“-Band aus Berlin.",
+      "wiki": "https://de.wikipedia.org/wiki/The_Waltons"
+    }
   },
   {
     "id": 762678979,
@@ -670,7 +758,12 @@
     "ticketUrl": "https://www.supamolly.de/index.php?programm=202611282130",
     "spotifyUrl": "",
     "source": "supamolly",
-    "addedAt": "2026-10-25"
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Großbritannien.",
+      "wiki": ""
+    }
   },
   {
     "id": 437472447,
@@ -820,7 +913,7 @@
     "date": "2026-11-28",
     "time": "23:00",
     "locationId": 20,
-    "type": "party",
+    "type": "konzert",
     "description": "",
     "ticketUrl": "https://www.ilseserika.de/termine-65/pop-sicle-pop-music-all-night-long-w-max-kinski-karl-blau-11.html",
     "spotifyUrl": "",
@@ -942,14 +1035,19 @@
     "ticketUrl": "https://frannz.eu/",
     "spotifyUrl": "",
     "source": "frannz",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Euro-Disco",
+      "text": "Fancy ist ein deutscher Musiker, Sänger und Musikproduzent. In den 1980er Jahren hatte er internationalen Erfolg mit verschiedenen Euro-Disco-Hits.",
+      "wiki": "https://de.wikipedia.org/wiki/Fancy_(S%C3%A4nger)"
+    }
   },
   {
     "id": 2062163388,
     "title": "The Luxorium – Grand Varieté",
     "date": "2026-11-29",
     "time": "18:00",
-    "type": "konzert",
+    "type": "sonstige",
     "locationId": 42,
     "source": "theater-im-delphi",
     "ticketUrl": "https://theater-im-delphi.de/programm/",
@@ -967,7 +1065,12 @@
     "ticketUrl": "http://www.conne-island.de/termin/nr7502.html",
     "spotifyUrl": "",
     "source": "conne-island",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Instrumental · Post-Rock · Post-Metal",
+      "text": "Lost in Kyiv ist eine französische Post-Rock-Band, die im Jahr 2007 gegründet wurde und nach mehreren Besetzungswechseln nunmehr seit 2011 in der aktuellen Formation auftritt.",
+      "wiki": "https://de.wikipedia.org/wiki/Lost_in_Kyiv"
+    }
   },
   {
     "id": 9116831,
@@ -980,7 +1083,12 @@
     "ticketUrl": "https://www.gretchen-club.de/detail.php?id=3547",
     "spotifyUrl": "",
     "source": "gretchen",
-    "addedAt": "2026-10-25"
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "Bedroom Pop · Hyperpop",
+      "text": "Musiker*in aus Toronto (den USA).",
+      "wiki": ""
+    }
   },
   {
     "id": 1333436406,
@@ -993,7 +1101,12 @@
     "ticketUrl": "https://www.tempodrom.de/event/helge_schneider_2026-11-29_19/",
     "spotifyUrl": "",
     "source": "tempodrom",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Comedy · Jazz · Kabarett",
+      "text": "Helge Schneider ist ein deutscher Musiker, Komiker, Kabarettist, Schriftsteller, Film- und Theaterregisseur und Schauspieler.",
+      "wiki": "https://de.wikipedia.org/wiki/Helge_Schneider"
+    }
   },
   {
     "id": 2048965763,
@@ -1019,7 +1132,12 @@
     "ticketUrl": "https://badehaus.tickettoaster.de/produkte/537-tickets-paula-paula-zusatzshow-badehaus-berlin-am-29-11-2026",
     "spotifyUrl": "",
     "source": "badehaus",
-    "addedAt": "2026-09-09"
+    "addedAt": "2026-09-09",
+    "bandInfo": {
+      "genre": "Indie Pop",
+      "text": "Band aus Deutschland, gegründet 2022.",
+      "wiki": ""
+    }
   },
   {
     "id": 49041825,
@@ -1045,20 +1163,12 @@
     "ticketUrl": "https://shotgun.live/en/events/las-eras-neue-zukunft",
     "spotifyUrl": "",
     "source": "neue-zukunft",
-    "addedAt": "2026-10-07"
-  },
-  {
-    "id": 118703637,
-    "title": "Kehlani",
-    "date": "2026-11-29",
-    "time": "19:00",
-    "locationId": 55,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.velodrom.de/events/event/kehlani-velodrom-2026-11-29",
-    "spotifyUrl": "",
-    "source": "velodrom",
-    "addedAt": "2026-11-01"
+    "addedAt": "2026-10-07",
+    "bandInfo": {
+      "genre": "Coldwave · Dark Wave · Post-Punk",
+      "text": "Band aus Lanús (Argentinien), gegründet 2019.",
+      "wiki": ""
+    }
   },
   {
     "id": 424917923,
@@ -1072,6 +1182,24 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 118703637,
+    "title": "Kehlani",
+    "date": "2026-11-29",
+    "time": "19:00",
+    "locationId": 55,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.velodrom.de/events/event/kehlani-velodrom-2026-11-29",
+    "spotifyUrl": "",
+    "source": "velodrom",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Hip Hop · Neo Soul · Pop",
+      "text": "Kehlani ist eine US-amerikanische R&B-Sängerin und Songwriterin.",
+      "wiki": "https://de.wikipedia.org/wiki/Kehlani"
+    }
   },
   {
     "id": 614286040,
@@ -1135,7 +1263,12 @@
     "ticketUrl": "https://www.berghain.berlin/de/event/81256/",
     "spotifyUrl": "",
     "source": "kantine",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Irland.",
+      "wiki": ""
+    }
   },
   {
     "id": 1671478202,
@@ -1148,7 +1281,12 @@
     "ticketUrl": "https://mikropol-berlin.de/event/2026-11-29-matthew-and-the-atlas/",
     "spotifyUrl": "",
     "source": "mikropol",
-    "addedAt": "2026-10-07"
+    "addedAt": "2026-10-07",
+    "bandInfo": {
+      "genre": "Alternative Folk · Contemporary Folk · Folk",
+      "text": "Band aus Großbritannien.",
+      "wiki": ""
+    }
   },
   {
     "id": 1897297009,
@@ -1174,7 +1312,12 @@
     "ticketUrl": "https://huxleysneuewelt.de/event/2026-11-29-kodaline",
     "spotifyUrl": "",
     "source": "huxleys",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Alternative Rock · Folk Rock · Indie Rock",
+      "text": "Kodaline ist eine irische Alternative-Rock-Band aus Dublin.",
+      "wiki": "https://de.wikipedia.org/wiki/Kodaline"
+    }
   },
   {
     "id": 1088739655,
@@ -1187,7 +1330,12 @@
     "ticketUrl": "https://www.columbiahalle.berlin/veranstaltungen.html",
     "spotifyUrl": "",
     "source": "columbiahalle",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Filow ist ein deutscher Webvideoproduzent und Rapper.",
+      "wiki": "https://de.wikipedia.org/wiki/Filow"
+    }
   },
   {
     "id": 848970850,
@@ -1255,19 +1403,6 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 401954006,
-    "title": "Ikkimel",
-    "date": "2026-11-29",
-    "time": "20:00",
-    "locationId": 54,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/ikkimel-max-schmeling-halle-2026-11-29",
-    "spotifyUrl": "",
-    "source": "max-schmeling-halle",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 905268865,
     "title": "Streichelt",
     "date": "2026-11-29",
@@ -1294,6 +1429,24 @@
     "addedAt": "2026-11-20"
   },
   {
+    "id": 401954006,
+    "title": "Ikkimel",
+    "date": "2026-11-29",
+    "time": "20:00",
+    "locationId": 54,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/ikkimel-max-schmeling-halle-2026-11-29",
+    "spotifyUrl": "",
+    "source": "max-schmeling-halle",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Hip Hop · Pop Rap",
+      "text": "Ikkimel ist eine feministische deutsche Rapperin. Sie startete ihre Karriere 2022 und erreichte mit ihrem zweiten Album 2026 den ersten Platz der Charts in Deutschland und Österreich.",
+      "wiki": "https://de.wikipedia.org/wiki/Ikkimel"
+    }
+  },
+  {
     "id": 747946139,
     "title": "Strongboi",
     "date": "2026-11-29",
@@ -1304,7 +1457,12 @@
     "ticketUrl": "https://columbia-theater.de/event/20261129-strongboi/",
     "spotifyUrl": "",
     "source": "columbiatheater",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Bedroom Pop · Chillwave",
+      "text": "Band aus Berlin, gegründet 2019.",
+      "wiki": ""
+    }
   },
   {
     "id": 2084343584,
@@ -1356,7 +1514,12 @@
     "ticketUrl": "https://vvk.link/w3b6z",
     "spotifyUrl": "",
     "source": "badehaus",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Köln (Deutschland), gegründet 2017.",
+      "wiki": ""
+    }
   },
   {
     "id": 459392355,
@@ -1369,7 +1532,12 @@
     "ticketUrl": "https://dice.fm/event/l8k3yx-lost-in-kyiv-30th-nov-neue-zukunft-berlin-tickets?lng=de",
     "spotifyUrl": "",
     "source": "neue-zukunft",
-    "addedAt": "2026-10-07"
+    "addedAt": "2026-10-07",
+    "bandInfo": {
+      "genre": "Instrumental · Post-Rock · Post-Metal",
+      "text": "Lost in Kyiv ist eine französische Post-Rock-Band, die im Jahr 2007 gegründet wurde und nach mehreren Besetzungswechseln nunmehr seit 2011 in der aktuellen Formation auftritt.",
+      "wiki": "https://de.wikipedia.org/wiki/Lost_in_Kyiv"
+    }
   },
   {
     "id": 562185893,
@@ -1395,7 +1563,12 @@
     "ticketUrl": "https://www.gretchen-club.de/detail.php?id=3453",
     "spotifyUrl": "",
     "source": "gretchen",
-    "addedAt": "2026-10-25"
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "Contemporary Jazz · Electronic · Funk",
+      "text": "Band aus der Schweiz.",
+      "wiki": ""
+    }
   },
   {
     "id": 319548275,
@@ -1460,7 +1633,12 @@
     "ticketUrl": "https://www.so36.com/produkte/93894-tickets-kid-kapichi-so36-berlin-am-30-11-2026",
     "spotifyUrl": "",
     "source": "so36",
-    "addedAt": "2026-11-01"
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Punk Rock · Rock",
+      "text": "Kid Kapichi ist eine englische Rockband aus Hastings.",
+      "wiki": "https://de.wikipedia.org/wiki/Kid_Kapichi"
+    }
   },
   {
     "id": 747548122,
@@ -1473,7 +1651,12 @@
     "ticketUrl": "https://tickets.loft.de/event/bosse-w2jiax",
     "spotifyUrl": "",
     "source": "festsaal",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Axel Bosse, auch genannt Aki Bosse, ist ein deutscher Popmusiker.",
+      "wiki": "https://de.wikipedia.org/wiki/Bosse_(Musiker)"
+    }
   },
   {
     "id": 1119308401,
@@ -1486,7 +1669,12 @@
     "ticketUrl": "https://www.taeubchenthal.com/programm/ooes-leipzig-2026",
     "spotifyUrl": "",
     "source": "taeubchenthal",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Indie Pop · Electronic",
+      "text": "Musiker*in aus Dzerzhinsk (Russland).",
+      "wiki": ""
+    }
   },
   {
     "id": 1596454733,
@@ -1499,7 +1687,12 @@
     "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/95494-tickets-shaking-hand-post-rock-uk-schokoladen-berlin-am-30-11-2026",
     "spotifyUrl": "",
     "source": "schokoladen",
-    "addedAt": "2026-11-18"
+    "addedAt": "2026-11-18",
+    "bandInfo": {
+      "genre": "Indie Rock · Post-Rock",
+      "text": "Band aus Manchester (Großbritannien), gegründet 2024.",
+      "wiki": ""
+    }
   },
   {
     "id": 1682806312,
@@ -1512,7 +1705,12 @@
     "ticketUrl": "https://www.berghain.berlin/de/event/82556/",
     "spotifyUrl": "",
     "source": "kantine",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Vaxholm municipality (Schweden).",
+      "wiki": ""
+    }
   },
   {
     "id": 1435576692,
@@ -1550,7 +1748,12 @@
     "source": "hole44",
     "ticketUrl": "https://hole-berlin.de/event/2026-11-30-the-sheepdogs/",
     "spotifyUrl": "",
-    "addedAt": "2026-11-01"
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Blues Rock · Rock · Southern Rock",
+      "text": "Die Sheepdogs sind eine kanadische Rockband aus Saskatoon. Mit dem Album Learn & Burn schafften sie 2011 den Durchbruch.",
+      "wiki": "https://de.wikipedia.org/wiki/The_Sheepdogs"
+    }
   },
   {
     "id": 1348844784,
@@ -1575,7 +1778,12 @@
     "ticketUrl": "https://t.rausgegangen.de/tickets/dyse-2",
     "spotifyUrl": "",
     "source": "waschhaus",
-    "addedAt": "2026-11-06"
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Alternative Rock · Noise Rock",
+      "text": "Dÿse ist ein deutsches Noise-Rock-Duo.",
+      "wiki": "https://de.wikipedia.org/wiki/D%C3%BFse"
+    }
   },
   {
     "id": 1801957389,
@@ -1588,7 +1796,12 @@
     "ticketUrl": "https://cassiopeia-berlin.de/event/c-o-f-f-i-n-111630233",
     "spotifyUrl": "",
     "source": "cassiopeia",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Punk · Skate Punk",
+      "text": "Band aus Sydney (Australien), gegründet 2005.",
+      "wiki": ""
+    }
   },
   {
     "id": 563688363,
@@ -1613,7 +1826,12 @@
     "source": "metropol",
     "ticketUrl": "https://metropol-berlin.de/event/2026-11-30-elmiene",
     "spotifyUrl": "",
-    "addedAt": "2026-10-28"
+    "addedAt": "2026-10-28",
+    "bandInfo": {
+      "genre": "R&b",
+      "text": "Musiker*in aus Großbritannien.",
+      "wiki": ""
+    }
   },
   {
     "id": 1571628941,
@@ -1665,7 +1883,12 @@
     "ticketUrl": "http://www.conne-island.de/termin/nr7548.html",
     "spotifyUrl": "",
     "source": "conne-island",
-    "addedAt": "2026-11-01"
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Dark Wave · Rock",
+      "text": "Band aus Mexiko.",
+      "wiki": ""
+    }
   },
   {
     "id": 1429551734,
@@ -1678,7 +1901,12 @@
     "ticketUrl": "https://www.eventim.de/noapp/event/mt-jones-joy-ukeu-tour-2026-privatclub-21650410/?affiliate=SZ3&utm_campaign=SzeneTickets+GmbH&utm_source=SZ3&utm_medium=dp",
     "spotifyUrl": "",
     "source": "privatclub",
-    "addedAt": "2026-11-01"
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Großbritannien.",
+      "wiki": ""
+    }
   },
   {
     "id": 105447422,
@@ -1717,7 +1945,12 @@
     "ticketUrl": "https://www.gretchen-club.de/detail.php?id=3581",
     "spotifyUrl": "",
     "source": "gretchen",
-    "addedAt": "2026-10-25"
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Japan.",
+      "wiki": ""
+    }
   },
   {
     "id": 1666127788,
@@ -1756,7 +1989,12 @@
     "ticketUrl": "https://www.eventim.de/noapp/event/endless-wellness-festsaal-kreuzberg-21681661/?affiliate=SZ3&utm_campaign=SzeneTickets+GmbH&utm_source=SZ3&utm_medium=dp",
     "spotifyUrl": "",
     "source": "festsaal",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Österreich.",
+      "wiki": ""
+    }
   },
   {
     "id": 270217521,
@@ -1769,7 +2007,12 @@
     "ticketUrl": "https://www.taeubchenthal.com/programm/nie-und-nimmer-leipzig-2026",
     "spotifyUrl": "",
     "source": "taeubchenthal",
-    "addedAt": "2026-11-04"
+    "addedAt": "2026-11-04",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Berlin (Deutschland), gegründet 2014.",
+      "wiki": ""
+    }
   },
   {
     "id": 845413070,
@@ -1782,7 +2025,12 @@
     "ticketUrl": "https://landstreicher-konzerte.de/konzerte/filow-l-26",
     "spotifyUrl": "",
     "source": "felsenkeller",
-    "addedAt": "2026-08-28"
+    "addedAt": "2026-08-28",
+    "bandInfo": {
+      "genre": "",
+      "text": "Filow ist ein deutscher Webvideoproduzent und Rapper.",
+      "wiki": "https://de.wikipedia.org/wiki/Filow"
+    }
   },
   {
     "id": 233997396,
@@ -1795,7 +2043,12 @@
     "ticketUrl": "https://felsenkeller.ticket.io/UxBqX0E0/",
     "spotifyUrl": "",
     "source": "felsenkeller",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Metalcore · Industrial Metal · Progressive Metalcore",
+      "text": "Band aus Hamburg (Deutschland), gegründet 2018.",
+      "wiki": ""
+    }
   },
   {
     "id": 134490941,
@@ -1808,7 +2061,12 @@
     "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/104043-tickets-lsd-liebe-statt-drogen-schokoladen-berlin-am-01-12-2026",
     "spotifyUrl": "",
     "source": "schokoladen",
-    "addedAt": "2026-11-28"
+    "addedAt": "2026-11-28",
+    "bandInfo": {
+      "genre": "",
+      "text": "LSD ist eine internationale Supergroup bestehend aus dem englischen Musiker Labrinth, der australischen Sängerin Sia und dem US-amerikanischen DJ und Musikproduzenten Diplo.",
+      "wiki": "https://de.wikipedia.org/wiki/LSD_(Musikgruppe)"
+    }
   },
   {
     "id": 543009237,
@@ -1834,7 +2092,12 @@
     "ticketUrl": "https://binuu.de/de/events/ow1498bb1d41luf",
     "spotifyUrl": "",
     "source": "binuu",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Indie Rock · Alternative Rock · Dance-Rock",
+      "text": "EMF ist eine britische Rock- und Pop-Band aus dem Forest of Dean District, Gloucestershire.",
+      "wiki": "https://de.wikipedia.org/wiki/EMF_(Band)"
+    }
   },
   {
     "id": 1864494952,
@@ -1847,7 +2110,12 @@
     "ticketUrl": "https://mikropol-berlin.de/event/2026-12-01-sace6/",
     "spotifyUrl": "",
     "source": "mikropol",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Alternative Metal · Djent · Electronic",
+      "text": "Band aus den USA.",
+      "wiki": ""
+    }
   },
   {
     "id": 1646325254,
@@ -1860,7 +2128,12 @@
     "ticketUrl": "https://frannz.eu/",
     "spotifyUrl": "",
     "source": "frannz",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Alternative Rock · Indie Rock",
+      "text": "Band aus Brooklyn (den USA), gegründet 2010.",
+      "wiki": ""
+    }
   },
   {
     "id": 1499969625,
@@ -1873,7 +2146,12 @@
     "ticketUrl": "https://www.kesselhaus.net/de/calendar/-OvUK6yHKmdySagCMyB6",
     "spotifyUrl": "",
     "source": "kesselhaus",
-    "addedAt": "2026-11-25"
+    "addedAt": "2026-11-25",
+    "bandInfo": {
+      "genre": "Indie Pop · Indie Rock · Pop",
+      "text": "Musiker*in aus Bournemouth (Großbritannien).",
+      "wiki": ""
+    }
   },
   {
     "id": 792295540,
@@ -1885,7 +2163,12 @@
     "source": "hole44",
     "ticketUrl": "https://hole-berlin.de/event/2026-12-01-mnek/",
     "spotifyUrl": "",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Dance · Electropop",
+      "text": "MNEK, richtiger Name Uzoechi Osisioma Emenike, ist ein englischer Songwriter und Produzent.",
+      "wiki": "https://de.wikipedia.org/wiki/MNEK"
+    }
   },
   {
     "id": 266376127,
@@ -1924,7 +2207,12 @@
     "ticketUrl": "https://cassiopeia-berlin.de/event/cold-years-111676616",
     "spotifyUrl": "",
     "source": "cassiopeia",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Großbritannien.",
+      "wiki": ""
+    }
   },
   {
     "id": 1971831988,
@@ -1989,7 +2277,12 @@
     "ticketUrl": "https://www.ticketmaster.de/event/8lanco-something-brighter-tour-tickets/380632649",
     "spotifyUrl": "",
     "source": "privatclub",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Hip Hop · Pop Rap",
+      "text": "Musiker*in aus Norway (Norwegen).",
+      "wiki": ""
+    }
   },
   {
     "id": 1369249134,
@@ -2002,7 +2295,12 @@
     "ticketUrl": "https://www.urbanspree.com/program/concerts/spk-alvar-urban-spree,-berlin.html",
     "spotifyUrl": "",
     "source": "urbanspree",
-    "addedAt": "2026-11-21"
+    "addedAt": "2026-11-21",
+    "bandInfo": {
+      "genre": "Industrial · Noise · Ritual Ambient",
+      "text": "SPK waren eine einflussreiche australische Industrial-Band.",
+      "wiki": "https://de.wikipedia.org/wiki/SPK_(Band)"
+    }
   },
   {
     "id": 345610106,
@@ -2015,7 +2313,12 @@
     "ticketUrl": "https://www.eventim.de/noapp/event/ledbyher-midwinter-tour-badehaus-raw-gelaende-eingang-simon-dach-str--22236314/?affiliate=SZ3&utm_campaign=SzeneTickets+GmbH&utm_source=SZ3&utm_medium=dp",
     "spotifyUrl": "",
     "source": "badehaus",
-    "addedAt": "2026-10-21"
+    "addedAt": "2026-10-21",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Großbritannien.",
+      "wiki": ""
+    }
   },
   {
     "id": 1911640528,
@@ -2041,7 +2344,12 @@
     "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#shaking-hand-sync-madres",
     "spotifyUrl": "",
     "source": "nbl",
-    "addedAt": "2026-11-18"
+    "addedAt": "2026-11-18",
+    "bandInfo": {
+      "genre": "Indie Rock · Post-Rock",
+      "text": "Band aus Manchester (Großbritannien), gegründet 2024.",
+      "wiki": ""
+    }
   },
   {
     "id": 1880177329,
@@ -2067,7 +2375,12 @@
     "ticketUrl": "https://landstreicher-konzerte.de/konzerte/endless-wellness-l-26",
     "spotifyUrl": "",
     "source": "werk2",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Österreich.",
+      "wiki": ""
+    }
   },
   {
     "id": 770177075,
@@ -2080,7 +2393,12 @@
     "ticketUrl": "https://www.lido-berlin.de/events/2026-12-02-wednesday-13-1",
     "spotifyUrl": "",
     "source": "lido",
-    "addedAt": "2026-11-06"
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Horror Punk · Glam Metal",
+      "text": "Wednesday 13 ist eine US-amerikanische Horrorpunk-Band, die 2004 gegründet wurde. Benannt wurde sie nach dem Pseudonym des Sängers und Gitarristen Wednesday 13.",
+      "wiki": "https://de.wikipedia.org/wiki/Wednesday_13_(Band)"
+    }
   },
   {
     "id": 1795892204,
@@ -2132,7 +2450,12 @@
     "ticketUrl": "https://www.astra-berlin.de/events/2026-12-02-selig",
     "spotifyUrl": "",
     "source": "astra",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Rock",
+      "text": "Selig ist eine Hamburger Rockband, die Mitte der 1990er Jahre erfolgreich war und sich nach zehnjähriger Trennung 2008 wiedervereinigte. Mit dem Reunion-Album Und endlich unendlich erlangte sie erstmals Goldstatus.",
+      "wiki": "https://de.wikipedia.org/wiki/Selig_(Band)"
+    }
   },
   {
     "id": 1393346423,
@@ -2171,7 +2494,12 @@
     "ticketUrl": "https://www.berghain.berlin/de/event/81794/",
     "spotifyUrl": "",
     "source": "kantine",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "",
+      "text": "Oskar Haag ist ein österreichischer Singer-Songwriter und Schauspieler.",
+      "wiki": "https://de.wikipedia.org/wiki/Oskar_Haag"
+    }
   },
   {
     "id": 1352104029,
@@ -2184,7 +2512,12 @@
     "ticketUrl": "https://www.tempodrom.de/event/sarah_brightman_2026-12-02_20/",
     "spotifyUrl": "",
     "source": "tempodrom",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Classical Crossover · Christmas Music · Classical",
+      "text": "Sarah Brightman ist eine britische Sopranistin und Schauspielerin.",
+      "wiki": "https://de.wikipedia.org/wiki/Sarah_Brightman"
+    }
   },
   {
     "id": 606802784,
@@ -2197,7 +2530,12 @@
     "ticketUrl": "https://binuu.de/de/events/x2mpos7ifau8vl2",
     "spotifyUrl": "",
     "source": "binuu",
-    "addedAt": "2026-09-09"
+    "addedAt": "2026-09-09",
+    "bandInfo": {
+      "genre": "Krautrock · Space Rock · Psychedelic Rock",
+      "text": "Band aus Santiago (Chile), gegründet 2007.",
+      "wiki": ""
+    }
   },
   {
     "id": 871076128,
@@ -2210,7 +2548,12 @@
     "ticketUrl": "https://frannz.eu/",
     "spotifyUrl": "",
     "source": "frannz",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Glam Rock · Hard Rock",
+      "text": "Crashdïet ist eine schwedische Glam-Metal- und Sleaze-Rock-Band, die 2000 in Stockholm von Sänger David Hellman alias Dave Lepard gegründet wurde.",
+      "wiki": "https://de.wikipedia.org/wiki/Crashd%C3%AFet"
+    }
   },
   {
     "id": 1672530070,
@@ -2261,7 +2604,12 @@
     "source": "hole44",
     "ticketUrl": "https://hole-berlin.de/event/2026-12-02-wesghost/",
     "spotifyUrl": "",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musikprojekt aus den USA.",
+      "wiki": ""
+    }
   },
   {
     "id": 1909123516,
@@ -2274,7 +2622,12 @@
     "ticketUrl": "https://larkberlin.com/event/vondre/",
     "spotifyUrl": "",
     "source": "lark",
-    "addedAt": "2026-11-15"
+    "addedAt": "2026-11-15",
+    "bandInfo": {
+      "genre": "Dark Wave · Rock",
+      "text": "Band aus Mexiko.",
+      "wiki": ""
+    }
   },
   {
     "id": 1382410259,
@@ -2316,6 +2669,24 @@
     "addedAt": "2026-10-25"
   },
   {
+    "id": 1795054166,
+    "title": "PUR",
+    "date": "2026-12-02",
+    "time": "20:00",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/pur-26/2026-12-02-2000",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "",
+      "text": "Pur ist eine deutsche Pop-Band aus Bietigheim-Bissingen in Baden-Württemberg.",
+      "wiki": "https://de.wikipedia.org/wiki/Pur"
+    }
+  },
+  {
     "id": 1464230483,
     "title": "Solistenensemble Kaleidoskop x WhatWhy Art (Seoul) x Konstantin Heuer",
     "date": "2026-12-02",
@@ -2338,20 +2709,12 @@
     "ticketUrl": "https://columbia-theater.de/event/20261202-nervy/",
     "spotifyUrl": "",
     "source": "columbiatheater",
-    "addedAt": "2026-11-02"
-  },
-  {
-    "id": 1795054166,
-    "title": "PUR",
-    "date": "2026-12-02",
-    "time": "20:00",
-    "locationId": 57,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/pur-26/2026-12-02-2000",
-    "spotifyUrl": "",
-    "source": "uberarena",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Wrocław (Polen), gegründet 2014.",
+      "wiki": ""
+    }
   },
   {
     "id": 234604444,
@@ -2377,7 +2740,12 @@
     "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-6.html",
     "spotifyUrl": "",
     "source": "ilseserika",
-    "addedAt": "2026-11-07"
+    "addedAt": "2026-11-07",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Südkorea.",
+      "wiki": ""
+    }
   },
   {
     "id": 1614205893,
@@ -2429,7 +2797,12 @@
     "ticketUrl": "https://www.tempodrom.de/event/dikka_2026-12-03_17/",
     "spotifyUrl": "",
     "source": "tempodrom",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Sera Finale ist ein deutscher Hip-Hop-Musiker und Songwriter aus Berlin. Bekannt ist er auch unter seinem zweiten Pseudonym Dikka und als eine Hälfte des Duos Keule.",
+      "wiki": "https://de.wikipedia.org/wiki/Sera_Finale"
+    }
   },
   {
     "id": 1631147510,
@@ -2481,7 +2854,12 @@
     "ticketUrl": "https://tickets.loft.de/event/joshua-burnside-03t61j",
     "spotifyUrl": "",
     "source": "privatclub",
-    "addedAt": "2026-11-28"
+    "addedAt": "2026-11-28",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Belfast (Großbritannien).",
+      "wiki": ""
+    }
   },
   {
     "id": 358888406,
@@ -2533,7 +2911,12 @@
     "ticketUrl": "https://www.greyzone-tickets.de/produkte/1310-tickets-iedereen-neue-zukunft-berlin-am-03-12-2026",
     "spotifyUrl": "",
     "source": "neue-zukunft",
-    "addedAt": "2026-10-07"
+    "addedAt": "2026-10-07",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 1329874379,
@@ -2598,7 +2981,12 @@
     "ticketUrl": "https://www.reservix.de/tickets-dirk-michaelis-weihnachtstournee-2026-in-potsdam-waschhaus-am-3-12-2026/e2477900",
     "spotifyUrl": "",
     "source": "waschhaus",
-    "addedAt": "2026-11-06"
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Rock",
+      "text": "Dirk Michaelis ist ein deutscher Sänger und Komponist. Von 1985 bis 1991 war er der Frontmann der Rockband Karussell.",
+      "wiki": "https://de.wikipedia.org/wiki/Dirk_Michaelis"
+    }
   },
   {
     "id": 619788947,
@@ -2624,7 +3012,12 @@
     "ticketUrl": "https://www.lido-berlin.de/events/2026-12-03-cockney-rejects",
     "spotifyUrl": "",
     "source": "lido",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Oi · Punk · Punk Rock",
+      "text": "Die Cockney Rejects sind eine Oi!-Band aus London und zählen gemeinsam mit Sham 69 und Cock Sparrer zu den einflussreichsten und berühmtesten Bands dieses Genres.",
+      "wiki": "https://de.wikipedia.org/wiki/Cockney_Rejects"
+    }
   },
   {
     "id": 1356028211,
@@ -2650,7 +3043,12 @@
     "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/99507-tickets-the-wants-nyc-post-punk-schokoladen-berlin-am-03-12-2026",
     "spotifyUrl": "",
     "source": "schokoladen",
-    "addedAt": "2026-11-20"
+    "addedAt": "2026-11-20",
+    "bandInfo": {
+      "genre": "No Wave",
+      "text": "Band aus New York (den USA).",
+      "wiki": ""
+    }
   },
   {
     "id": 1360154713,
@@ -2663,7 +3061,12 @@
     "ticketUrl": "https://www.urbanspree.com/program/concerts/novulent-live-in-europe-2026.html",
     "spotifyUrl": "",
     "source": "urbanspree",
-    "addedAt": "2026-11-21"
+    "addedAt": "2026-11-21",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musikprojekt aus den USA.",
+      "wiki": ""
+    }
   },
   {
     "id": 1089482801,
@@ -2676,7 +3079,12 @@
     "ticketUrl": "https://mikropol-berlin.de/event/2026-12-03-alex-henry-foster/",
     "spotifyUrl": "",
     "source": "mikropol",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Rock",
+      "text": "Alex Henry Foster ist ein kanadischer Sänger und Gründer der Band Your Favorite Enemies.",
+      "wiki": "https://de.wikipedia.org/wiki/Alex_Henry_Foster"
+    }
   },
   {
     "id": 1128358634,
@@ -2689,7 +3097,12 @@
     "ticketUrl": "https://www.eventim.de/event/dreiviertelblut-frannz-club-20882294/",
     "spotifyUrl": "",
     "source": "frannz",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Dreiviertelblut ist eine Band aus Oberbayern. Die Band bezeichnet ihre Musik als „folklorefreie Volksmusik“.",
+      "wiki": "https://de.wikipedia.org/wiki/Dreiviertelblut"
+    }
   },
   {
     "id": 731400958,
@@ -2727,7 +3140,12 @@
     "ticketUrl": "https://www.kesselhaus.net/de/calendar/-P2ISaUwsVAC_n2hoo6S",
     "spotifyUrl": "",
     "source": "kesselhaus",
-    "addedAt": "2026-11-28"
+    "addedAt": "2026-11-28",
+    "bandInfo": {
+      "genre": "Jam Band · Rock · Progressive Rock",
+      "text": "Band aus Buffalo (den USA), gegründet 1989.",
+      "wiki": ""
+    }
   },
   {
     "id": 839144615,
@@ -2740,7 +3158,12 @@
     "ticketUrl": "https://huxleysneuewelt.de/event/2026-12-03-voelkerball",
     "spotifyUrl": "",
     "source": "huxleys",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 638654290,
@@ -2765,7 +3188,12 @@
     "source": "hole44",
     "ticketUrl": "https://hole-berlin.de/event/2026-12-03-prateek-kuhad/",
     "spotifyUrl": "",
-    "addedAt": "2026-09-09"
+    "addedAt": "2026-09-09",
+    "bandInfo": {
+      "genre": "Indie Folk",
+      "text": "Musiker*in aus Jaipur (Indien).",
+      "wiki": ""
+    }
   },
   {
     "id": 173492527,
@@ -2778,7 +3206,12 @@
     "ticketUrl": "https://larkberlin.com/event/sodomland/",
     "spotifyUrl": "",
     "source": "lark",
-    "addedAt": "2026-11-18"
+    "addedAt": "2026-11-18",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 2061359188,
@@ -2804,7 +3237,12 @@
     "ticketUrl": "https://cassiopeia-berlin.de/event/rising-insane-111560244",
     "spotifyUrl": "",
     "source": "cassiopeia",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Metalcore · Post-Hardcore",
+      "text": "Band aus Deutschland, gegründet 2012.",
+      "wiki": ""
+    }
   },
   {
     "id": 851899829,
@@ -2830,7 +3268,12 @@
     "ticketUrl": "https://columbia-theater.de/event/20261203-enno-bunger/",
     "spotifyUrl": "",
     "source": "columbiatheater",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "",
+      "text": "Enno Bunger ist ein deutschsprachiger Singer/Songwriter, Sänger, Pianist, Komponist und Produzent.",
+      "wiki": "https://de.wikipedia.org/wiki/Enno_Bunger"
+    }
   },
   {
     "id": 513053716,
@@ -2838,7 +3281,7 @@
     "date": "2026-12-03",
     "time": "20:30",
     "locationId": 6,
-    "type": "party",
+    "type": "konzert",
     "description": "",
     "ticketUrl": "https://frannz.eu/",
     "spotifyUrl": "",
@@ -2856,7 +3299,12 @@
     "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#alex-lukashevsky",
     "spotifyUrl": "",
     "source": "nbl",
-    "addedAt": "2026-11-18"
+    "addedAt": "2026-11-18",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Kanada.",
+      "wiki": ""
+    }
   },
   {
     "id": 1289384601,
@@ -2960,7 +3408,12 @@
     "ticketUrl": "https://www.gretchen-club.de/detail.php?id=3509",
     "spotifyUrl": "",
     "source": "gretchen",
-    "addedAt": "2026-10-25"
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "Soul",
+      "text": "Band aus Leeds (Großbritannien).",
+      "wiki": ""
+    }
   },
   {
     "id": 1132024660,
@@ -3037,7 +3490,12 @@
     "ticketUrl": "https://shop.copilot.events/frannz/events/436ffc02-2606-47d3-a9b5-cdb2aaad2cc0",
     "spotifyUrl": "",
     "source": "frannz",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Landshut (Deutschland), gegründet 2006.",
+      "wiki": ""
+    }
   },
   {
     "id": 1766221609,
@@ -3053,19 +3511,6 @@
     "addedAt": "2026-11-06"
   },
   {
-    "id": 1430204938,
-    "title": "SingAlong",
-    "date": "2026-12-04",
-    "time": "19:30",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://bezahlung.singalong.de/bezahlung/806",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06"
-  },
-  {
     "id": 255613365,
     "title": "SDP & The Capital Dance Orchestra",
     "date": "2026-12-04",
@@ -3077,6 +3522,19 @@
     "spotifyUrl": "",
     "source": "uberarena",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 1430204938,
+    "title": "SingAlong",
+    "date": "2026-12-04",
+    "time": "19:30",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://bezahlung.singalong.de/bezahlung/806",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-11-06"
   },
   {
     "id": 1064770762,
@@ -3102,7 +3560,12 @@
     "ticketUrl": "https://www.tixforgigs.com/Event/77398",
     "spotifyUrl": "",
     "source": "utconnewitz",
-    "addedAt": "2026-10-14"
+    "addedAt": "2026-10-14",
+    "bandInfo": {
+      "genre": "",
+      "text": "Nils Keppel ist ein deutscher Musiker.",
+      "wiki": "https://de.wikipedia.org/wiki/Nils_Keppel"
+    }
   },
   {
     "id": 1105679444,
@@ -3115,7 +3578,12 @@
     "ticketUrl": "https://www.astra-berlin.de/events/2026-12-04-biga-ranx",
     "spotifyUrl": "",
     "source": "astra",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Reggae · Dancehall · Ragga",
+      "text": "Musiker*in aus Tours (Frankreich).",
+      "wiki": ""
+    }
   },
   {
     "id": 2036084627,
@@ -3128,7 +3596,12 @@
     "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/101361-tickets-bei-bedarf-punkrock-berlin-schokoladen-berlin-am-04-12-2026",
     "spotifyUrl": "",
     "source": "schokoladen",
-    "addedAt": "2026-11-20"
+    "addedAt": "2026-11-20",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 304416434,
@@ -3167,7 +3640,12 @@
     "ticketUrl": "https://www.tempodrom.de/event/lisa_eckhart_2026-12-04_20/",
     "spotifyUrl": "",
     "source": "tempodrom",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Cabaret · Comedy · Kabarett",
+      "text": "Lisa Eckhart ist eine österreichische Kabarettistin, Poetry-Slammerin und Romanautorin. Sie nutzt Tabubrüche als ständig wiederkehrendes Stilmittel.",
+      "wiki": "https://de.wikipedia.org/wiki/Lisa_Eckhart"
+    }
   },
   {
     "id": 940473662,
@@ -3257,7 +3735,12 @@
     "source": "hole44",
     "ticketUrl": "https://hole-berlin.de/event/2026-12-04-julia-wolf/",
     "spotifyUrl": "",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Alternative Pop · Alternative Rock · Electropop",
+      "text": "Musiker*in aus New York (den USA).",
+      "wiki": ""
+    }
   },
   {
     "id": 950595283,
@@ -3283,7 +3766,12 @@
     "ticketUrl": "https://www.zigzag-jazzclub.berlin/program-mai/shshdsjdsjd",
     "spotifyUrl": "",
     "source": "zigzag",
-    "addedAt": "2026-10-14"
+    "addedAt": "2026-10-14",
+    "bandInfo": {
+      "genre": "Jazz",
+      "text": "Shalosh ist eine israelische Musikband, die vom Pianisten Gadi Stern, dem Schlagzeuger Matan Assayag und dem Bassisten Daniel Benhorin 2013 in Tel Aviv gegründet wurde.",
+      "wiki": "https://de.wikipedia.org/wiki/Shalosh"
+    }
   },
   {
     "id": 1797687810,
@@ -3322,7 +3810,12 @@
     "ticketUrl": "https://columbia-theater.de/event/20261204-steve-n-seagulls/",
     "spotifyUrl": "",
     "source": "columbiatheater",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Bluegrass · Country · Folk",
+      "text": "Steve ’n’ Seagulls ist eine finnische Country-Band.",
+      "wiki": "https://de.wikipedia.org/wiki/Steve_%E2%80%99n%E2%80%99_Seagulls"
+    }
   },
   {
     "id": 1775350884,
@@ -3413,7 +3906,12 @@
     "ticketUrl": "https://kunstfabrik-schlot.de/event/maria-baptist-orchestra-40/",
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
-    "addedAt": "2026-11-20"
+    "addedAt": "2026-11-20",
+    "bandInfo": {
+      "genre": "Jazz",
+      "text": "Orchester aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 246792504,
@@ -3426,7 +3924,12 @@
     "ticketUrl": "https://www.supamolly.de/index.php?programm=202612042130",
     "spotifyUrl": "",
     "source": "supamolly",
-    "addedAt": "2026-11-25"
+    "addedAt": "2026-11-25",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 1860631794,
@@ -3438,7 +3941,12 @@
     "source": "quasimodo",
     "ticketUrl": "https://quasimodo.club/events/jafunk-7436",
     "spotifyUrl": "",
-    "addedAt": "2026-10-14"
+    "addedAt": "2026-10-14",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Portugal.",
+      "wiki": ""
+    }
   },
   {
     "id": 1300904446,
@@ -3472,7 +3980,7 @@
     "date": "2026-12-04",
     "time": "23:00",
     "locationId": 4,
-    "type": "party",
+    "type": "konzert",
     "description": "Reggaetón sucio en tu nevera favorita",
     "ticketUrl": "https://eventfrog.de/de/p/partys/latin-salsa-bachata/neo-perreo-berlin-berlin-7522346475134688124.html",
     "spotifyUrl": "",
@@ -3581,7 +4089,12 @@
     "ticketUrl": "http://www.conne-island.de/termin/nr7342.html",
     "spotifyUrl": "",
     "source": "conne-island",
-    "addedAt": "2026-11-03"
+    "addedAt": "2026-11-03",
+    "bandInfo": {
+      "genre": "Electropunk · Electronic · Indie Pop",
+      "text": "Frittenbude ist eine bayerische Band, deren Mitglieder mittlerweile in Berlin wohnen. Sie wird dem Genre Electropunk zugeordnet.",
+      "wiki": "https://de.wikipedia.org/wiki/Frittenbude_(Band)"
+    }
   },
   {
     "id": 547867451,
@@ -3620,7 +4133,12 @@
     "ticketUrl": "https://www.urbanspree.com/program/concerts/coilguns-berlin-urban-spree.html",
     "spotifyUrl": "",
     "source": "urbanspree",
-    "addedAt": "2026-11-21"
+    "addedAt": "2026-11-21",
+    "bandInfo": {
+      "genre": "Mathcore · Post-Hardcore · Sludge Metal",
+      "text": "Band aus La Chaux-de-Fonds (der Schweiz), gegründet 2011.",
+      "wiki": ""
+    }
   },
   {
     "id": 553009463,
@@ -3633,7 +4151,12 @@
     "ticketUrl": "https://www.gretchen-club.de/detail.php?id=3557",
     "spotifyUrl": "",
     "source": "gretchen",
-    "addedAt": "2026-10-25"
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "Contemporary R&b · Hip Hop · Jazz",
+      "text": "Tank and the Bangas sind eine US-amerikanische Musikgruppe mit Sitz in New Orleans, Louisiana.",
+      "wiki": "https://de.wikipedia.org/wiki/Tank_and_the_Bangas"
+    }
   },
   {
     "id": 1601730567,
@@ -3646,7 +4169,12 @@
     "ticketUrl": "https://www.tempodrom.de/event/polyphia_2026-12-05_19/",
     "spotifyUrl": "",
     "source": "tempodrom",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Progressive Metal · Math Rock · Progressive Rock",
+      "text": "Polyphia ist eine US-amerikanische Rock-Band aus Plano, Texas.",
+      "wiki": "https://de.wikipedia.org/wiki/Polyphia"
+    }
   },
   {
     "id": 1866590488,
@@ -3672,7 +4200,12 @@
     "ticketUrl": "https://www.eventim-light.com/de/a/68e8db97d3b6dd78d7a9853c/e/69d91cf4bca63b1486868877?lang=de",
     "spotifyUrl": "",
     "source": "badehaus",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Punk · Punk Rock · Rock",
+      "text": "Harthof war eine Berliner Band, die aus dem Pop-Rock Genre kam und auf Deutsch sang. Seit 2009 war die Band beim Indie-Label Dreiklang Music unter Vertrag.",
+      "wiki": "https://de.wikipedia.org/wiki/Harthof_(Band)"
+    }
   },
   {
     "id": 1516496544,
@@ -3710,7 +4243,12 @@
     "ticketUrl": "https://www.eventbrite.de/e/usu-pres-30000-monkies-support-neue-zukunft-05122026-tickets-1998419392198",
     "spotifyUrl": "",
     "source": "neue-zukunft",
-    "addedAt": "2026-10-07"
+    "addedAt": "2026-10-07",
+    "bandInfo": {
+      "genre": "Doom Metal · Drone · Sludge Metal",
+      "text": "Band aus Beringen (Belgien), gegründet 2011.",
+      "wiki": ""
+    }
   },
   {
     "id": 1553038957,
@@ -3723,7 +4261,12 @@
     "ticketUrl": "https://www.greyzone-tickets.de/produkte/1326-tickets-takeshi-s-cashew-neue-zukunft-berlin-am-05-12-2026",
     "spotifyUrl": "",
     "source": "neue-zukunft",
-    "addedAt": "2026-10-07"
+    "addedAt": "2026-10-07",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Wien (Österreich), gegründet 2019.",
+      "wiki": ""
+    }
   },
   {
     "id": 1194313375,
@@ -3775,7 +4318,12 @@
     "ticketUrl": "https://www.lido-berlin.de/events/2026-12-05-guana-batz",
     "spotifyUrl": "",
     "source": "lido",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Psychobilly",
+      "text": "Die Guana Batz sind eine britische Psychobilly-Band, die 1983 in Feltham, Middlesex gegründet wurde und zur ersten Welle der Psychobilly-Bands gehörte.",
+      "wiki": "https://de.wikipedia.org/wiki/Guana_Batz"
+    }
   },
   {
     "id": 1595169557,
@@ -3801,7 +4349,12 @@
     "ticketUrl": "https://www.so36.com/produkte/96641-tickets-udo-butter-das-team-so36-berlin-am-05-12-2026",
     "spotifyUrl": "",
     "source": "so36",
-    "addedAt": "2026-11-01"
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Ska",
+      "text": "Band aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 1794352777,
@@ -3827,7 +4380,12 @@
     "ticketUrl": "https://felsenkeller.ticket.io/T1VL0pzH/",
     "spotifyUrl": "",
     "source": "felsenkeller",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Pop Punk · Rap Rock · Rapcore",
+      "text": "Zebrahead ist eine fünfköpfige US-amerikanische Punk-Rock-Band aus La Habra, Orange County, Kalifornien.",
+      "wiki": "https://de.wikipedia.org/wiki/Zebrahead"
+    }
   },
   {
     "id": 1404074121,
@@ -3840,7 +4398,12 @@
     "ticketUrl": "https://www.tixforgigs.com/Event/73361",
     "spotifyUrl": "",
     "source": "utconnewitz",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Nils Keppel ist ein deutscher Musiker.",
+      "wiki": "https://de.wikipedia.org/wiki/Nils_Keppel"
+    }
   },
   {
     "id": 1567394165,
@@ -3853,7 +4416,12 @@
     "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/102963-tickets-the-magic-touch-feat-the-floorettes-schokoladen-berlin-am-05-12-2026",
     "spotifyUrl": "",
     "source": "schokoladen",
-    "addedAt": "2026-11-25"
+    "addedAt": "2026-11-25",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 622196322,
@@ -3866,7 +4434,12 @@
     "ticketUrl": "https://horns-erben.de/event/skazka-orchestra-balkan-ska-beat/",
     "spotifyUrl": "",
     "source": "hornserben",
-    "addedAt": "2026-11-07"
+    "addedAt": "2026-11-07",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland, gegründet 2007.",
+      "wiki": ""
+    }
   },
   {
     "id": 2034748408,
@@ -3879,7 +4452,12 @@
     "ticketUrl": "https://heimathafen-neukoelln.de/events/duo-stiehler-lucaciu/",
     "spotifyUrl": "",
     "source": "heimathafen",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 1868008939,
@@ -3892,7 +4470,12 @@
     "ticketUrl": "https://binuu.de/de/events/reebt8b6l8fv7bv",
     "spotifyUrl": "",
     "source": "binuu",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Smile and Burn ist eine 2008 gegründete Berliner Punkband.",
+      "wiki": "https://de.wikipedia.org/wiki/Smile_and_Burn"
+    }
   },
   {
     "id": 1301681148,
@@ -3918,7 +4501,12 @@
     "ticketUrl": "https://huxleysneuewelt.de/event/2026-12-05-itchy",
     "spotifyUrl": "",
     "source": "huxleys",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Pop Punk · Punk Rock · Punk",
+      "text": "Itchy ist eine dreiköpfige deutsche Pop-Punk-Band. Sie entstand im Jahr 2001 in Eislingen/Fils, wo die Bandmitglieder auf dieselbe Schule gingen.",
+      "wiki": "https://de.wikipedia.org/wiki/Itchy_(Band)"
+    }
   },
   {
     "id": 576614676,
@@ -3943,7 +4531,12 @@
     "source": "hole44",
     "ticketUrl": "https://hole-berlin.de/event/2026-12-05-the-new-roses/",
     "spotifyUrl": "",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Glam Metal · Heavy Metal",
+      "text": "The New Roses ist eine deutsche Rockband aus Wiesbaden.",
+      "wiki": "https://de.wikipedia.org/wiki/The_New_Roses"
+    }
   },
   {
     "id": 1512992760,
@@ -3956,7 +4549,12 @@
     "ticketUrl": "https://larkberlin.com/event/charlotte-kudella/",
     "spotifyUrl": "",
     "source": "lark",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Indie Pop",
+      "text": "Musiker*in aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 1164040362,
@@ -3995,7 +4593,12 @@
     "ticketUrl": "https://loveyourartist.com/de/profiles/waschhaus-potsdam-HDSUW1/events/benjamin-von-stuckrad-potsdam-MZONPV",
     "spotifyUrl": "",
     "source": "waschhaus",
-    "addedAt": "2026-11-06"
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "",
+      "text": "Benjamin von Stuckrad-Barre ist ein deutscher Schriftsteller, Journalist und Moderator. Seine literarischen Werke werden zumeist der Popliteratur zugerechnet.",
+      "wiki": "https://de.wikipedia.org/wiki/Benjamin_von_Stuckrad-Barre"
+    }
   },
   {
     "id": 347702357,
@@ -4008,7 +4611,12 @@
     "ticketUrl": "https://kunstfabrik-schlot.de/event/hell-er-leuchtet-weihnachstkonzert-von-michael-heller/",
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
-    "addedAt": "2026-11-20"
+    "addedAt": "2026-11-20",
+    "bandInfo": {
+      "genre": "Techno",
+      "text": "DJ Hell oder auch Hell ist ein deutscher Techno-, House- und Electroclash-DJ, international tätiger Produzent und Verleger elektronischer Musik sowie Gründer und Inhaber des Plattenlabels International Deejay Gigolos.",
+      "wiki": "https://de.wikipedia.org/wiki/DJ_Hell"
+    }
   },
   {
     "id": 1089973268,
@@ -4033,7 +4641,12 @@
     "source": "metropol",
     "ticketUrl": "https://metropol-berlin.de/event/2026-12-05-joy-denalane-a-joyful-christmas",
     "spotifyUrl": "",
-    "addedAt": "2026-10-07"
+    "addedAt": "2026-10-07",
+    "bandInfo": {
+      "genre": "Soul · Pop",
+      "text": "Joy Maureen Denalane ist eine deutsche Soul- und R&B-Sängerin, die Arrangements angloamerikanischer und afrikanischer Musik mit deutschen Texten vereint.",
+      "wiki": "https://de.wikipedia.org/wiki/Joy_Denalane"
+    }
   },
   {
     "id": 85571102,
@@ -4046,7 +4659,12 @@
     "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#staedtische-manieren-lappel-du-vide",
     "spotifyUrl": "",
     "source": "nbl",
-    "addedAt": "2026-11-18"
+    "addedAt": "2026-11-18",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 1630680124,
@@ -4059,7 +4677,12 @@
     "ticketUrl": "https://www.max-schmeling-halle.de/events/event/blok3-max-schmeling-halle-2026-12-05",
     "spotifyUrl": "",
     "source": "max-schmeling-halle",
-    "addedAt": "2026-11-01"
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Kocaeli.",
+      "wiki": ""
+    }
   },
   {
     "id": 2111959047,
@@ -4098,7 +4721,12 @@
     "ticketUrl": "https://www.wildatheartberlin.de/concerts.php",
     "spotifyUrl": "",
     "source": "wildatheart",
-    "addedAt": "2026-11-01"
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Surf Rock",
+      "text": "The Razorblades ist eine deutsche Surfrockband aus Wiesbaden. Die Band wurde 2002 von Leadgitarrist Rob Razorblade gegründet.",
+      "wiki": "https://de.wikipedia.org/wiki/The_Razorblades"
+    }
   },
   {
     "id": 241128642,
@@ -4214,7 +4842,12 @@
     "ticketUrl": "https://mvb-leipzig.de/mc-events/when-the-sun-hits-8/",
     "spotifyUrl": "",
     "source": "mvbleipzig",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Großbritannien, gegründet 2009.",
+      "wiki": ""
+    }
   },
   {
     "id": 1383519193,
@@ -4222,7 +4855,7 @@
     "date": "2026-12-05",
     "time": "23:00",
     "locationId": 4,
-    "type": "party",
+    "type": "konzert",
     "description": "",
     "ticketUrl": "https://privatclub-berlin.de/event/the-hip-city-soul-club-6-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
     "spotifyUrl": "",
@@ -4448,7 +5081,12 @@
     "ticketUrl": "https://www.kaenguruh.de/event/claudia-michelsen-5/",
     "spotifyUrl": "",
     "source": "felsenkeller",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Claudia Michelsen ist eine deutsche Schauspielerin. Ihre Karriere begann sie in der DDR an der Volksbühne Berlin.",
+      "wiki": "https://de.wikipedia.org/wiki/Claudia_Michelsen"
+    }
   },
   {
     "id": 125049814,
@@ -4487,7 +5125,12 @@
     "ticketUrl": "https://brighter-agency.eu/06-12-2026-stadtische-manieren-donau-115/",
     "spotifyUrl": "",
     "source": "neue-zukunft",
-    "addedAt": "2026-11-28"
+    "addedAt": "2026-11-28",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 1703685324,
@@ -4513,7 +5156,12 @@
     "ticketUrl": "https://www.gretchen-club.de/detail.php?id=3560",
     "spotifyUrl": "",
     "source": "gretchen",
-    "addedAt": "2026-10-25"
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "Electronic · Nu Disco · Synthwave",
+      "text": "Musiker*in aus Großbritannien.",
+      "wiki": ""
+    }
   },
   {
     "id": 135220671,
@@ -4591,7 +5239,12 @@
     "ticketUrl": "https://www.urbanspree.com/program/concerts/planta-industrial-berlin-urban-spree.html",
     "spotifyUrl": "",
     "source": "urbanspree",
-    "addedAt": "2026-11-21"
+    "addedAt": "2026-11-21",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus den USA.",
+      "wiki": ""
+    }
   },
   {
     "id": 1839634458,
@@ -4604,7 +5257,12 @@
     "ticketUrl": "https://www.berghain.berlin/de/event/82169/",
     "spotifyUrl": "",
     "source": "kantine",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Alternative Folk · Alternative Pop · Alternative Punk",
+      "text": "Musiker*in aus Saddleworth (Großbritannien).",
+      "wiki": ""
+    }
   },
   {
     "id": 1038850677,
@@ -4617,7 +5275,12 @@
     "ticketUrl": "https://www.tempodrom.de/event/beabadoobee_2026-12-06_20/",
     "spotifyUrl": "",
     "source": "tempodrom",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Indie Pop · Indie Rock · Bedroom Pop",
+      "text": "Beatrice Ilejay Laus, mit Künstlernamen Beabadoobee, ist eine britische Singer-Songwriterin. International bekannt wurde sie 2020 durch ihre Beteiligung am Hit Death Bed des kanadischen Rapper Powfu.",
+      "wiki": "https://de.wikipedia.org/wiki/Beabadoobee"
+    }
   },
   {
     "id": 700058452,
@@ -4630,7 +5293,12 @@
     "ticketUrl": "https://www.eventim.de/noapp/event/kuult-polaroid-tour-2026-frannz-club-21325313/",
     "spotifyUrl": "",
     "source": "frannz",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland, gegründet 2013.",
+      "wiki": ""
+    }
   },
   {
     "id": 211921646,
@@ -4643,7 +5311,12 @@
     "ticketUrl": "https://huxleysneuewelt.de/event/2026-12-06-artemas",
     "spotifyUrl": "",
     "source": "huxleys",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Alternative Pop · Dark Electro · Pop",
+      "text": "Artemas ist ein britischer Musikproduzent und Sänger. Sein Musikstil pendelt zwischen Contemporary R&B und Alternative Rock.",
+      "wiki": "https://de.wikipedia.org/wiki/Artemas_(Musiker)"
+    }
   },
   {
     "id": 545594869,
@@ -4668,7 +5341,12 @@
     "source": "hole44",
     "ticketUrl": "https://hole-berlin.de/event/2026-12-06-mcnd/",
     "spotifyUrl": "",
-    "addedAt": "2026-09-09"
+    "addedAt": "2026-09-09",
+    "bandInfo": {
+      "genre": "K-Pop",
+      "text": "Band aus Seoul (Südkorea), gegründet 2020.",
+      "wiki": ""
+    }
   },
   {
     "id": 2063798656,
@@ -4689,7 +5367,7 @@
     "date": "2026-12-06",
     "time": "20:00",
     "locationId": 41,
-    "type": "party",
+    "type": "konzert",
     "description": "",
     "ticketUrl": "https://www.peteredel.de/tanztee",
     "spotifyUrl": "",
@@ -4720,7 +5398,12 @@
     "ticketUrl": "https://cassiopeia-berlin.de/event/senser-111674401",
     "spotifyUrl": "",
     "source": "cassiopeia",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Rock",
+      "text": "Senser ist eine 1989 in London gegründete Crossover-Band.",
+      "wiki": "https://de.wikipedia.org/wiki/Senser_(Band)"
+    }
   },
   {
     "id": 1689427563,
@@ -4733,7 +5416,12 @@
     "ticketUrl": "https://columbia-theater.de/event/20261206-julia-meladin/",
     "spotifyUrl": "",
     "source": "columbiatheater",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "",
+      "text": "Julia Meladin ist eine deutsche Popsängerin und Songschreiberin.",
+      "wiki": "https://de.wikipedia.org/wiki/Julia_Meladin"
+    }
   },
   {
     "id": 2107001796,
@@ -4759,7 +5447,12 @@
     "ticketUrl": "https://www.astra-berlin.de/events/2026-12-07-voil--1",
     "spotifyUrl": "",
     "source": "astra",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "New Wave · Pop",
+      "text": "Band aus Los Angeles (den USA), gegründet 2018.",
+      "wiki": ""
+    }
   },
   {
     "id": 1023732708,
@@ -4785,7 +5478,12 @@
     "ticketUrl": "https://neue-zukunft.org/konzerte.html",
     "spotifyUrl": "",
     "source": "neue-zukunft",
-    "addedAt": "2026-11-28"
+    "addedAt": "2026-11-28",
+    "bandInfo": {
+      "genre": "Desert Rock · Doom Metal · Metal",
+      "text": "Band aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 1372331138,
@@ -4824,7 +5522,12 @@
     "ticketUrl": "https://www.lido-berlin.de/events/2026-12-07-maustetyt-t",
     "spotifyUrl": "",
     "source": "lido",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Indie Pop · Pop Rock · Synth-Pop",
+      "text": "Maustetytöt ist ein finnisches Indie-Pop-Duo, das aus den Schwestern Anna Karjalainen und Kaisa Karjalainen besteht. Der finnische Name der Band entspricht dem englischen Namen der Spice Girls aus Großbritannien.",
+      "wiki": "https://de.wikipedia.org/wiki/Maustetyt%C3%B6t"
+    }
   },
   {
     "id": 1686104693,
@@ -4850,7 +5553,12 @@
     "ticketUrl": "https://www.taeubchenthal.com/programm/steiner-madlaina-2026",
     "spotifyUrl": "",
     "source": "taeubchenthal",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "",
+      "text": "Steiner & Madlaina ist ein Zürcher Duo der beiden Musikerinnen Nora Steiner und Madlaina Pollina. Zu ihrer Band gehören zudem noch Leonardo Guadarrama, Nico Sörensen und Max Kämmerling.",
+      "wiki": "https://de.wikipedia.org/wiki/Steiner_%26_Madlaina"
+    }
   },
   {
     "id": 579682126,
@@ -4876,7 +5584,12 @@
     "ticketUrl": "https://madameclaude.de/event/corrado-maria-de-santis-festa-da-purificacao-ekpyrotic-dj-troy-mytea/",
     "spotifyUrl": "",
     "source": "madameclaude",
-    "addedAt": "2026-11-15"
+    "addedAt": "2026-11-15",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Italien.",
+      "wiki": ""
+    }
   },
   {
     "id": 207552101,
@@ -4927,7 +5640,12 @@
     "ticketUrl": "https://cassiopeia-berlin.de/event/spite-house-111660244",
     "spotifyUrl": "",
     "source": "cassiopeia",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Kanada.",
+      "wiki": ""
+    }
   },
   {
     "id": 105106628,
@@ -4939,7 +5657,12 @@
     "source": "metropol",
     "ticketUrl": "https://metropol-berlin.de/event/2026-12-07-blondshell",
     "spotifyUrl": "",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Indie Rock · Grunge · Alternative Rock",
+      "text": "Musiker*in aus Los Angeles (den USA).",
+      "wiki": ""
+    }
   },
   {
     "id": 1526758429,
@@ -5003,7 +5726,12 @@
     "ticketUrl": "http://www.conne-island.de/termin/nr7375.html",
     "spotifyUrl": "",
     "source": "conne-island",
-    "addedAt": "2026-11-06"
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Hip Hop",
+      "text": "",
+      "wiki": ""
+    }
   },
   {
     "id": 1358190688,
@@ -5042,7 +5770,12 @@
     "ticketUrl": "https://www.uber-eats-music-hall.de/events/detail/accept/2026-12-08-1900",
     "spotifyUrl": "",
     "source": "ubereatsmusichall",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Heavy Metal · Metal · Power Metal",
+      "text": "Accept ist eine deutsche Heavy-Metal-Band, die in Solingen gegründet wurde und in den 1980er Jahren neben den Scorpions zu den international bekanntesten Gruppen der deutschen Rock-Szene zählte.",
+      "wiki": "https://de.wikipedia.org/wiki/Accept"
+    }
   },
   {
     "id": 1311001977,
@@ -5107,7 +5840,30 @@
     "ticketUrl": "https://app.somevoic.es/tickets?event=Glow%20Berlin%20(Sch%C3%B6neberg)&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETF4V2Z6bDI4aGZlTTdKbnprc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH_mt0WXXtkli2aeaVeCGDFGRJjlUOPUwbHbke1R7PC0P1HsNj4IBJW3jrBrZ_aem_5WhA2bC8AIZ0Bx9fdZwoUg",
     "spotifyUrl": "",
     "source": "prachtwerk",
-    "addedAt": "2026-11-06"
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Rock",
+      "text": "Glow ist eine 1996 gegründete Rockband aus München. Sie wurde im Jahre 2004 aufgelöst und 2017 als Ein-Mann-Projekt reaktiviert.",
+      "wiki": "https://de.wikipedia.org/wiki/Glow_(Band)"
+    }
+  },
+  {
+    "id": 1636806296,
+    "title": "BAP",
+    "date": "2026-12-08",
+    "time": "19:30",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/bap/2026-12-08-1930",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Rock · Liedermacher",
+      "text": "BAP ist eine Kölschrockband um den Frontmann Wolfgang Niedecken und eine der erfolgreichsten deutschsprachigen Rockbands.",
+      "wiki": "https://de.wikipedia.org/wiki/BAP"
+    }
   },
   {
     "id": 1309884259,
@@ -5123,19 +5879,6 @@
     "addedAt": "2026-11-06"
   },
   {
-    "id": 1636806296,
-    "title": "BAP",
-    "date": "2026-12-08",
-    "time": "19:30",
-    "locationId": 57,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/bap/2026-12-08-1930",
-    "spotifyUrl": "",
-    "source": "uberarena",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 1930974800,
     "title": "DELINQUENT HABITS",
     "date": "2026-12-08",
@@ -5146,7 +5889,12 @@
     "ticketUrl": "https://www.lido-berlin.de/events/2026-12-08-delinquent-habits",
     "spotifyUrl": "",
     "source": "lido",
-    "addedAt": "2026-11-25"
+    "addedAt": "2026-11-25",
+    "bandInfo": {
+      "genre": "Hip Hop",
+      "text": "Delinquent Habits sind eine 1991 von Kemo the Blaxican, Ives Irie und DJ O.G. Style gegründete Hip-Hop-Gruppe aus Los Angeles, die vor allem für ihren Latin-Hip-Hop-Stil bekannt ist.",
+      "wiki": "https://de.wikipedia.org/wiki/Delinquent_Habits"
+    }
   },
   {
     "id": 621241441,
@@ -5172,7 +5920,12 @@
     "ticketUrl": "https://www.taeubchenthal.com/programm/mighty-oaks-leipzig-2026",
     "spotifyUrl": "",
     "source": "taeubchenthal",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Folk Rock · Indie Rock",
+      "text": "Mighty Oaks sind eine Folk-Band aus Berlin, bestehend aus Ian Hooper, Claudio Donzelli und Craig Saunders. Ihren Durchbruch feierten sie 2014 mit ihrem Top-10 Album Howl.",
+      "wiki": "https://de.wikipedia.org/wiki/Mighty_Oaks"
+    }
   },
   {
     "id": 1369033965,
@@ -5185,7 +5938,12 @@
     "ticketUrl": "https://www.astra-berlin.de/events/2026-12-08-paris-paloma",
     "spotifyUrl": "",
     "source": "astra",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Alternative Folk · Dark Folk · Indie Folk",
+      "text": "Paris Paloma ist eine englische Singer-Songwriterin und Gitarristin. Sie wurde vor allem bekannt mit ihrer Single Labour.",
+      "wiki": "https://de.wikipedia.org/wiki/Paris_Paloma"
+    }
   },
   {
     "id": 263760567,
@@ -5198,7 +5956,12 @@
     "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/98709-tickets-antillectual-punkrock-nl-schokoladen-berlin-am-08-12-2026",
     "spotifyUrl": "",
     "source": "schokoladen",
-    "addedAt": "2026-11-25"
+    "addedAt": "2026-11-25",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Nijmegen (den Niederlanden), gegründet 2000.",
+      "wiki": ""
+    }
   },
   {
     "id": 1806198119,
@@ -5510,7 +6273,12 @@
     "ticketUrl": "https://www.astra-berlin.de/events/2026-12-09-chapo102",
     "spotifyUrl": "",
     "source": "astra",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Hip Hop",
+      "text": "",
+      "wiki": ""
+    }
   },
   {
     "id": 978779597,
@@ -5575,7 +6343,12 @@
     "ticketUrl": "https://huxleysneuewelt.de/event/2026-12-09-mighty-oaks",
     "spotifyUrl": "",
     "source": "huxleys",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Folk Rock · Indie Rock",
+      "text": "Mighty Oaks sind eine Folk-Band aus Berlin, bestehend aus Ian Hooper, Claudio Donzelli und Craig Saunders. Ihren Durchbruch feierten sie 2014 mit ihrem Top-10 Album Howl.",
+      "wiki": "https://de.wikipedia.org/wiki/Mighty_Oaks"
+    }
   },
   {
     "id": 452535448,
@@ -5677,7 +6450,12 @@
     "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-7.html",
     "spotifyUrl": "",
     "source": "ilseserika",
-    "addedAt": "2026-11-07"
+    "addedAt": "2026-11-07",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Südkorea.",
+      "wiki": ""
+    }
   },
   {
     "id": 2100575632,
@@ -5848,19 +6626,6 @@
     "addedAt": "2026-08-17"
   },
   {
-    "id": 809905486,
-    "title": "A Night of Beatbox with Marvelin",
-    "date": "2026-12-10",
-    "time": "19:30",
-    "locationId": 36,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://cassiopeia-berlin.de/event/a-night-of-beatbox-with-marvelin-111685129",
-    "spotifyUrl": "",
-    "source": "cassiopeia",
-    "addedAt": "2026-10-14"
-  },
-  {
     "id": 1065798401,
     "title": "Phoebe Bridgers",
     "date": "2026-12-10",
@@ -5872,6 +6637,19 @@
     "spotifyUrl": "",
     "source": "uberarena",
     "addedAt": "2026-11-18"
+  },
+  {
+    "id": 809905486,
+    "title": "A Night of Beatbox with Marvelin",
+    "date": "2026-12-10",
+    "time": "19:30",
+    "locationId": 36,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://cassiopeia-berlin.de/event/a-night-of-beatbox-with-marvelin-111685129",
+    "spotifyUrl": "",
+    "source": "cassiopeia",
+    "addedAt": "2026-10-14"
   },
   {
     "id": 978143673,
@@ -6021,7 +6799,7 @@
     "date": "2026-12-10",
     "time": "20:30",
     "locationId": 6,
-    "type": "party",
+    "type": "konzert",
     "description": "",
     "ticketUrl": "https://frannz.eu/",
     "spotifyUrl": "",
@@ -6571,19 +7349,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 1526441180,
-    "title": "Tannz im Frannz -auf 2 Floors-",
-    "date": "2026-12-11",
-    "time": "22:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/5c4a7e28-c291-4343-9ed9-76b12c7b05ed",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-28"
-  },
-  {
     "id": 1440501219,
     "title": "Tannz im Frannz",
     "date": "2026-12-11",
@@ -6595,6 +7360,19 @@
     "spotifyUrl": "",
     "source": "frannz",
     "addedAt": "2026-11-18"
+  },
+  {
+    "id": 1526441180,
+    "title": "Tannz im Frannz -auf 2 Floors-",
+    "date": "2026-12-11",
+    "time": "22:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/5c4a7e28-c291-4343-9ed9-76b12c7b05ed",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-28"
   },
   {
     "id": 2135306602,
@@ -6641,7 +7419,7 @@
     "date": "2026-12-11",
     "time": "23:00",
     "locationId": 4,
-    "type": "party",
+    "type": "konzert",
     "description": "Berlins originale Latin Cumbia Party",
     "ticketUrl": "https://privatclub-berlin.de/event/psychedelic-cumbia-party-22-2-2-2-2-3-2-2-2-2-2-2-2-2-2-2-3-2-2-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-3-2-2-3-2-2-2-2-2-2-2-2-2-2-3-3-2-2-2-2-2-2-2-2-2/",
     "spotifyUrl": "",
@@ -7147,7 +7925,7 @@
     "date": "2026-12-12",
     "time": "21:00",
     "locationId": 13,
-    "type": "party",
+    "type": "konzert",
     "description": "[tanzbar]  \n\n12.12.2026, 21:00 Uhr:  \n\nKaraoke Island  \n\nKaraoke Island  schraub das Autoradio auf Anschlag! Schnapp…",
     "ticketUrl": "http://www.conne-island.de/termin/nr7597.html",
     "spotifyUrl": "",
@@ -7315,7 +8093,7 @@
     "date": "2026-12-12",
     "time": "23:00",
     "locationId": 20,
-    "type": "party",
+    "type": "konzert",
     "description": "",
     "ticketUrl": "https://www.ilseserika.de/termine-65/die-grosse-ilses-erika-tanznacht-2-floors-5.html",
     "spotifyUrl": "",
@@ -7424,7 +8202,12 @@
     "ticketUrl": "https://www.inselberlin.de/",
     "spotifyUrl": "",
     "source": "inselberlin",
-    "addedAt": "2026-09-29"
+    "addedAt": "2026-09-29",
+    "bandInfo": {
+      "genre": "Alternative Rock · Noise Rock",
+      "text": "Dÿse ist ein deutsches Noise-Rock-Duo.",
+      "wiki": "https://de.wikipedia.org/wiki/D%C3%BFse"
+    }
   },
   {
     "id": 1455751404,
@@ -8553,19 +9336,6 @@
     "addedAt": "2026-11-08"
   },
   {
-    "id": 672809719,
-    "title": "Seraphina Kalze",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://loveyourartist.com/de/profiles/waschhaus-potsdam-HDSUW1/events/seraphina-kalze-jetzt-potsdam-ARQ8B6",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06"
-  },
-  {
     "id": 59852794,
     "title": "101 Voices - Depeche Mode Special Tribute",
     "date": "2026-12-16",
@@ -8577,6 +9347,19 @@
     "spotifyUrl": "",
     "source": "uberarena",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 672809719,
+    "title": "Seraphina Kalze",
+    "date": "2026-12-16",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://loveyourartist.com/de/profiles/waschhaus-potsdam-HDSUW1/events/seraphina-kalze-jetzt-potsdam-ARQ8B6",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-11-06"
   },
   {
     "id": 810780519,
@@ -8877,6 +9660,19 @@
     "addedAt": "2026-11-25"
   },
   {
+    "id": 1699198044,
+    "title": "Die Fantastischen Vier",
+    "date": "2026-12-17",
+    "time": "20:00",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/die-fantastischen-vier-2/2026-12-17-2000",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-02"
+  },
+  {
     "id": 1534496998,
     "title": "Glenn Leonard’s Temptations RevueSupport: Susaye Greene",
     "date": "2026-12-17",
@@ -8902,25 +9698,12 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 1699198044,
-    "title": "Die Fantastischen Vier",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "locationId": 57,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/die-fantastischen-vier-2/2026-12-17-2000",
-    "spotifyUrl": "",
-    "source": "uberarena",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 1598746961,
     "title": "Red RHYTHM – Swing Dance Night",
     "date": "2026-12-17",
     "time": "20:30",
     "locationId": 6,
-    "type": "party",
+    "type": "konzert",
     "description": "",
     "ticketUrl": "https://frannz.eu/",
     "spotifyUrl": "",
@@ -9066,7 +9849,12 @@
     "ticketUrl": "https://mikropol-berlin.de/event/2026-12-18-half-me/",
     "spotifyUrl": "",
     "source": "mikropol",
-    "addedAt": "2026-10-07"
+    "addedAt": "2026-10-07",
+    "bandInfo": {
+      "genre": "Metalcore · Industrial Metal · Progressive Metalcore",
+      "text": "Band aus Hamburg (Deutschland), gegründet 2018.",
+      "wiki": ""
+    }
   },
   {
     "id": 16379373,
@@ -9157,7 +9945,12 @@
     "ticketUrl": "https://spirit-tickets.de/events/perkele-theater-tour-2027-berlin-special-guest-erection-ms33fe9o",
     "spotifyUrl": "",
     "source": "festsaal",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Punk",
+      "text": "Perkele ist eine Punk- und Oi!-Band aus Göteborg, die sich 1993 dort gründete. Perkele ist ein in wenig gehobenen Kreisen gebräuchlicher finnischer Fluch.",
+      "wiki": "https://de.wikipedia.org/wiki/Perkele_(Band)"
+    }
   },
   {
     "id": 1230011825,
@@ -9754,7 +10547,12 @@
     "ticketUrl": "https://www.tixforgigs.com/Event/70244",
     "spotifyUrl": "",
     "source": "festsaal",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Electropunk · Electronic · Indie Pop",
+      "text": "Frittenbude ist eine bayerische Band, deren Mitglieder mittlerweile in Berlin wohnen. Sie wird dem Genre Electropunk zugeordnet.",
+      "wiki": "https://de.wikipedia.org/wiki/Frittenbude_(Band)"
+    }
   },
   {
     "id": 1037547619,
@@ -10635,7 +11433,12 @@
     "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-8.html",
     "spotifyUrl": "",
     "source": "ilseserika",
-    "addedAt": "2026-11-07"
+    "addedAt": "2026-11-07",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Südkorea.",
+      "wiki": ""
+    }
   },
   {
     "id": 352477504,
@@ -11235,19 +12038,6 @@
     "addedAt": "2026-11-15"
   },
   {
-    "id": 2099333188,
-    "title": "B-Tight",
-    "date": "2026-12-28",
-    "time": "20:00",
-    "locationId": 10,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://columbia-theater.de/event/20261228-b-tight/",
-    "spotifyUrl": "",
-    "source": "columbiatheater",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 820862807,
     "title": "Matthias Reim",
     "date": "2026-12-28",
@@ -11258,6 +12048,19 @@
     "ticketUrl": "https://www.uber-arena.de/en/events/detail/matthias-reim-26/2026-12-28-2000",
     "spotifyUrl": "",
     "source": "uberarena",
+    "addedAt": "2026-11-02"
+  },
+  {
+    "id": 2099333188,
+    "title": "B-Tight",
+    "date": "2026-12-28",
+    "time": "20:00",
+    "locationId": 10,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://columbia-theater.de/event/20261228-b-tight/",
+    "spotifyUrl": "",
+    "source": "columbiatheater",
     "addedAt": "2026-11-02"
   },
   {
@@ -12319,7 +13122,12 @@
     "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-9.html",
     "spotifyUrl": "",
     "source": "ilseserika",
-    "addedAt": "2026-11-18"
+    "addedAt": "2026-11-18",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Südkorea.",
+      "wiki": ""
+    }
   },
   {
     "id": 1998185581,
@@ -12405,7 +13213,7 @@
     "date": "2027-01-08",
     "time": "19:30",
     "locationId": 58,
-    "type": "konzert",
+    "type": "sonstige",
     "description": "",
     "ticketUrl": "https://wowvariete.reservix.de/p/reservix/event/2505011",
     "spotifyUrl": "",
@@ -12547,7 +13355,7 @@
     "date": "2027-01-09",
     "time": "15:30",
     "locationId": 58,
-    "type": "konzert",
+    "type": "sonstige",
     "description": "",
     "ticketUrl": "https://wowvariete.reservix.de/p/reservix/event/2505013",
     "spotifyUrl": "",
@@ -12844,7 +13652,7 @@
     "date": "2027-01-10",
     "time": "11:30",
     "locationId": 58,
-    "type": "konzert",
+    "type": "sonstige",
     "description": "",
     "ticketUrl": "https://wowvariete.reservix.de/p/reservix/event/2505015",
     "spotifyUrl": "",
@@ -13463,19 +14271,6 @@
     "addedAt": "2026-10-07"
   },
   {
-    "id": 749080878,
-    "title": "Only Stillness",
-    "date": "2027-01-15",
-    "time": "20:00",
-    "locationId": 18,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.tixforgigs.com/de-de/Event/77419",
-    "spotifyUrl": "",
-    "source": "moritzbastei",
-    "addedAt": "2026-11-21"
-  },
-  {
     "id": 1135657102,
     "title": "Comedyflash",
     "date": "2027-01-15",
@@ -13551,7 +14346,12 @@
     "ticketUrl": "https://kunstfabrik-schlot.de/event/maria-baptist-orchestra-41/",
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
-    "addedAt": "2026-11-20"
+    "addedAt": "2026-11-20",
+    "bandInfo": {
+      "genre": "Jazz",
+      "text": "Orchester aus Deutschland.",
+      "wiki": ""
+    }
   },
   {
     "id": 1087315102,
@@ -13619,25 +14419,12 @@
     "addedAt": "2026-11-11"
   },
   {
-    "id": 830984278,
-    "title": "Historische Führung durch die Moritzbastei",
-    "date": "2027-01-16",
-    "time": "14:00",
-    "locationId": 18,
-    "type": "sonstige",
-    "description": "",
-    "ticketUrl": "https://www.moritzbastei.de/event/special/2027-01-16/historische-fuehrung-durch-die-moritzbastei-282",
-    "spotifyUrl": "",
-    "source": "moritzbastei",
-    "addedAt": "2026-11-28"
-  },
-  {
     "id": 1556596554,
     "title": "WOW Varieté",
     "date": "2027-01-16",
     "time": "15:30",
     "locationId": 58,
-    "type": "konzert",
+    "type": "sonstige",
     "description": "",
     "ticketUrl": "https://wowvariete.reservix.de/p/reservix/event/2505017",
     "spotifyUrl": "",
@@ -13681,19 +14468,6 @@
     "ticketUrl": "https://feverup.com/de/berlin/venue/theather-im-delphi",
     "spotifyUrl": "",
     "addedAt": "2026-11-02"
-  },
-  {
-    "id": 785957172,
-    "title": "Karli Comedy Show | Comedy Happy Hour",
-    "date": "2027-01-16",
-    "time": "18:00",
-    "locationId": 18,
-    "type": "sonstige",
-    "description": "",
-    "ticketUrl": "https://www.moritzbastei.de/event/spoken_word/2027-01-16/karli-comedy-show-comedy-happy-hour-2",
-    "spotifyUrl": "",
-    "source": "moritzbastei",
-    "addedAt": "2026-11-28"
   },
   {
     "id": 214781081,
@@ -13824,19 +14598,6 @@
     "spotifyUrl": "",
     "source": "huxleys",
     "addedAt": "2026-11-28"
-  },
-  {
-    "id": 157356685,
-    "title": "Grausame Töchter  + Special Guest: VAMPYROS LESBOS",
-    "date": "2027-01-16",
-    "time": "20:00",
-    "locationId": 18,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim-light.com/de/a/5c7ffae04d96f500018ae55f/e/6a55f3be8728b2492791ab67",
-    "spotifyUrl": "",
-    "source": "moritzbastei",
-    "addedAt": "2026-11-21"
   },
   {
     "id": 173443716,
@@ -13974,7 +14735,7 @@
     "date": "2027-01-17",
     "time": "11:30",
     "locationId": 58,
-    "type": "konzert",
+    "type": "sonstige",
     "description": "",
     "ticketUrl": "https://wowvariete.reservix.de/p/reservix/event/2505019",
     "spotifyUrl": "",
@@ -14164,19 +14925,6 @@
     "addedAt": "2026-11-15"
   },
   {
-    "id": 1195600044,
-    "title": "Götz Widmann",
-    "date": "2027-01-19",
-    "time": "20:00",
-    "locationId": 18,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.tixforgigs.com/de-de/Event/71218",
-    "spotifyUrl": "",
-    "source": "moritzbastei",
-    "addedAt": "2026-11-21"
-  },
-  {
     "id": 218714370,
     "title": "7:77 - Die Open Stage mit Andrea Baccomo",
     "date": "2027-01-19",
@@ -14279,19 +15027,6 @@
     "spotifyUrl": "",
     "source": "taeubchenthal",
     "addedAt": "2026-11-02"
-  },
-  {
-    "id": 964298814,
-    "title": "Götz Widmann",
-    "date": "2027-01-20",
-    "time": "20:00",
-    "locationId": 18,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.tixforgigs.com/de-de/Event/71221",
-    "spotifyUrl": "",
-    "source": "moritzbastei",
-    "addedAt": "2026-11-21"
   },
   {
     "id": 136339945,
@@ -14447,7 +15182,12 @@
     "ticketUrl": "https://badehaus.tickettoaster.de/produkte/572-tickets-skazka-orchestra-badehaus-berlin-am-22-01-2027",
     "spotifyUrl": "",
     "source": "badehaus",
-    "addedAt": "2026-11-11"
+    "addedAt": "2026-11-11",
+    "bandInfo": {
+      "genre": "",
+      "text": "Band aus Deutschland, gegründet 2007.",
+      "wiki": ""
+    }
   },
   {
     "id": 56074719,
@@ -14714,7 +15454,7 @@
     "date": "2027-01-23",
     "time": "23:00",
     "locationId": 4,
-    "type": "party",
+    "type": "konzert",
     "description": "",
     "ticketUrl": "https://privatclub-berlin.de/event/the-hip-city-soul-club-6-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
     "spotifyUrl": "",
@@ -14942,19 +15682,6 @@
     "addedAt": "2026-11-15"
   },
   {
-    "id": 1093707975,
-    "title": "Michael Mittermeier",
-    "date": "2027-01-26",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/en/event/michael-mittermeier-oldboy-sind-wir-bald-da-waschhaus-potsdam-21472721/",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06"
-  },
-  {
     "id": 1830715674,
     "title": "aespa",
     "date": "2027-01-26",
@@ -14966,6 +15693,19 @@
     "spotifyUrl": "",
     "source": "uberarena",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 1093707975,
+    "title": "Michael Mittermeier",
+    "date": "2027-01-26",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/en/event/michael-mittermeier-oldboy-sind-wir-bald-da-waschhaus-potsdam-21472721/",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-11-06"
   },
   {
     "id": 816581054,
@@ -15562,7 +16302,12 @@
     "ticketUrl": "https://www.lb-events.de/de/veranstaltungen/fancy-1.html",
     "spotifyUrl": "",
     "source": "felsenkeller",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Euro-Disco",
+      "text": "Fancy ist ein deutscher Musiker, Sänger und Musikproduzent. In den 1980er Jahren hatte er internationalen Erfolg mit verschiedenen Euro-Disco-Hits.",
+      "wiki": "https://de.wikipedia.org/wiki/Fancy_(S%C3%A4nger)"
+    }
   },
   {
     "id": 707277709,
@@ -17517,7 +18262,7 @@
     "date": "2027-02-13",
     "time": "14:00",
     "locationId": 14,
-    "type": "party",
+    "type": "konzert",
     "description": "Disco",
     "ticketUrl": "https://www.tixforgigs.com/Event/77431?af=cwduw3m5zhp3&saf=uk36r6q",
     "spotifyUrl": "",
@@ -18356,19 +19101,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 274988741,
-    "title": "John Summit",
-    "date": "2027-02-18",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/john-summit-ufo-2027-02-18",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 668534519,
     "title": "Betti Kruse",
     "date": "2027-02-18",
@@ -18393,6 +19125,19 @@
     "spotifyUrl": "",
     "source": "columbiatheater",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 274988741,
+    "title": "John Summit",
+    "date": "2027-02-18",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/john-summit-ufo-2027-02-18",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 1689159907,
@@ -18861,19 +19606,6 @@
     "addedAt": "2026-10-21"
   },
   {
-    "id": 1313603170,
-    "title": "Chase & Status",
-    "date": "2027-02-20",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/chase-status-ufo-2027-02-20",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 1458902859,
     "title": "Frozen Soul",
     "date": "2027-02-20",
@@ -18885,6 +19617,19 @@
     "spotifyUrl": "",
     "source": "columbiatheater",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 1313603170,
+    "title": "Chase & Status",
+    "date": "2027-02-20",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/chase-status-ufo-2027-02-20",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 882873498,
@@ -19106,19 +19851,6 @@
     "addedAt": "2026-10-07"
   },
   {
-    "id": 1795380091,
-    "title": "Ballet Of Lights",
-    "date": "2027-02-21",
-    "time": "20:00",
-    "locationId": 10,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://columbia-theater.de/event/20270221-ballet-of-lights/",
-    "spotifyUrl": "",
-    "source": "columbiatheater",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 1242911934,
     "title": "RUSH",
     "date": "2027-02-21",
@@ -19129,6 +19861,19 @@
     "ticketUrl": "https://www.uber-arena.de/en/events/detail/rush-berlin/2027-02-21-2000",
     "spotifyUrl": "",
     "source": "uberarena",
+    "addedAt": "2026-11-02"
+  },
+  {
+    "id": 1795380091,
+    "title": "Ballet Of Lights",
+    "date": "2027-02-21",
+    "time": "20:00",
+    "locationId": 10,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://columbia-theater.de/event/20270221-ballet-of-lights/",
+    "spotifyUrl": "",
+    "source": "columbiatheater",
     "addedAt": "2026-11-02"
   },
   {
@@ -19495,19 +20240,6 @@
     "addedAt": "2026-11-06"
   },
   {
-    "id": 157863661,
-    "title": "Manowar",
-    "date": "2027-02-24",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/manowar",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 1717286794,
     "title": "Jaill",
     "date": "2027-02-24",
@@ -19519,6 +20251,19 @@
     "spotifyUrl": "",
     "source": "columbiatheater",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 157863661,
+    "title": "Manowar",
+    "date": "2027-02-24",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/manowar",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 1497784287,
@@ -21111,7 +21856,12 @@
     "ticketUrl": "https://www.astra-berlin.de/events/2027-03-06-anda-morts",
     "spotifyUrl": "",
     "source": "astra",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musikprojekt aus Österreich.",
+      "wiki": ""
+    }
   },
   {
     "id": 1049195517,
@@ -21178,19 +21928,6 @@
     "addedAt": "2026-11-01"
   },
   {
-    "id": 1950040374,
-    "title": "Kool & The Gang",
-    "date": "2027-03-06",
-    "time": "20:00",
-    "locationId": 54,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/kool-the-gang-max-schmeling-halle-2027-03-06",
-    "spotifyUrl": "",
-    "source": "max-schmeling-halle",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 755675933,
     "title": "Carlito",
     "date": "2027-03-06",
@@ -21215,6 +21952,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 1950040374,
+    "title": "Kool & The Gang",
+    "date": "2027-03-06",
+    "time": "20:00",
+    "locationId": 54,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/kool-the-gang-max-schmeling-halle-2027-03-06",
+    "spotifyUrl": "",
+    "source": "max-schmeling-halle",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 643489088,
@@ -21994,6 +22744,19 @@
     "addedAt": "2026-11-25"
   },
   {
+    "id": 617736245,
+    "title": "Teddy Swims",
+    "date": "2027-03-11",
+    "time": "20:00",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/teddy-swims/2027-03-11-2000",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-02"
+  },
+  {
     "id": 1603476598,
     "title": "Schwarze Grütze",
     "date": "2027-03-11",
@@ -22017,19 +22780,6 @@
     "ticketUrl": "https://columbia-theater.de/event/20270311-traenen/",
     "spotifyUrl": "",
     "source": "columbiatheater",
-    "addedAt": "2026-11-02"
-  },
-  {
-    "id": 617736245,
-    "title": "Teddy Swims",
-    "date": "2027-03-11",
-    "time": "20:00",
-    "locationId": 57,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/teddy-swims/2027-03-11-2000",
-    "spotifyUrl": "",
-    "source": "uberarena",
     "addedAt": "2026-11-02"
   },
   {
@@ -22226,6 +22976,19 @@
     "addedAt": "2026-09-27"
   },
   {
+    "id": 1654236736,
+    "title": "Xavier Naidoo",
+    "date": "2027-03-12",
+    "time": "20:00",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/xavier-naidoo-2027/2027-03-12-2000",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-06"
+  },
+  {
     "id": 1455202685,
     "title": "Saint Etienne",
     "date": "2027-03-12",
@@ -22249,19 +23012,6 @@
     "spotifyUrl": "",
     "source": "columbiatheater",
     "addedAt": "2026-11-02"
-  },
-  {
-    "id": 1654236736,
-    "title": "Xavier Naidoo",
-    "date": "2027-03-12",
-    "time": "20:00",
-    "locationId": 57,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/xavier-naidoo-2027/2027-03-12-2000",
-    "spotifyUrl": "",
-    "source": "uberarena",
-    "addedAt": "2026-11-06"
   },
   {
     "id": 1605496030,
@@ -23246,19 +23996,6 @@
     "addedAt": "2026-10-07"
   },
   {
-    "id": 293050161,
-    "title": "Kirsten Fuchs",
-    "date": "2027-03-18",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://t.rausgegangen.de/tickets/kirsten-fuchs-2",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06"
-  },
-  {
     "id": 38507416,
     "title": "Maite Kelly",
     "date": "2027-03-18",
@@ -23270,6 +24007,19 @@
     "spotifyUrl": "",
     "source": "uberarena",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 293050161,
+    "title": "Kirsten Fuchs",
+    "date": "2027-03-18",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://t.rausgegangen.de/tickets/kirsten-fuchs-2",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-11-06"
   },
   {
     "id": 539720315,
@@ -23646,19 +24396,6 @@
     "addedAt": "2026-11-06"
   },
   {
-    "id": 429995761,
-    "title": "THE DEAD DAISIES FEATURING KELLY HANSEN",
-    "date": "2027-03-20",
-    "time": "20:00",
-    "locationId": 10,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://columbia-theater.de/event/20270320-the-dead-daisies-featuring-kelly-hansen/",
-    "spotifyUrl": "",
-    "source": "columbiatheater",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 1412581907,
     "title": "James Blunt",
     "date": "2027-03-20",
@@ -23669,6 +24406,19 @@
     "ticketUrl": "https://www.uber-arena.de/en/events/detail/james-blunt-berlin/2027-03-20-2000",
     "spotifyUrl": "",
     "source": "uberarena",
+    "addedAt": "2026-11-02"
+  },
+  {
+    "id": 429995761,
+    "title": "THE DEAD DAISIES FEATURING KELLY HANSEN",
+    "date": "2027-03-20",
+    "time": "20:00",
+    "locationId": 10,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://columbia-theater.de/event/20270320-the-dead-daisies-featuring-kelly-hansen/",
+    "spotifyUrl": "",
+    "source": "columbiatheater",
     "addedAt": "2026-11-02"
   },
   {
@@ -24072,19 +24822,6 @@
     "addedAt": "2026-11-07"
   },
   {
-    "id": 888684244,
-    "title": "BHZ",
-    "date": "2027-03-25",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/bhz-ufo-2027-03-25",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 196661891,
     "title": "KMFDM",
     "date": "2027-03-25",
@@ -24096,6 +24833,19 @@
     "spotifyUrl": "",
     "source": "columbiatheater",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 888684244,
+    "title": "BHZ",
+    "date": "2027-03-25",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/bhz-ufo-2027-03-25",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 1939472231,
@@ -24733,19 +25483,6 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 1480200304,
-    "title": "Megadeth",
-    "date": "2027-04-01",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/megadeth-ufo-2027-04-01",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 1273221715,
     "title": "CLAIR OBSCUR: EXPEDITION 33 - A PAINTED SYMPHONY",
     "date": "2027-04-01",
@@ -24757,6 +25494,19 @@
     "spotifyUrl": "",
     "source": "uberarena",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 1480200304,
+    "title": "Megadeth",
+    "date": "2027-04-01",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/megadeth-ufo-2027-04-01",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 1423665659,
@@ -24940,19 +25690,6 @@
     "addedAt": "2026-11-08"
   },
   {
-    "id": 1354475027,
-    "title": "Samra & Capital Bra",
-    "date": "2027-04-02",
-    "time": "20:00",
-    "locationId": 54,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/samra-capital-bra-max-schmeling-halle-2027-04-02",
-    "spotifyUrl": "",
-    "source": "max-schmeling-halle",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 1524239872,
     "title": "Kontrollverlust",
     "date": "2027-04-02",
@@ -24964,6 +25701,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 1354475027,
+    "title": "Samra & Capital Bra",
+    "date": "2027-04-02",
+    "time": "20:00",
+    "locationId": 54,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/samra-capital-bra-max-schmeling-halle-2027-04-02",
+    "spotifyUrl": "",
+    "source": "max-schmeling-halle",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 321870144,
@@ -25134,19 +25884,6 @@
     "addedAt": "2026-10-07"
   },
   {
-    "id": 1723912918,
-    "title": "AK Ausserkontrolle",
-    "date": "2027-04-03",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/ak-ausserkontrolle-ufo-2027-04-03",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 978745001,
     "title": "ASP",
     "date": "2027-04-03",
@@ -25158,6 +25895,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 1723912918,
+    "title": "AK Ausserkontrolle",
+    "date": "2027-04-03",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/ak-ausserkontrolle-ufo-2027-04-03",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 238944388,
@@ -25238,6 +25988,18 @@
     "addedAt": "2026-10-14"
   },
   {
+    "id": 559990897,
+    "title": "The Pineapple Thief",
+    "date": "2027-04-04",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 30,
+    "source": "metropol",
+    "ticketUrl": "https://metropol-berlin.de/event/2027-04-04-the-pineapple-thief",
+    "spotifyUrl": "",
+    "addedAt": "2026-09-09"
+  },
+  {
     "id": 902277711,
     "title": "Trettmann",
     "date": "2027-04-04",
@@ -25249,18 +26011,6 @@
     "spotifyUrl": "",
     "source": "ufo",
     "addedAt": "2026-11-01"
-  },
-  {
-    "id": 559990897,
-    "title": "The Pineapple Thief",
-    "date": "2027-04-04",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 30,
-    "source": "metropol",
-    "ticketUrl": "https://metropol-berlin.de/event/2027-04-04-the-pineapple-thief",
-    "spotifyUrl": "",
-    "addedAt": "2026-09-09"
   },
   {
     "id": 1346301370,
@@ -25377,6 +26127,19 @@
     "spotifyUrl": "",
     "source": "tempodrom",
     "addedAt": "2026-08-17"
+  },
+  {
+    "id": 1574835877,
+    "title": "ATEEZ",
+    "date": "2027-04-07",
+    "time": "19:30",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/ateez-2027/2027-04-07-1930",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-28"
   },
   {
     "id": 1615610901,
@@ -25755,19 +26518,6 @@
     "addedAt": "2026-11-11"
   },
   {
-    "id": 431188216,
-    "title": "die ärzte",
-    "date": "2027-04-09",
-    "time": "20:00",
-    "locationId": 54,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/die-aerzte-max-schmeling-halle-2027-04-09",
-    "spotifyUrl": "",
-    "source": "max-schmeling-halle",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 566200831,
     "title": "Mamma Mia Party",
     "date": "2027-04-09",
@@ -25779,6 +26529,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 431188216,
+    "title": "die ärzte",
+    "date": "2027-04-09",
+    "time": "20:00",
+    "locationId": 54,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/die-aerzte-max-schmeling-halle-2027-04-09",
+    "spotifyUrl": "",
+    "source": "max-schmeling-halle",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 1665890575,
@@ -26000,19 +26763,6 @@
     "addedAt": "2026-11-15"
   },
   {
-    "id": 784934854,
-    "title": "PA69",
-    "date": "2027-04-10",
-    "time": "20:00",
-    "locationId": 55,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.velodrom.de/events/event/pa69-velodrom-2027-04-10",
-    "spotifyUrl": "",
-    "source": "velodrom",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 1261599022,
     "title": "KAMERUN QRELLA GROUP",
     "date": "2027-04-10",
@@ -26024,6 +26774,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 784934854,
+    "title": "PA69",
+    "date": "2027-04-10",
+    "time": "20:00",
+    "locationId": 55,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.velodrom.de/events/event/pa69-velodrom-2027-04-10",
+    "spotifyUrl": "",
+    "source": "velodrom",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 941918177,
@@ -26906,6 +27669,18 @@
     "addedAt": "2026-08-17"
   },
   {
+    "id": 1741883561,
+    "title": "Daniel Norgren",
+    "date": "2027-04-16",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 30,
+    "source": "metropol",
+    "ticketUrl": "https://metropol-berlin.de/event/2027-04-16-daniel-norgren",
+    "spotifyUrl": "",
+    "addedAt": "2026-11-01"
+  },
+  {
     "id": 1192051608,
     "title": "2HOLLIS",
     "date": "2027-04-16",
@@ -26916,18 +27691,6 @@
     "ticketUrl": "https://www.ufo-velodrom.de/events/event/2hollis-ufo-2027-04-16",
     "spotifyUrl": "",
     "source": "ufo",
-    "addedAt": "2026-11-01"
-  },
-  {
-    "id": 1741883561,
-    "title": "Daniel Norgren",
-    "date": "2027-04-16",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 30,
-    "source": "metropol",
-    "ticketUrl": "https://metropol-berlin.de/event/2027-04-16-daniel-norgren",
-    "spotifyUrl": "",
     "addedAt": "2026-11-01"
   },
   {
@@ -27124,19 +27887,6 @@
     "addedAt": "2026-08-17"
   },
   {
-    "id": 404841951,
-    "title": "Thirty Seconds To Mars",
-    "date": "2027-04-18",
-    "time": "20:00",
-    "locationId": 55,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.velodrom.de/events/event/thirty-seconds-to-mars-velodrom-2027-04-18",
-    "spotifyUrl": "",
-    "source": "velodrom",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 1710285563,
     "title": "Nichtseattle",
     "date": "2027-04-18",
@@ -27161,6 +27911,19 @@
     "spotifyUrl": "",
     "source": "nato",
     "addedAt": "2026-10-25"
+  },
+  {
+    "id": 404841951,
+    "title": "Thirty Seconds To Mars",
+    "date": "2027-04-18",
+    "time": "20:00",
+    "locationId": 55,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.velodrom.de/events/event/thirty-seconds-to-mars-velodrom-2027-04-18",
+    "spotifyUrl": "",
+    "source": "velodrom",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 518388325,
@@ -27535,7 +28298,12 @@
     "ticketUrl": "https://www.taeubchenthal.com/programm/dreiviertelblut-leipzig-2027",
     "spotifyUrl": "",
     "source": "taeubchenthal",
-    "addedAt": "2026-11-02"
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "",
+      "text": "Dreiviertelblut ist eine Band aus Oberbayern. Die Band bezeichnet ihre Musik als „folklorefreie Volksmusik“.",
+      "wiki": "https://de.wikipedia.org/wiki/Dreiviertelblut"
+    }
   },
   {
     "id": 600569496,
@@ -27627,6 +28395,19 @@
     "spotifyUrl": "",
     "source": "peter-edel",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1314741327,
+    "title": "Chase Atlantic",
+    "date": "2027-04-22",
+    "time": "20:00",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/chase-atlantic-2027/2027-04-22-2000",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-28"
   },
   {
     "id": 1724245845,
@@ -29374,6 +30155,19 @@
     "addedAt": "2026-11-15"
   },
   {
+    "id": 55262890,
+    "title": "Gracie Abrams",
+    "date": "2027-05-12",
+    "time": "20:00",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/gracie-abrams/2027-05-12-2000",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-02"
+  },
+  {
     "id": 1600386665,
     "title": "Hilary Duff",
     "date": "2027-05-12",
@@ -29397,19 +30191,6 @@
     "ticketUrl": "https://columbia-theater.de/event/20270512-electric-light-orchestra-cutting-crew/",
     "spotifyUrl": "",
     "source": "columbiatheater",
-    "addedAt": "2026-11-02"
-  },
-  {
-    "id": 55262890,
-    "title": "Gracie Abrams",
-    "date": "2027-05-12",
-    "time": "20:00",
-    "locationId": 57,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/gracie-abrams/2027-05-12-2000",
-    "spotifyUrl": "",
-    "source": "uberarena",
     "addedAt": "2026-11-02"
   },
   {
@@ -30551,18 +31332,6 @@
     "addedAt": "2026-11-18"
   },
   {
-    "id": 768419197,
-    "title": "ALLAH-LAS",
-    "date": "2027-06-01",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 30,
-    "source": "metropol",
-    "ticketUrl": "https://metropol-berlin.de/event/2027-06-01-allah-las",
-    "spotifyUrl": "",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 1945817483,
     "title": "Rod Stewart",
     "date": "2027-06-01",
@@ -30574,6 +31343,18 @@
     "spotifyUrl": "",
     "source": "uberarena",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 768419197,
+    "title": "ALLAH-LAS",
+    "date": "2027-06-01",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 30,
+    "source": "metropol",
+    "ticketUrl": "https://metropol-berlin.de/event/2027-06-01-allah-las",
+    "spotifyUrl": "",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 2133246707,
@@ -30908,7 +31689,12 @@
     "ticketUrl": "https://www.tempodrom.de/event/lisa_eckhart_2027-06-17_20/",
     "spotifyUrl": "",
     "source": "tempodrom",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Cabaret · Comedy · Kabarett",
+      "text": "Lisa Eckhart ist eine österreichische Kabarettistin, Poetry-Slammerin und Romanautorin. Sie nutzt Tabubrüche als ständig wiederkehrendes Stilmittel.",
+      "wiki": "https://de.wikipedia.org/wiki/Lisa_Eckhart"
+    }
   },
   {
     "id": 1478098239,
@@ -30973,7 +31759,12 @@
     "ticketUrl": "https://www.tempodrom.de/event/lisa_eckhart_2027-06-18_20/",
     "spotifyUrl": "",
     "source": "tempodrom",
-    "addedAt": "2026-08-17"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Cabaret · Comedy · Kabarett",
+      "text": "Lisa Eckhart ist eine österreichische Kabarettistin, Poetry-Slammerin und Romanautorin. Sie nutzt Tabubrüche als ständig wiederkehrendes Stilmittel.",
+      "wiki": "https://de.wikipedia.org/wiki/Lisa_Eckhart"
+    }
   },
   {
     "id": 483697854,
@@ -31519,7 +32310,12 @@
     "ticketUrl": "https://www.tempodrom.de/event/helge_schneider_2027-09-03_20/",
     "spotifyUrl": "",
     "source": "tempodrom",
-    "addedAt": "2026-11-04"
+    "addedAt": "2026-11-04",
+    "bandInfo": {
+      "genre": "Comedy · Jazz · Kabarett",
+      "text": "Helge Schneider ist ein deutscher Musiker, Komiker, Kabarettist, Schriftsteller, Film- und Theaterregisseur und Schauspieler.",
+      "wiki": "https://de.wikipedia.org/wiki/Helge_Schneider"
+    }
   },
   {
     "id": 644856728,
@@ -31558,7 +32354,12 @@
     "ticketUrl": "https://www.tempodrom.de/event/helge_schneider_2027-09-04_20/",
     "spotifyUrl": "",
     "source": "tempodrom",
-    "addedAt": "2026-11-04"
+    "addedAt": "2026-11-04",
+    "bandInfo": {
+      "genre": "Comedy · Jazz · Kabarett",
+      "text": "Helge Schneider ist ein deutscher Musiker, Komiker, Kabarettist, Schriftsteller, Film- und Theaterregisseur und Schauspieler.",
+      "wiki": "https://de.wikipedia.org/wiki/Helge_Schneider"
+    }
   },
   {
     "id": 77385292,
@@ -32323,19 +33124,6 @@
     "addedAt": "2026-08-17"
   },
   {
-    "id": 1184615382,
-    "title": "SIDO",
-    "date": "2027-10-08",
-    "time": "20:00",
-    "locationId": 54,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/sido-max-schmeling-halle-2027-09-24",
-    "spotifyUrl": "",
-    "source": "max-schmeling-halle",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 1206816409,
     "title": "Mamma Mia Party",
     "date": "2027-10-08",
@@ -32347,6 +33135,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1184615382,
+    "title": "SIDO",
+    "date": "2027-10-08",
+    "time": "20:00",
+    "locationId": 54,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/sido-max-schmeling-halle-2027-09-24",
+    "spotifyUrl": "",
+    "source": "max-schmeling-halle",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 1268103004,
@@ -33009,19 +33810,6 @@
     "addedAt": "2026-08-28"
   },
   {
-    "id": 219181137,
-    "title": "MATTERZ",
-    "date": "2027-10-29",
-    "time": "20:00",
-    "locationId": 10,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://columbia-theater.de/event/20271029-matterz/",
-    "spotifyUrl": "",
-    "source": "columbiatheater",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 1850880496,
     "title": "POWERWOLF",
     "date": "2027-10-29",
@@ -33035,6 +33823,19 @@
     "addedAt": "2026-11-15"
   },
   {
+    "id": 219181137,
+    "title": "MATTERZ",
+    "date": "2027-10-29",
+    "time": "20:00",
+    "locationId": 10,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://columbia-theater.de/event/20271029-matterz/",
+    "spotifyUrl": "",
+    "source": "columbiatheater",
+    "addedAt": "2026-11-02"
+  },
+  {
     "id": 1035337303,
     "title": "Chapo102",
     "date": "2027-10-30",
@@ -33045,7 +33846,12 @@
     "ticketUrl": "https://www.uber-eats-music-hall.de/events/detail/chapo102/2027-10-30-1900",
     "spotifyUrl": "",
     "source": "ubereatsmusichall",
-    "addedAt": "2026-11-25"
+    "addedAt": "2026-11-25",
+    "bandInfo": {
+      "genre": "Hip Hop",
+      "text": "",
+      "wiki": ""
+    }
   },
   {
     "id": 1345036848,
