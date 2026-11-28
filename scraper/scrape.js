@@ -12,6 +12,8 @@ if (existsSync(envPath)) {
   })
 }
 import ICAL from 'ical.js'
+import { stripEdgeEmoji } from '../src/artists.js'
+import { addBandInfo } from './bandinfo.js'
 import fs from 'fs'
 import path from 'path'
 // Ziel-Venue aus Verlegungs-Hinweisen ("Die Show wird aus dem Hole44 in das Mikropol verlegt!",
@@ -30,16 +32,8 @@ function relocationTarget(text) {
   return m ? relocationVenues.find(([re]) => re.test(m[1]))?.[1] ?? null : null
 }
 
-// Emojis (samt Variation Selector/Joiner/Flaggen) und Leerraum am Anfang/Ende eines Namens entfernen
-// ("🔥 Band 🎶" -> "Band"); Emojis mitten im Namen bleiben. Bleibt nichts übrig, gilt das Original.
-// Dieselbe Logik wie stripEdgeEmoji() in src/app.js. Die Event-ID bleibt davon unberührt (stableId
+// stripEdgeEmoji: Emojis am Namensrand weg. Die Event-ID bleibt davon unberührt (stableId
 // normalisiert auf [a-z0-9]), Merkliste/"dabei" verlieren also keine Events.
-const EMOJI_CLASS = '\\p{Extended_Pictographic}\\p{Emoji_Modifier}\\u200d\\ufe0f\\u{1F1E6}-\\u{1F1FF}'
-const EDGE_EMOJI_RE = new RegExp(`^[\\s${EMOJI_CLASS}]+|[\\s${EMOJI_CLASS}]+$`, 'gu')
-function stripEdgeEmoji(name) {
-  const str = String(name ?? '')
-  return str.replace(EDGE_EMOJI_RE, '') || str.trim()
-}
 
 function detectType(title, description = '') {
   const t = (title + ' ' + description).toLowerCase()
@@ -52,16 +46,14 @@ function detectType(title, description = '') {
   ]
   const partyKeywords = [
     'party', 'club night', 'clubnight', 'dj set', 'dj-set', 'rave',
-    'techno', 'house night', 'disco', 'dancehall', 'club event',
-    'klubnacht', 'tanznacht', 'dance night', 'soul club', 'all night long',
-    'karaoke', 'tanztee', ' b2b '
+    'techno', 'house night', 'disco', 'dancehall', 'club event'
   ]
   // "Konzert" im Titel ist eindeutig ("Weihnachtskonzert", "Benefiz Konzert"), auch wenn "Salsa" o. Ä. dabeisteht
   if (/konzert/i.test(title)) return 'konzert'
   // "kino" nur am Wortanfang: sonst wird der Sänger "Alkinoos Ioannidis" zur Sonstiges-Veranstaltung
   if (/\bkino/.test(t)) return 'sonstige'
-  // DJ als Hauptact ("DJ Koze"); "Band + DJ X" bleibt Konzert, dort ist der DJ nur Aftershow
-  if (/^dj\s/.test(t)) return 'party'
+  // Varieté-Shows sind Sonstiges, außer der Titel weist erkennbar auf eine Band hin ("Varieté Band live")
+  if (/vari[eé]t[eé]/.test(t) && !/\b(live|band|orchester|feat\.?|tour)\b/.test(t)) return 'sonstige'
   // Bewusst Teilstring-Abgleich: deutsche Komposita ("Neujahrsflohmarkt", "Indieparty", "Filmquiz")
   // sind die Regel. Nur "rave" braucht eine Wortgrenze, sonst werden "Travelling Wilburys",
   // "Graveyard" oder "Brave Rival" zur Party.
@@ -3759,9 +3751,9 @@ async function main() {
   const MUSIC = /party|konzert|festival|\blive\b|\bdjs?\b/i
   allEvents = allEvents.filter(e => !NOT_MUSIC.test(e.title) && !(NOT_MUSIC.test(e.description || '') && e.type !== 'party' && !MUSIC.test(e.description)))
 
-  // Viele Venue-Scraper setzen pauschal "konzert": Titel nochmal durch detectType (nur Titel,
-  // Beschreibungen nennen oft "Aftershow-Party" o. Ä. bei echten Konzerten)
-  for (const e of allEvents) if (e.type === 'konzert') e.type = detectType(e.title, '')
+  // Viele Venue-Scraper setzen pauschal "konzert": Titel nochmal durch detectType, aber nur Richtung
+  // "sonstige" (Varieté, Circus, Filmtour …). Konzert -> Party war zu ungenau (Konzerte mit DJ-Set danach).
+  for (const e of allEvents) if (e.type === 'konzert' && detectType(e.title, '') === 'sonstige') e.type = 'sonstige'
 
   // Verlegungs-Hinweise aus den Listen (relocatedTo): Nennt irgendeine Quelle für Datum + Artist
   // ein Ziel-Venue, gilt nur der Eintrag dort - auch wenn das alte Venue selbst keinen Hinweis
@@ -3873,6 +3865,8 @@ allEvents = allEvents.map(e => ({ id: stableId(e.date + '|' + e.title + '|' + e.
     ...e,
     addedAt: oldMap.get(e.date + '|' + e.title + '|' + e.locationId) || todayStr
   }))
+  // Kurzinfo zum Hauptact (MusicBrainz/Wikipedia, Cache in band-cache.json); Fehler dort kosten nur die Kurzinfo
+  try { await addBandInfo(allEvents) } catch (err) { console.log('  Band-Infos übersprungen:', err.message) }
   fs.writeFileSync(outPath, JSON.stringify(allEvents, null, 2), 'utf-8')
   console.log(`\n✅ Fertig! ${allEvents.length} Events gespeichert → public/events.json`)
 }

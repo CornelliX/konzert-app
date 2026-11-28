@@ -1,6 +1,7 @@
 import { getLocations, getEvents, saveData, loadData } from './data.js'
 import { loadManualEvents, loadBookmarks, toggleBookmark, loadRadar, addRadarArtist, addRadarArtistIfNew, removeRadarArtist, loadHistory, addHistoryEntry, removeHistoryEntry, removeHistoryEntryByEventId, updateHistoryRating, getUser, peekUser, signInWithEmail, verifyOtp, signOut, localToday, loadProfile, saveProfile, loadCommunityHistories, loadPeerPrefs, savePeerPref, loadEventMarks, loadCommunityBookmarks, updateHistoryEntry, uploadHistoryPhoto, removeHistoryPhotos, setHistoryPhotos } from './supabase.js'
 import { resizeToJpeg, primePhoto, photoUrl, isPhotoPath } from './photos.js'
+import { ACT_SEPARATOR_SOURCE, stripEdgeEmoji, extractArtists, looksLikeNonMusicEvent } from './artists.js'
 
 // ISO-Datum + HH:MM sortiert als String korrekt; new Date(date + 'T' + time) wäre bei Events ohne
 // Uhrzeit "Invalid Date" (NaN im Vergleich) und würde die Reihenfolge durcheinanderbringen
@@ -50,46 +51,6 @@ function spotifySearchUrl(title) {
   return `https://open.spotify.com/search/${encodeURIComponent(core || title)}`
 }
 
-// Trennzeichen zwischen Hauptact und Support-Act(s)/Zusätzen in einem Lineup-Titel - von
-// extractArtists() (bereinigte Künstlernamen für Spotify/Radar/History) und renderTitleHtml()
-// (Fett/Mager-Darstellung bei unverändertem Original-Text) gemeinsam genutzt, damit beide
-// Stellen konsistent erkennen, wo der Hauptact endet.
-const ACT_SEPARATOR_SOURCE = '\\s*\\+\\s*|\\s+feat\\.?\\s+|\\s+ft\\.?\\s+|\\s+w\\/\\s+|,?\\s*support:?\\s+|\\s+special\\s+guests?:?\\s+|\\s+mit\\s+'
-const ACT_SEPARATOR_RE = new RegExp(ACT_SEPARATOR_SOURCE, 'i')
-
-// Emojis (samt Variation Selector/Joiner/Flaggen) und Leerraum am Anfang/Ende eines Künstlernamens
-// entfernen ("🔥 Band 🎶" -> "Band"); Emojis mitten im Namen bleiben. Bleibt nichts übrig, gilt das Original.
-const EMOJI_CLASS = '\\p{Extended_Pictographic}\\p{Emoji_Modifier}\\u200d\\ufe0f\\u{1F1E6}-\\u{1F1FF}'
-const EDGE_EMOJI_RE = new RegExp(`^[\\s${EMOJI_CLASS}]+|[\\s${EMOJI_CLASS}]+$`, 'gu')
-function stripEdgeEmoji(name) {
-  const str = String(name ?? '')
-  return str.replace(EDGE_EMOJI_RE, '') || str.trim()
-}
-
-// Platzhalter statt echter Künstlernamen ("Monad + tba.") - kein eigener Act
-const ACT_PLACEHOLDER = /^(?:t\.?\s?b\.?\s?[acd]\.?|n\.?\s?n\.?|special\s+guests?|support|guests?|gäste|und\s+weitere|u\.?\s?a\.?|\.{2,}|…)$/i
-
-// Erkennt mehrere im Titel genannte Künstler (Vorband + Hauptact etc.), z.B.
-// "Enter Shikari + Holding Absence + The Callous Daoboys" -> 3 Namen. Bewusst kein Split
-// an "/" (anders als spotifySearchUrl oben), da das echte Bandnamen wie "AC/DC" zerreißen
-// würde - hier soll nur bei eindeutigen Mehrfach-Lineup-Trennern aufgesplittet werden.
-function extractArtists(title) {
-  let core = String(title || '')
-  const prefixMatch = core.match(/^.+?\s+(?:presents?|präsentiert|lädt\s+ein)\s*:\s*(.+)$/i)
-  if (prefixMatch) core = prefixMatch[1]
-  core = core.split(/\s+live\s+@|\s+-\s+im\s+anschluss/i)[0]
-  const rawParts = core.split(ACT_SEPARATOR_RE)
-  const seen = new Set()
-  const artists = []
-  for (const raw of rawParts) {
-    const clean = stripEdgeEmoji(raw.replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim().replace(/^special\s+guests?:?\s+/i, '').replace(/^[|\-–—]\s*/, '').replace(/\s*[|\-–—]\s*$/, ''))
-    if (clean.length < 2 || /^\d+$/.test(clean) || ACT_PLACEHOLDER.test(clean) || seen.has(clean.toLowerCase())) continue
-    seen.add(clean.toLowerCase())
-    artists.push(clean)
-  }
-  return artists.length ? artists : [stripEdgeEmoji(title)]
-}
-
 // Zeigt den Original-Titel unverändert an, stylt aber den Hauptact fett und alles ab dem
 // ersten Lineup-Trenner (Support-Act, "feat. X" etc.) dünner. Anders als extractArtists()
 // wird hier nichts bereinigt/entfernt (keine Klammern/Promoter-Präfixe gestrippt) - ein
@@ -103,15 +64,6 @@ function renderTitleHtml(title) {
     html += `<span style="font-weight:400; color:rgba(255,255,255,0.68);">${esc(parts[i])}${esc(parts[i + 1] || '')}</span>`
   }
   return html
-}
-
-// Der Scraper klassifiziert unbekannte Titel standardmäßig als "konzert" (z.B. Vorträge,
-// Kulturabende ohne Musikbezug), wodurch der Spotify-Button fälschlich auftauchen kann.
-// Bewusst konservativ/eng gehalten: breitere Begriffe wie "Fest", "Jubiläum", "Talk" wurden
-// gegen echte Daten getestet und hätten legitime Konzerte fälschlich ausgeblendet (z.B.
-// "Ritter Butzke Jubiläum w/ NTO", "J MAHON'S SPOOKFEST (DJ-Set)").
-function looksLikeNonMusicEvent(title) {
-  return /\b(kultur|vortrag|lesung|führung|vernissage|finissage|podiumsdiskussion|buchpräsentation|buchvorstellung|filmvorführung)\b/i.test(title || '')
 }
 
 let locations = getLocations()
@@ -144,7 +96,7 @@ function getEventRenderMeta(e) {
 let currentUser = null
 let events = []
 let container = null
-let filters = { cities: ['Berlin'], locationId: 'alle', dates: [], search: '', types: [] }  // types leer = alle Arten
+let filters = { cities: ['Berlin'], locationId: 'alle', dates: [], search: '' }
 let headerScrollListenerAdded = false
 let bookmarked = loadData('bookmarked') || []
 let going = loadData('going') || []
@@ -203,7 +155,7 @@ function onGlobalClick(e) {
   const go = t.closest?.('[data-goto-view]')
   if (go) { document.querySelector(`[data-nav="${go.dataset.gotoView}"]`)?.click(); return }
   if (t.closest?.('[data-reset-filters]')) {
-    filters.locationId = 'alle'; filters.search = ''; filters.dates = []; filters.types = []
+    filters.locationId = 'alle'; filters.search = ''; filters.dates = []
     searchTyped = false; clearTimeout(searchAutoClearTimer)
     updateView(true)
     return
@@ -552,7 +504,6 @@ function focusEvent(event) {
   currentView = 'liste'
   filters.cities = [loc ? loc.city : (event.locationCity || 'Berlin')]
   filters.locationId = 'alle'
-  filters.types = []
   filters.search = event.title
   searchTyped = false
   clearTimeout(searchAutoClearTimer)
@@ -713,11 +664,11 @@ const SETTINGS_GUIDE = [
   ['Events', [
     ['Überblick', 'Alle Konzerte und Partys in Berlin und Leipzig, nach Datum sortiert.'],
     ['Filtern und suchen', 'Nach Stadt und Location filtern, über die Suchleiste suchen (z. B. nach einem Künstler). Über der Liste steht, wie viele Events passen.'],
-    ['Konzerte und Partys', 'Die Knöpfe „Konzerte“ und „Partys“ zeigen nur diese Art. Ist keiner an, siehst Du alles, auch Sonstiges. Sind beide an, siehst Du Konzerte und Partys ohne Sonstiges.'],
     ['Suche leert sich selbst', 'Gibt es keinen Treffer, verschwindet der Suchbegriff nach 2 Sekunden. Gibt es Treffer, wird das Suchfeld geleert, sobald Du ein Event vormerkst oder „Bin dabei“ wählst, oder wenn Du 8 Sekunden lang nichts tippst oder berührst.'],
     ['Hilfe und Tipp', 'Der Knopf „? Hilfe“ über der Filterleiste zeigt diese Anleitung. Den einmaligen Tipp oben in der Liste schließt Du mit ×.'],
     ['Doppeltipp', 'Doppeltipp auf den Reiter „Events“ springt in der Liste ganz nach oben. Die Liste lädt beim Scrollen von selbst weiter und endet beim letzten Event.'],
     ['Karte wischen', 'Nach links wischen: {herz} „Vormerken“ oder {haken} „Bin dabei“ auswählen, nochmal wählen nimmt es zurück. Unten erscheint kurz „Rückgängig“.'],
+    ['Kurzinfo', 'Unter der Location stehen bei vielen Konzerten Genre und ein, zwei Sätze zur Band. Quellen: MusicBrainz (Genre, Herkunft) und Wikipedia (Text, CC BY-SA 4.0, Link „Wikipedia“). Gezeigt wird nur, was eindeutig zur Band passt, sonst bleibt die Zeile leer.'],
     ['Icon-Leiste', '{info} Link zum Event, {spotify} Spotify, {apple} {google} Kalender (Apple/Google), {share} Teilen.']
   ]],
   ['Kalender', [
@@ -1093,14 +1044,6 @@ function renderFilters() {
         }).join('')}
       </div>
       <div style="display:flex; gap:8px;">
-        ${[['konzert', 'Konzerte'], ['party', 'Partys']].map(([t, label]) => {
-          const on = filters.types.includes(t)
-          return `<button data-type-toggle="${t}" type="button" aria-pressed="${on}" class="syne text-sm font-semibold" style="flex:1; min-height:44px; border-radius:10px; cursor:pointer; ${on
-            ? 'background:rgba(99,102,241,0.35); border:1px solid rgba(168,85,247,0.7); color:white;'
-            : 'background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.08); color:rgba(255,255,255,0.6);'}">${on ? '✓ ' : ''}${label}</button>`
-        }).join('')}
-      </div>
-      <div style="display:flex; gap:8px;">
         <div style="position:relative; flex:1;">
           <div id="filter-loc-selected" style="cursor:pointer; padding:12px; min-height:44px; box-sizing:border-box; border-radius:10px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.08); display:flex; justify-content:space-between; align-items:center; gap:6px;">
             <span style="font-size:13px; color:rgba(255,255,255,0.6); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${locName}</span>
@@ -1134,7 +1077,6 @@ function getFilteredEvents() {
     if (!city) return true
     if (!filters.cities.includes(city)) return false
     if (filters.locationId !== 'alle' && e.locationId != filters.locationId) return false
-    if (filters.types.length && !filters.types.includes(e.type)) return false
     if (filters.search) {
       const s = filters.search.toLowerCase()
       if (!e.title.toLowerCase().includes(s)) return false
@@ -1202,7 +1144,7 @@ function renderGroupedEvents() {
   const hasMore = future.length > filtered.length
   const groups = groupEventList(filtered, today)
   if (groups.length === 0) {
-    return `<div class="text-center py-20" style="color:rgba(255,255,255,0.6);"><p class="syne text-2xl mb-2">—</p><p class="text-sm">Keine Events gefunden.</p>${(filters.search || filters.locationId !== 'alle' || filters.types.length) ? `<button data-reset-filters class="btn-glass rounded-xl syne text-sm font-semibold" style="height:44px; padding:0 22px; margin-top:18px; color:white;">Filter zurücksetzen</button>` : ''}</div>`
+    return `<div class="text-center py-20" style="color:rgba(255,255,255,0.6);"><p class="syne text-2xl mb-2">—</p><p class="text-sm">Keine Events gefunden.</p>${(filters.search || filters.locationId !== 'alle') ? `<button data-reset-filters class="btn-glass rounded-xl syne text-sm font-semibold" style="height:44px; padding:0 22px; margin-top:18px; color:white;">Filter zurücksetzen</button>` : ''}</div>`
   }
   return `
     <p class="text-xs" style="color:rgba(255,255,255,0.6); margin:-6px 0 14px;" aria-live="polite">${future.length} ${future.length === 1 ? 'Event' : 'Events'}</p>
@@ -1290,6 +1232,9 @@ function renderEventCard(e, { showMarks = false } = {}) {
   // hinzufügen"-Formular stammen - nie ungeprüft als href verwenden (s. safeUrl)
   const infoHref = safeUrl(e.ticketUrl) || safeUrl(loc?.website ? 'https://' + loc.website : '')
   const spotifyHref = safeUrl(e.spotifyUrl) || spotifySearchUrl(e.title)
+  // Kurzinfo zum Hauptact (Scraper: MusicBrainz/Wikipedia), nur bei Konzerten
+  const bandInfo = e.type === 'konzert' && (e.bandInfo?.genre || e.bandInfo?.text) ? e.bandInfo : null
+  const wikiHref = bandInfo && safeUrl(bandInfo.wiki)
 
   return `
     <div class="event-swipe-wrapper" data-event-id="${e.id}" style="position:relative; overflow:hidden; border-radius:16px;">
@@ -1304,13 +1249,14 @@ function renderEventCard(e, { showMarks = false } = {}) {
             <div class="flex items-center gap-2 mb-2 flex-wrap">
               <span class="syne text-xs" style="color:${accentSolid}; font-weight:700;">${dateStr} · ${esc(e.time)}</span>
               ${eventIsNew ? '<span class="text-xs font-bold" style="color:#f472b6; letter-spacing:0.05em;">NEW</span>' : ''}
-              ${isGoing && !showMarks ? '<span class="text-xs font-semibold" style="color:#34d399;">✓ dabei</span>' : ''}
-              ${isBookmarked && !isGoing && !showMarks ? '<span class="text-xs font-semibold" style="color:#f472b6;">♡ gemerkt</span>' : ''}
             </div>
             <h3 class="syne text-white leading-tight mb-1" style="font-size:1rem; letter-spacing:-0.01em;">${renderTitleHtml(e.title)}</h3>
             <p class="text-xs mb-2" style="color:rgba(255,255,255,0.62);">
               ${loc ? esc(loc.name) : esc(e.locationName || '')}
             </p>
+            ${bandInfo ? `<p class="text-xs leading-relaxed mb-2" style="color:rgba(255,255,255,0.62);">${bandInfo.genre ? `<span style="display:block; color:#c4b5fd; font-weight:600;">${esc(bandInfo.genre)}</span>` : ''}${esc(bandInfo.text || '')}${wikiHref ? ` <a href="${esc(wikiHref)}" target="_blank" rel="noopener" style="display:inline-block; padding:12px 2px; margin:-12px 0; color:rgba(196,181,253,0.85); text-decoration:underline;">Wikipedia</a>` : ''}</p>` : ''}
+            ${isGoing && !showMarks ? '<p class="text-xs font-semibold mb-2" style="color:#34d399;">✓ dabei</p>' : ''}
+            ${isBookmarked && !isGoing && !showMarks ? '<p class="text-xs font-semibold mb-2" style="color:#f472b6;">♡ gemerkt</p>' : ''}
             ${e.description ? `<p class="text-xs leading-relaxed mb-3" style="color:rgba(255,255,255,0.6);">${esc(e.description)}</p>` : ''}
             ${showMarks ? `<div data-marks="${e.id}" class="text-xs font-semibold">${formatEventMarks(e.id)}</div>` : ''}
           </div>
@@ -2216,13 +2162,6 @@ function attachFilterBarEvents() {
     btn.addEventListener('click', () => {
       filters.cities = [btn.dataset.city]
       filters.locationId = 'alle'
-      updateView(true)
-    })
-  })
-  document.querySelectorAll('[data-type-toggle]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const t = btn.dataset.typeToggle
-      filters.types = filters.types.includes(t) ? filters.types.filter(x => x !== t) : [...filters.types, t]
       updateView(true)
     })
   })
