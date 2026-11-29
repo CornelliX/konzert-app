@@ -82,7 +82,7 @@ async function get(url, isMb) {
     var last = res?.status || 'Netzfehler'
     await sleep(3000 * (i + 1))   // 503 (MusicBrainz global ausgelastet, kommt öfter vor) oder Netzfehler
   }
-  throw new Error(last + ' ' + url)
+  throw new Error(last + ' ' + url.replace(/api_key=[^&]*/, 'api_key=***'))
 }
 const mb = path => get('https://musicbrainz.org/ws/2/' + path + (path.includes('?') ? '&' : '?') + 'fmt=json', true)
 
