@@ -668,7 +668,7 @@ const SETTINGS_GUIDE = [
     ['Hilfe und Tipp', 'Der Knopf „? Hilfe“ über der Filterleiste zeigt diese Anleitung. Den einmaligen Tipp oben in der Liste schließt Du mit ×.'],
     ['Doppeltipp', 'Doppeltipp auf den Reiter „Events“ springt in der Liste ganz nach oben. Die Liste lädt beim Scrollen von selbst weiter und endet beim letzten Event.'],
     ['Karte wischen', 'Nach links wischen: {herz} „Vormerken“ oder {haken} „Bin dabei“ auswählen, nochmal wählen nimmt es zurück. Unten erscheint kurz „Rückgängig“.'],
-    ['Kurzinfo', 'Unter der Location stehen bei vielen Konzerten Genre und ein, zwei Sätze zur Band. Quellen: MusicBrainz (Genre, Herkunft) und Wikipedia (Text, CC BY-SA 4.0, Link „Wikipedia“). Gezeigt wird nur, was eindeutig zur Band passt, sonst bleibt die Zeile leer.'],
+    ['Kurzinfo', 'Unter der Location stehen bei vielen Konzerten Genre, Herkunftsland und ein Satz zur Band; der Beschreibungstext des Veranstalters erscheint nur, wenn es dazu nichts gibt. Quellen: MusicBrainz (Genre, Herkunft), Wikipedia (Text, CC BY-SA 4.0, Link „Wikipedia“); fehlt das Genre, kommt es von Last.fm, Wikidata oder Apple Music. Gezeigt wird nur, was eindeutig zur Band passt, sonst bleibt die Zeile leer.'],
     ['Icon-Leiste', '{info} Link zum Event, {spotify} Spotify, {apple} {google} Kalender (Apple/Google), {share} Teilen.']
   ]],
   ['Kalender', [
@@ -1232,8 +1232,8 @@ function renderEventCard(e, { showMarks = false } = {}) {
   // hinzufügen"-Formular stammen - nie ungeprüft als href verwenden (s. safeUrl)
   const infoHref = safeUrl(e.ticketUrl) || safeUrl(loc?.website ? 'https://' + loc.website : '')
   const spotifyHref = safeUrl(e.spotifyUrl) || spotifySearchUrl(e.title)
-  // Kurzinfo zum Hauptact (Scraper: MusicBrainz/Wikipedia), nur bei Konzerten
-  const bandInfo = e.type === 'konzert' && (e.bandInfo?.genre || e.bandInfo?.text) ? e.bandInfo : null
+  // Kurzinfo zum Hauptact (Scraper: MusicBrainz/Wikipedia), nur bei Konzerten; ersetzt dann den Veranstaltertext
+  const bandInfo = e.type === 'konzert' && (e.bandInfo?.genre || e.bandInfo?.text || e.bandInfo?.land) ? e.bandInfo : null
   const wikiHref = bandInfo && safeUrl(bandInfo.wiki)
 
   return `
@@ -1254,10 +1254,10 @@ function renderEventCard(e, { showMarks = false } = {}) {
             <p class="text-xs mb-2" style="color:rgba(255,255,255,0.62);">
               ${loc ? esc(loc.name) : esc(e.locationName || '')}
             </p>
-            ${bandInfo ? `<p class="text-xs leading-relaxed mb-2" style="color:rgba(255,255,255,0.62);">${bandInfo.genre ? `<span style="display:block; color:#c4b5fd; font-weight:600;">${esc(bandInfo.genre)}</span>` : ''}${esc(bandInfo.text || '')}${wikiHref ? ` <a href="${esc(wikiHref)}" target="_blank" rel="noopener" style="display:inline-block; padding:12px 2px; margin:-12px 0; color:rgba(196,181,253,0.85); text-decoration:underline;">Wikipedia</a>` : ''}</p>` : ''}
+            ${bandInfo ? `<p class="text-xs leading-relaxed mb-2" style="color:rgba(255,255,255,0.62);">${bandInfo.genre || bandInfo.land ? `<span style="display:block; font-weight:600;"><span style="color:#c4b5fd;">${esc(bandInfo.genre || '')}</span>${bandInfo.genre && bandInfo.land ? ' · ' : ''}${esc(bandInfo.land || '')}</span>` : ''}${esc(bandInfo.text || '')}${wikiHref ? ` <a href="${esc(wikiHref)}" target="_blank" rel="noopener" style="display:inline-block; padding:12px 2px; margin:-12px 0; color:rgba(196,181,253,0.85); text-decoration:underline;">Wikipedia</a>` : ''}</p>` : ''}
             ${isGoing && !showMarks ? '<p class="text-xs font-semibold mb-2" style="color:#34d399;">✓ dabei</p>' : ''}
             ${isBookmarked && !isGoing && !showMarks ? '<p class="text-xs font-semibold mb-2" style="color:#f472b6;">♡ gemerkt</p>' : ''}
-            ${e.description ? `<p class="text-xs leading-relaxed mb-3" style="color:rgba(255,255,255,0.6);">${esc(e.description)}</p>` : ''}
+            ${e.description && !bandInfo ? `<p class="text-xs leading-relaxed mb-3" style="color:rgba(255,255,255,0.6);">${esc(e.description)}</p>` : ''}
             ${showMarks ? `<div data-marks="${e.id}" class="text-xs font-semibold">${formatEventMarks(e.id)}</div>` : ''}
           </div>
           <div class="flex gap-2 mt-1" style="align-items:center;">

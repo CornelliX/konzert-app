@@ -26,9 +26,9 @@ export function exactMatches(name, artists) {
   return artists.filter(a => a.score >= 95 && [a.name, ...(a.aliases || []).map(x => x.name)].some(x => norm(x) === n))
 }
 
-// Erste zwei Sätze, ohne Klammern (Aussprache, Lebensdaten), höchstens ~220 Zeichen
+// Erster Satz, ohne Klammern (Aussprache, Lebensdaten), höchstens ~200 Zeichen
 const seg = new Intl.Segmenter('de-u-ss-standard', { granularity: 'sentence' })
-export function shortText(extract, max = 220) {
+export function shortText(extract, max = 200) {
   const clean = String(extract || '').replace(/\s*\([^()]*\)|\s*\[[^\]]*\]/g, '').replace(/\s+/g, ' ').trim()
   // ICU trennt in Node auch nach "z. B." oder "1. Januar": Segmente nach Abkürzung/Ordinalzahl wieder anhängen
   const sents = []
@@ -36,26 +36,40 @@ export function shortText(extract, max = 220) {
     if (sents.length && /(^|[\s(])(\p{L}|\d+|bzw|ca|usw|etc|Nr|St|Dr|geb|Jh|Jhd|vgl|engl|span|franz|ital)\.$/iu.test(sents.at(-1))) sents[sents.length - 1] += ' ' + s
     else sents.push(s)
   }
-  let out = sents.slice(0, 2).join(' ')
-  if (out.length > max) out = sents[0] || ''
+  let out = sents[0] || ''
   if (out.length > max) out = out.slice(0, max).replace(/\s+\S*$/, '') + ' …'
   return out
 }
 
 const COUNTRY = new Intl.DisplayNames('de', { type: 'region' })
-// "aus …" braucht bei manchen Ländern den Artikel; XW/XE = weltweit/Europa (keine Angabe)
-const LAND = { GB: 'Großbritannien', US: 'den USA', NL: 'den Niederlanden', CH: 'der Schweiz', TR: 'der Türkei', UA: 'der Ukraine', CZ: 'Tschechien', SK: 'der Slowakei', PH: 'den Philippinen', AE: 'den Vereinigten Arabischen Emiraten', XW: '', XE: '' }
-// Deutscher Satz aus MusicBrainz-Daten, z. B. "Band aus Großbritannien, gegründet 2017."
+// Herkunftsland für die Kartenzeile (deutsch, Nominativ); XW/XE = weltweit/Europa (keine Angabe)
+const LAND_NOM = { GB: 'Großbritannien', US: 'USA', XW: '', XE: '' }
+export const landOf = code => { try { return /^[A-Z]{2}$/.test(code || '') ? LAND_NOM[code] ?? COUNTRY.of(code) : '' } catch { return '' } }
+const WD_LAND = { 'Vereinigte Staaten': 'USA', 'Vereinigtes Königreich': 'Großbritannien', 'Königreich der Niederlande': 'Niederlande', 'Bundesrepublik Deutschland': 'Deutschland' }
+// Ländername (en/de, auch "den USA") -> Code; MusicBrainz nennt als Ort oft nur das Land, und das englisch
+const REGION_CODE = new Map(['en', 'de'].flatMap(l => { const d = new Intl.DisplayNames(l, { type: 'region' }); const out = []
+  for (let i = 0; i < 676; i++) { const c = String.fromCharCode(65 + i / 26 | 0, 65 + i % 26); try { const n = d.of(c); if (n !== c) out.push([n.toLowerCase(), c]) } catch {} }
+  return out }).concat([['den usa', 'US'], ['usa', 'US'], ['großbritannien', 'GB'], ['england', 'GB'], ['schottland', 'GB'], ['wales', 'GB'], ['den niederlanden', 'NL'], ['der schweiz', 'CH'],
+  ['der türkei', 'TR'], ['der ukraine', 'UA'], ['der slowakei', 'SK'], ['den philippinen', 'PH'], ['den vereinigten arabischen emiraten', 'AE']]))
+export const regionCode = name => REGION_CODE.get(String(name || '').trim().toLowerCase()) || ''
+// Deutscher Satz aus MusicBrainz-Daten ohne Land (das steht neben dem Genre), z. B. "Band aus Leipzig, gegründet 2012."
 export function mbSentence(a) {
   const what = a.type === 'Group' ? 'Band' : a.type === 'Orchestra' ? 'Orchester' : a.type === 'Choir' ? 'Chor'
     : a.type === 'Person' ? (a.gender === 'female' ? 'Musikerin' : a.gender === 'male' ? 'Musiker' : 'Musiker*in') : 'Musikprojekt'
-  let land = ''
-  try { if (/^[A-Z]{2}$/.test(a.country || '')) land = LAND[a.country] ?? COUNTRY.of(a.country) } catch {}
-  const city = a['begin-area']?.name
-  const from = city && land && city !== land ? `${city} (${land})` : city || land
+  const city = regionCode(a['begin-area']?.name) ? '' : a['begin-area']?.name || ''
   const year = a.type !== 'Person' && /^\d{4}/.test(a['life-span']?.begin || '') ? a['life-span'].begin.slice(0, 4) : ''
-  if (!from && !year) return ''
-  return `${what}${from ? ' aus ' + from : ''}${year ? ', gegründet ' + year : ''}.`
+  if (!city && !year) return ''
+  return `${what}${city ? ' aus ' + city : ''}${year ? ', gegründet ' + year : ''}.`
+}
+// Alte Cache-Sätze ("Band aus Leipzig (Deutschland), gegründet 2012.") in Satz ohne Land + Land zerlegen
+export function splitMbSentence(text) {
+  const m = String(text).match(/^(Band|Orchester|Chor|Musikerin|Musiker\*in|Musiker|Musikprojekt)(?: aus (.+?))?(, gegründet \d{4})?\.$/)
+  if (!m) return null
+  let city = m[2] || '', code = ''
+  const paren = city.match(/^(.+) \((.+)\)$/)
+  if (paren) { city = paren[1]; code = regionCode(paren[2]) }
+  if (regionCode(city)) { code = regionCode(city); city = '' }
+  return { land: landOf(code), text: city || m[3] ? `${m[1]}${city ? ' aus ' + city : ''}${m[3] || ''}.` : '' }
 }
 
 let lastMb = 0
@@ -96,6 +110,65 @@ export async function wikiOnly(name) {
   return null
 }
 
+const cap = s => s.replace(/(^|[\s-])\p{L}/gu, c => c.toUpperCase())
+// Einheitliche Schreibweise: jedes Wort groß, Abkürzungen ganz groß, Dubletten raus
+export const fixGenre = g => [...new Map(String(g || '').split(/\s*·\s*/).filter(Boolean)
+  .map(x => cap(x.trim()).replace(/(?<![\p{L}])(r&b|edm|idm|ebm|ndw|dnb|uk|dj|mc|nyc|aor|uk|us)(?![\p{L}])/giu, m => m.toUpperCase())
+    .replace(/(?<=\s)(Für|Und|Der|Die|Das|Of|And|The|N|De|La|Y)(?=\s)/g, m => m.toLowerCase()))
+  .map(x => [x.toLowerCase(), x])).values()].join(' · ')
+
+// Genre, wenn MusicBrainz keins hat (nur für schon erkannte Artists, nie zum Erkennen):
+// Last.fm-Tags (Schlüssel in lastfm.key bzw. LASTFM_API_KEY) -> Wikidata P136 -> Apple-Music-Genre
+const LASTFM_KEY = process.env.LASTFM_API_KEY || (() => { try { return fs.readFileSync(fileURLToPath(new URL('./lastfm.key', import.meta.url)), 'utf8').trim() } catch { return '' } })()
+// Last.fm-Tags sind frei vergeben ("seen live", "german", "Keyboard", "Rock im Park 2025"): nur Tags mit Genre-Wort, ohne Zahl/Ort
+const GENRE_WORD = /(rock|pop|punk|metal|jazz|soul|folk|blues|rap|hip.?hop|house|techno|wave|core|gaze|indie|electr|ambient|country|reggae|ska\b|dub|funk|disco|r&b|rnb|grunge|emo\b|songwriter|chanson|schlager|klassik|classical|gothic|goth\b|doom|crust|noise|drone|trance|bass|step|grime|trap|swing|latin|salsa|cumbia|afro|psych|prog|kraut|slowcore|liedermacher|americana|bluegrass|gospel|opera|oper\b|kabarett|cabaret|comedy|poetry|experimental|avant|lo.?fi|garage|surf|rockabilly|synth|industrial|ebm|edm|dnb|drum and bass|jungle|breakbeat|dancehall|neue deutsche welle|ndw|klezmer|fado|flamenco|tango|bossa|samba|minimal|screamo|math|shoegaze|dream|chill|downtempo|trip|beat|brass|world|acoustic|instrumental|grind|thrash|sludge|stoner|deathrock|darkwave|post-|neo-|nu |dance|lounge|a cappella|choral|orchestral|big band|volksmusik|blasmusik|polka|chiptune|vaporwave|ballad)/i
+const PLACES = new Set(['bayern', 'bavaria', 'sachsen', 'saxony', 'thüringen', 'ruhrgebiet', 'nrw', 'europe', 'europa', 'scandinavia', 'balkan',
+  ...['en', 'de'].flatMap(l => { const d = new Intl.DisplayNames(l, { type: 'region' }); const out = []
+    for (let i = 0; i < 676; i++) { const c = String.fromCharCode(65 + i / 26 | 0, 65 + i % 26); try { const n = d.of(c); if (n !== c) out.push(n.toLowerCase()) } catch {} }
+    return out })])
+const isGenreTag = t => GENRE_WORD.test(t) && !/\d|seen live|favou?rite|vocalist|albums? i own/i.test(t) && !PLACES.has(t.toLowerCase())
+  && !/^\p{L}+(ian|ish)$/u.test(t)
+export function lastfmGenre(tags) {
+  return fixGenre(tags.filter(t => t.count >= 10 && isGenreTag(t.name.trim())).slice(0, 3).map(t => t.name.trim().toLowerCase()).join(' · '))
+}
+async function lastfm(name) {
+  if (!LASTFM_KEY) return ''
+  const r = await get(`https://ws.audioscrobbler.com/2.0/?method=artist.gettoptags&autocorrect=0&format=json&artist=${encodeURIComponent(name)}&api_key=${LASTFM_KEY}`)
+  return lastfmGenre(r?.toptags?.tag || [])
+}
+const ITUNES_SKIP = /^(europa|comedy|hörbücher|hörspiele|kinder.*|soundtrack|weihnachten|musik|music|spoken word|fitness.*|karaoke)$/i
+let lastItunes = 0
+async function itunes(name) {
+  const wait = lastItunes + 3100 - Date.now(); if (wait > 0) await sleep(wait); lastItunes = Date.now()   // Apple: ca. 20/min
+  const r = await get(`https://itunes.apple.com/search?term=${encodeURIComponent(name)}&entity=musicArtist&limit=5&country=DE`)
+  const g = r?.results?.find(a => norm(a.artistName) === norm(name))?.primaryGenreName || ''
+  return ITUNES_SKIP.test(g) ? '' : fixGenre(g)
+}
+// Wikidata zum Wikipedia-Artikel: Genres (P136) und Herkunftsland (P495, bei Personen Staatsbürgerschaft P27)
+async function wdFacts(wiki) {
+  const m = wiki?.match(/^https:\/\/(de|en)\.wikipedia\.org\/wiki\/(.+)$/)
+  if (!m) return {}
+  const r = await get(`https://www.wikidata.org/w/api.php?action=wbgetentities&sites=${m[1]}wiki&titles=${m[2]}&props=claims&format=json`)
+  const cl = Object.values(r?.entities || {})[0]?.claims || {}
+  const ids = p => (cl[p] || []).map(c => c.mainsnak.datavalue?.value.id).filter(Boolean)
+  const genres = ids('P136').slice(0, 3), land = ids('P495')[0] || ids('P27')[0]
+  const all = [...genres, land].filter(Boolean)
+  if (!all.length) return {}
+  const l = await get(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${all.join('|')}&props=labels&languages=de|en&format=json`)
+  const label = i => l?.entities?.[i]?.labels?.de?.value || l?.entities?.[i]?.labels?.en?.value || ''
+  const ln = land ? label(land) : ''
+  return { genre: fixGenre(genres.map(label).filter(Boolean).join(' · ')), land: WD_LAND[ln] ?? ln }
+}
+// Ergänzt fehlendes Land (Wikidata) und fehlendes Genre
+export async function enrich(name, info) {
+  if (!info) return info
+  const f = info.wiki && (!info.land || !info.genre) ? await wdFacts(info.wiki) : {}
+  info.land = info.land || f.land || ''
+  if (!info.genre) info.genre = await lastfm(name) || f.genre || await itunes(name)
+  info.genre = fixGenre(info.genre)
+  return info
+}
+
 // null = sicher kein (eindeutiger) Treffer; wirft bei Netzproblemen (dann nicht cachen)
 export async function lookup(name) {
   const q = encodeURIComponent(`artist:"${name.replace(/["\\]/g, '')}"`)
@@ -109,8 +182,7 @@ export async function lookup(name) {
     if (wd || found.length === 1) { artist = a; qid = wd; break }
   }
   if (!artist) return wikiOnly(name)
-  const genre = (artist.genres || []).sort((x, y) => y.count - x.count).slice(0, 3)
-    .map(g => g.name.replace(/(^|[\s-])\p{L}/gu, c => c.toUpperCase())).join(' · ')
+  const genre = (artist.genres || []).sort((x, y) => y.count - x.count).slice(0, 3).map(g => cap(g.name)).join(' · ')
   let links = {}
   if (qid) {
     const wd = await get(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${qid}&props=sitelinks&sitefilter=dewiki|enwiki&format=json&origin=*`)
@@ -120,8 +192,8 @@ export async function lookup(name) {
   const mbText = mbSentence(artist)
   const en = !de?.text && !mbText && links.enwiki && await wikiSummary('en', links.enwiki.title)
   const pick = de?.text ? de : en?.text ? en : { text: mbText, wiki: links.dewiki || links.enwiki ? (de || en)?.wiki : '' }
-  if (!genre && !pick.text) return wikiOnly(name)
-  return { genre, text: pick.text, wiki: pick.wiki || '' }
+  if (!genre && !pick.text && !landOf(artist.country)) return wikiOnly(name)
+  return { genre, land: landOf(artist.country), text: pick.text, wiki: pick.wiki || '' }
 }
 
 // Hauptact; zusätzlich vor " - ", " // ", " | " abschneiden (Tourname, "ausverkauft", weitere Acts)
@@ -143,6 +215,7 @@ export async function addBandInfo(events, maxNew = 100) {
   for (const name of todo.slice(0, maxNew)) {
     try {
       const info = await lookup(name)
+      await enrich(name, info)
       cache[name.toLowerCase()] = { t: today, info }
       asked++; fails = 0; if (info) hits++
       if (asked % 25 === 0) fs.writeFileSync(CACHE_FILE, JSON.stringify(cache))
@@ -155,7 +228,7 @@ export async function addBandInfo(events, maxNew = 100) {
   console.log(`  Band-Infos: ${asked} Namen abgefragt (${hits} Treffer), ${Math.max(0, todo.length - maxNew)} offen, ${Math.round((Date.now() - t0) / 1000)} s`)
   for (const e of events) {
     const info = cache[mainAct(e)?.toLowerCase()]?.info
-    if (info) e.bandInfo = info; else delete e.bandInfo
+    if (info) e.bandInfo = { ...info, genre: fixGenre(info.genre) }; else delete e.bandInfo
   }
   return events
 }
@@ -169,12 +242,26 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     assert.equal(exactMatches('Beyonce', [{ name: 'Beyoncé', score: 100 }]).length, 1)
     assert.equal(exactMatches('Sigur Ros', [{ name: 'x', score: 98, aliases: [{ name: 'Sigur Rós' }] }]).length, 1)
     assert.equal(exactMatches('Pulp', [{ name: 'Pulp', score: 80 }]).length, 0)
-    assert.equal(shortText('Die Band spielt z. B. Rock. Sie wurde am 1. Januar 1990 gegründet. Dritter Satz.'),
-      'Die Band spielt z. B. Rock. Sie wurde am 1. Januar 1990 gegründet.')
+    assert.equal(shortText('Die Band spielt z. B. Rock und wurde am 1. Januar 1990 gegründet. Zweiter Satz.'),
+      'Die Band spielt z. B. Rock und wurde am 1. Januar 1990 gegründet.')
     assert.equal(shortText('Max (* 1970 in Berlin) ist ein Sänger.'), 'Max ist ein Sänger.')
     assert.ok(shortText('a '.repeat(300)).length <= 222)
-    assert.equal(mbSentence({ type: 'Group', country: 'GB', 'life-span': { begin: '2017' } }), 'Band aus Großbritannien, gegründet 2017.')
+    assert.equal(mbSentence({ type: 'Group', country: 'GB', 'life-span': { begin: '2017' } }), 'Band, gegründet 2017.')
+    assert.equal(mbSentence({ type: 'Group', 'begin-area': { name: 'Switzerland' }, 'life-span': { begin: '2022' } }), 'Band, gegründet 2022.')
+    assert.equal(mbSentence({ type: 'Group', 'begin-area': { name: 'Leipzig' } }), 'Band aus Leipzig.')
+    assert.equal(landOf('US'), 'USA')
+    assert.deepEqual(splitMbSentence('Band aus Switzerland, gegründet 2022.'), { land: 'Schweiz', text: 'Band, gegründet 2022.' })
+    assert.deepEqual(splitMbSentence('Band aus London (Großbritannien), gegründet 2017.'), { land: 'Großbritannien', text: 'Band aus London, gegründet 2017.' })
+    assert.deepEqual(splitMbSentence('Band aus den Niederlanden.'), { land: 'Niederlande', text: '' })
+    assert.deepEqual(splitMbSentence('Musiker*in aus Xanthi.'), { land: '', text: 'Musiker*in aus Xanthi.' })
+    assert.equal(splitMbSentence('Kraftklub ist eine Band.'), null)
     assert.equal(mbSentence({ type: 'Person' }), '')
+    assert.equal(lastfmGenre([{ name: 'german', count: 100 }, { name: 'indie', count: 98 }, { name: 'seen live', count: 50 }, { name: 'rock', count: 44 }, { name: 'Cologne', count: 30 }, { name: 'deutsch rock', count: 13 }, { name: 'emo', count: 5 }]), 'Indie · Rock · Deutsch Rock')
+    assert.equal(lastfmGenre([{ name: 'Horn', count: 100 }, { name: 'Rock im Park 2025', count: 90 }, { name: 'Die Anderen Bands', count: 80 }, { name: 'metalcore', count: 70 }, { name: 'r&b', count: 60 }]), 'Metalcore · R&B')
+    assert.equal(fixGenre('metalcore · Metalcore · post-punk · edm'), 'Metalcore · Post-Punk · EDM')
+    assert.equal(fixGenre('musik für kinder · drum and bass · aor'), 'Musik für Kinder · Drum and Bass · AOR')
+    assert.equal(lastfmGenre([{ name: 'austrian', count: 100 }]), '')
+    assert.equal(lastfmGenre([{ name: 'Southern Gothic', count: 100 }, { name: 'Bavarian', count: 60 }, { name: 'Bayern', count: 50 }, { name: 'Finland', count: 40 }, { name: 'folk', count: 30 }]), 'Southern Gothic · Folk')
     assert.ok(wikiMatches('Kraftklub', 'de', { type: 'standard', title: 'Kraftklub', description: 'deutsche Rockband', extract: 'Kraftklub ist eine Band.' }))
     assert.ok(!wikiMatches('Leipzig', 'de', { type: 'standard', title: 'Leipzig', description: 'Stadt in Sachsen', extract: 'Leipzig ist eine Stadt.' }))
     assert.ok(!wikiMatches('Foo', 'de', { type: 'standard', title: 'Foobar (Band)', extract: 'Foobar ist eine Band.' }))
@@ -190,6 +277,16 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     }
     fs.writeFileSync(CACHE_FILE, JSON.stringify(cache))
     console.log('Wikipedia-Nachprüfung:', hits, 'neue Treffer')
+  } else if (cmd === 'upgrade') {   // einmalig: Land aus den alten MusicBrainz-Sätzen in das Feld land ziehen (Flag v=3)
+    const cache = JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8'))
+    let i = 0
+    for (const c of Object.values(cache)) if (c.info && c.v !== 3) {
+      const sp = !c.info.wiki && splitMbSentence(c.info.text)
+      if (sp) { c.info.text = sp.text; c.info.land = c.info.land || sp.land }
+      c.v = 3; i++
+    }
+    fs.writeFileSync(CACHE_FILE, JSON.stringify(cache))
+    console.log('Umgestellt:', i)
   } else if (cmd === 'fill') {
     const file = fileURLToPath(new URL('../public/events.json', import.meta.url))
     await addBandInfo(JSON.parse(fs.readFileSync(file, 'utf8')), Number(n) || 100)
