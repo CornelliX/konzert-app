@@ -196,6 +196,44 @@ export async function lookup(name) {
   return { genre, land: landOf(artist.country), text: pick.text, wiki: pick.wiki || '' }
 }
 
+// Weitere Schreibweisen, wenn der ganze Name nichts findet: Tour-/Absage-Zusätze ab, Teile vor/nach ":",
+// erster von mehreren Acts ("Bonez MC & RAF Camora" -> "Bonez MC"). Reihenfolge = Priorität.
+const TAIL = /\s+(?:\d+(?:st|nd|rd|th)?\s+anniversary|anniversary|(?:[\w/]+\s+)?tour\b|verschoben|abgesagt|ausverkauft|sold out|live (?:in|at)|with special guests?|präsentiert|presents|pres\.|album release|record release|release party)\b.*$/i
+export function variants(name) {
+  const out = []
+  const add = v => { v = v.replace(/^[\s"„“”«»‚‘’'.,:;!?•-]+|[\s"„“”«»‚‘’'.,:;!?•-]+$/g, ''); if (v.length >= 2 && !/^\d+$/.test(v) && !out.includes(v)) out.push(v) }
+  const base = name.replace(/[„“”"«»]/g, '').replace(TAIL, '').trim()
+  add(base)
+  // "X: Y": nur nach Verschiebungs-Hinweis der Teil danach ("Verschoben: Mine"), sonst der davor ("Candlelight: Coldplay" ist ein Tribute)
+  const [pre, ...rest] = base.split(/\s*:\s*/)
+  if (rest.length) add(/^(verschoben|neuer termin|new date|nachholtermin|zusatzkonzert|zusatzshow)$/i.test(pre) ? rest.join(': ') : pre)
+  for (const v of [...out]) add(v.split(/\s+(?:&|\+|und|and|x|meets|with|w\/|feat\.?|ft\.?|vs\.?)\s+/i)[0])
+  return out.filter(v => v.toLowerCase() !== name.toLowerCase() && !looksLikeNonMusicEvent(v))
+}
+
+// Last.fm als letzte Quelle für unbekannte Namen, aber nur mit deutscher Bio (sonst zu viele Verwechslungen:
+// Last.fm legt gleichnamige Künstler zusammen); Bios, die mehrere Künstler aufzählen, zählen nicht
+export async function lastfmOnly(name) {
+  if (!LASTFM_KEY) return null
+  const r = await get(`https://ws.audioscrobbler.com/2.0/?method=artist.getinfo&autocorrect=0&lang=de&format=json&artist=${encodeURIComponent(name)}&api_key=${LASTFM_KEY}`)
+  const a = r?.artist
+  if (!a || norm(a.name) !== norm(name)) return null
+  const bio = String(a.bio?.summary || '').replace(/<a [^>]*>.*?<\/a>/g, '').replace(/<[^>]+>/g, '').trim()
+  if (!bio || /mehrere|verschiedene|there (are|is) (more than|multiple|several|at least)|1\)/i.test(bio)) return null
+  if ((bio.match(/\b(ist|sind|eine?|der|die|das|und|aus|wurde)\b/g) || []).length < 3) return null   // nicht deutsch
+  const text = shortText(bio)
+  if (!MUSIC.de.test(text)) return null
+  return { genre: await lastfm(name), land: '', text, wiki: a.url || '' }
+}
+
+// Ganze Kette für einen Namen: erst der Name selbst, dann die Varianten (MusicBrainz/Wikipedia), zuletzt Last.fm
+export async function findArtist(name, skipFull = false) {
+  const vs = variants(name)
+  for (const v of skipFull ? vs : [name, ...vs]) { const info = await lookup(v); if (info) return info }
+  for (const v of [name, ...vs]) { const info = await lastfmOnly(v); if (info) return info }
+  return null
+}
+
 // Hauptact; zusätzlich vor " - ", " // ", " | " abschneiden (Tourname, "ausverkauft", weitere Acts)
 const mainAct = e => e.type === 'konzert' && !looksLikeNonMusicEvent(e.title)
   ? extractArtists(e.title)[0].split(/\s+[-–—|]\s+|\s*\/\/\s*/)[0].trim() || null : null
@@ -214,7 +252,7 @@ export async function addBandInfo(events, maxNew = 100) {
   const t0 = Date.now()
   for (const name of todo.slice(0, maxNew)) {
     try {
-      const info = await lookup(name)
+      const info = await findArtist(name)
       await enrich(name, info)
       cache[name.toLowerCase()] = { t: today, info }
       asked++; fails = 0; if (info) hits++
@@ -255,6 +293,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     assert.deepEqual(splitMbSentence('Band aus den Niederlanden.'), { land: 'Niederlande', text: '' })
     assert.deepEqual(splitMbSentence('Musiker*in aus Xanthi.'), { land: '', text: 'Musiker*in aus Xanthi.' })
     assert.equal(splitMbSentence('Kraftklub ist eine Band.'), null)
+    assert.deepEqual(variants('Bonez MC & RAF Camora'), ['Bonez MC'])
+    assert.deepEqual(variants('Jamaram: Welcome to Arunga'), ['Jamaram'])
+    assert.deepEqual(variants('INGESTED 20th Anniversary EU/UK Tour 2027 with special guests: Psycroptic'), ['INGESTED'])
+    assert.deepEqual(variants('Paulwetz verschoben auf den 05.12.2027'), ['Paulwetz'])
+    assert.deepEqual(variants('Kraftklub'), [])
+    assert.deepEqual(variants('VERSCHOBEN: Omah Lay'), ['Omah Lay'])
     assert.equal(mbSentence({ type: 'Person' }), '')
     assert.equal(lastfmGenre([{ name: 'german', count: 100 }, { name: 'indie', count: 98 }, { name: 'seen live', count: 50 }, { name: 'rock', count: 44 }, { name: 'Cologne', count: 30 }, { name: 'deutsch rock', count: 13 }, { name: 'emo', count: 5 }]), 'Indie · Rock · Deutsch Rock')
     assert.equal(lastfmGenre([{ name: 'Horn', count: 100 }, { name: 'Rock im Park 2025', count: 90 }, { name: 'Die Anderen Bands', count: 80 }, { name: 'metalcore', count: 70 }, { name: 'r&b', count: 60 }]), 'Metalcore · R&B')
@@ -287,6 +331,20 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     }
     fs.writeFileSync(CACHE_FILE, JSON.stringify(cache))
     console.log('Umgestellt:', i)
+  } else if (cmd === 'misses') {   // bisherige Fehlschläge mit Varianten + Last.fm nachprüfen (Flag m)
+    const file = fileURLToPath(new URL('../public/events.json', import.meta.url))
+    const orig = new Map(JSON.parse(fs.readFileSync(file, 'utf8')).map(mainAct).filter(Boolean).map(n => [n.toLowerCase(), n]))
+    const cache = JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8'))
+    let hits = 0, i = 0
+    for (const [k, c] of Object.entries(cache)) if (!c.info && !c.m && orig.has(k)) {
+      try {
+        c.info = await enrich(orig.get(k), await findArtist(orig.get(k), true)); c.m = 1
+        if (c.info) { hits++; console.log(orig.get(k), '->', c.info.genre, '|', c.info.land, '|', c.info.text.slice(0, 70)) }
+      } catch (err) { console.log(k, err.message) }
+      if (++i % 25 === 0) fs.writeFileSync(CACHE_FILE, JSON.stringify(cache))
+    }
+    fs.writeFileSync(CACHE_FILE, JSON.stringify(cache))
+    console.log('Nachprüfung:', hits, 'neue Treffer von', i)
   } else if (cmd === 'fill') {
     const file = fileURLToPath(new URL('../public/events.json', import.meta.url))
     await addBandInfo(JSON.parse(fs.readFileSync(file, 'utf8')), Number(n) || 100)
