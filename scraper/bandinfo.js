@@ -78,11 +78,29 @@ async function wikiSummary(lang, title) {
   return { text: shortText(s.extract), wiki: s.content_urls?.desktop?.page || `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(title)}` }
 }
 
+// Ohne MusicBrainz-Treffer: Wikipedia direkt (de, dann en), auch "Name (Band)" usw. Nur übernommen, wenn der
+// Artikeltitel genau dem Namen entspricht und Kurzbeschreibung/erster Satz ihn als Musiker*in/Band ausweisen.
+const MUSIC = { de: /(band|musiker|sänger|rapper|\bdj\b|liedermacher|komponist|musikgruppe|gitarrist|pianist|songwriter|orchester|\bchor\b|musikprojekt|hip-hop|duo\b.*musik|musik.*\bduo\b)/i,
+  en: /\b(band|musician|singer|rapper|dj|songwriter|composer|guitarist|pianist|orchestra|choir|musical (duo|group|project)|hip hop|record producer)\b/i }
+const QUAL = { de: ['', ' (Band)', ' (Musiker)', ' (Musikerin)', ' (Sänger)', ' (Sängerin)', ' (Rapper)'], en: ['', ' (band)', ' (musician)', ' (singer)', ' (rapper)'] }
+export const wikiMatches = (name, lang, s) => s?.type === 'standard' && norm(s.title.replace(/\s*\([^()]*\)$/, '')) === norm(name)
+  && ((first = shortText(s.extract, 400).split(/(?<=\.) /)[0]) => MUSIC[lang].test(first)
+    && !/\b(song|lied|single|album|bezeichnung|begriff|war (ein|eine)|was (a|an))\b/i.test(first))()
+export async function wikiOnly(name) {
+  for (const lang of ['de', 'en']) for (const q of QUAL[lang]) {
+    const s = await get(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent((name + q).replace(/ /g, '_'))}`)
+    if (wikiMatches(name, lang, s)) return { genre: '', text: shortText(s.extract), wiki: s.content_urls?.desktop?.page || '' }
+    if (!s) continue                                // kein Artikel: nächste Schreibweise
+    if (q === '' && s.type === 'standard') break    // eindeutiger Artikel, aber keine Musik: Zusätze sinnlos
+  }
+  return null
+}
+
 // null = sicher kein (eindeutiger) Treffer; wirft bei Netzproblemen (dann nicht cachen)
 export async function lookup(name) {
   const q = encodeURIComponent(`artist:"${name.replace(/["\\]/g, '')}"`)
   const found = exactMatches(name, (await mb(`artist/?query=${q}&limit=5`))?.artists || [])
-  if (!found.length) return null
+  if (!found.length) return wikiOnly(name)
   // Mehrere gleichnamige Künstler: der mit Wikidata-Eintrag gewinnt, sonst kein Treffer
   let artist = null, qid = null
   for (const cand of found.slice(0, 3)) {
@@ -90,7 +108,7 @@ export async function lookup(name) {
     const wd = a?.relations?.find(r => r.type === 'wikidata')?.url?.resource?.match(/Q\d+$/)?.[0]
     if (wd || found.length === 1) { artist = a; qid = wd; break }
   }
-  if (!artist) return null
+  if (!artist) return wikiOnly(name)
   const genre = (artist.genres || []).sort((x, y) => y.count - x.count).slice(0, 3)
     .map(g => g.name.replace(/(^|[\s-])\p{L}/gu, c => c.toUpperCase())).join(' · ')
   let links = {}
@@ -102,7 +120,7 @@ export async function lookup(name) {
   const mbText = mbSentence(artist)
   const en = !de?.text && !mbText && links.enwiki && await wikiSummary('en', links.enwiki.title)
   const pick = de?.text ? de : en?.text ? en : { text: mbText, wiki: links.dewiki || links.enwiki ? (de || en)?.wiki : '' }
-  if (!genre && !pick.text) return null
+  if (!genre && !pick.text) return wikiOnly(name)
   return { genre, text: pick.text, wiki: pick.wiki || '' }
 }
 
@@ -157,7 +175,21 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     assert.ok(shortText('a '.repeat(300)).length <= 222)
     assert.equal(mbSentence({ type: 'Group', country: 'GB', 'life-span': { begin: '2017' } }), 'Band aus Großbritannien, gegründet 2017.')
     assert.equal(mbSentence({ type: 'Person' }), '')
+    assert.ok(wikiMatches('Kraftklub', 'de', { type: 'standard', title: 'Kraftklub', description: 'deutsche Rockband', extract: 'Kraftklub ist eine Band.' }))
+    assert.ok(!wikiMatches('Leipzig', 'de', { type: 'standard', title: 'Leipzig', description: 'Stadt in Sachsen', extract: 'Leipzig ist eine Stadt.' }))
+    assert.ok(!wikiMatches('Foo', 'de', { type: 'standard', title: 'Foobar (Band)', extract: 'Foobar ist eine Band.' }))
+    assert.ok(wikiMatches('Foo', 'en', { type: 'standard', title: 'Foo (band)', extract: 'Foo is an American rock band.' }))
+    assert.ok(!wikiMatches('Eisbär', 'en', { type: 'standard', title: 'Eisbär', extract: '"Eisbär" is a 1980 song by the Swiss band Grauzone.' }))
+    assert.ok(!wikiMatches('Total', 'de', { type: 'standard', title: 'Total', extract: 'Total war eine US-amerikanische R&B-Girlgroup.' }))
     console.log('ok')
+  } else if (cmd === 'recheck') {   // Fehlschläge im Cache einmal nur per Wikipedia nachprüfen
+    const cache = JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8'))
+    let hits = 0
+    for (const [k, c] of Object.entries(cache)) if (!c.info && !c.w) {
+      try { c.info = await wikiOnly(k); c.w = 1; if (c.info) { hits++; console.log(k, '->', c.info.text.slice(0, 80)) } } catch (err) { console.log(k, err.message) }
+    }
+    fs.writeFileSync(CACHE_FILE, JSON.stringify(cache))
+    console.log('Wikipedia-Nachprüfung:', hits, 'neue Treffer')
   } else if (cmd === 'fill') {
     const file = fileURLToPath(new URL('../public/events.json', import.meta.url))
     await addBandInfo(JSON.parse(fs.readFileSync(file, 'utf8')), Number(n) || 100)
