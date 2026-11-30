@@ -144,7 +144,10 @@ async function itunes(name) {
   const g = r?.results?.find(a => norm(a.artistName) === norm(name))?.primaryGenreName || ''
   return ITUNES_SKIP.test(g) ? '' : fixGenre(g)
 }
-// Wikidata zum Wikipedia-Artikel: Genres (P136) und Herkunftsland (P495, bei Personen Staatsbürgerschaft P27)
+// Nur echte Spotify-Artist-Profile (MusicBrainz-Link oder Wikidata P1902), nie geraten
+export const spotifyArtistUrl = v => /^[0-9A-Za-z]{22}$/.test(v || '') ? 'https://open.spotify.com/artist/' + v
+  : (String(v || '').match(/^https:\/\/open\.spotify\.com\/artist\/([0-9A-Za-z]{22})$/) ? v : '')
+// Wikidata zum Wikipedia-Artikel: Genres (P136), Herkunftsland (P495, bei Personen Staatsbürgerschaft P27), Spotify-ID (P1902)
 async function wdFacts(wiki) {
   const m = wiki?.match(/^https:\/\/(de|en)\.wikipedia\.org\/wiki\/(.+)$/)
   if (!m) return {}
@@ -152,18 +155,20 @@ async function wdFacts(wiki) {
   const cl = Object.values(r?.entities || {})[0]?.claims || {}
   const ids = p => (cl[p] || []).map(c => c.mainsnak.datavalue?.value.id).filter(Boolean)
   const genres = ids('P136').slice(0, 3), land = ids('P495')[0] || ids('P27')[0]
+  const spotify = spotifyArtistUrl(cl.P1902?.[0]?.mainsnak.datavalue?.value)
   const all = [...genres, land].filter(Boolean)
-  if (!all.length) return {}
+  if (!all.length) return { spotify }
   const l = await get(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${all.join('|')}&props=labels&languages=de|en&format=json`)
   const label = i => l?.entities?.[i]?.labels?.de?.value || l?.entities?.[i]?.labels?.en?.value || ''
   const ln = land ? label(land) : ''
-  return { genre: fixGenre(genres.map(label).filter(Boolean).join(' · ')), land: WD_LAND[ln] ?? ln }
+  return { genre: fixGenre(genres.map(label).filter(Boolean).join(' · ')), land: WD_LAND[ln] ?? ln, spotify }
 }
-// Ergänzt fehlendes Land (Wikidata) und fehlendes Genre
+// Ergänzt fehlendes Land, Genre und Spotify-Profil (Wikidata)
 export async function enrich(name, info) {
   if (!info) return info
-  const f = info.wiki && (!info.land || !info.genre) ? await wdFacts(info.wiki) : {}
+  const f = info.wiki && (!info.land || !info.genre || !info.spotify) ? await wdFacts(info.wiki) : {}
   info.land = info.land || f.land || ''
+  info.spotify = info.spotify || f.spotify || ''
   if (!info.genre) info.genre = await lastfm(name) || f.genre || await itunes(name)
   info.genre = fixGenre(info.genre)
   return info
@@ -193,7 +198,8 @@ export async function lookup(name) {
   const en = !de?.text && !mbText && links.enwiki && await wikiSummary('en', links.enwiki.title)
   const pick = de?.text ? de : en?.text ? en : { text: mbText, wiki: links.dewiki || links.enwiki ? (de || en)?.wiki : '' }
   if (!genre && !pick.text && !landOf(artist.country)) return wikiOnly(name)
-  return { genre, land: landOf(artist.country), text: pick.text, wiki: pick.wiki || '' }
+  const spotify = artist.relations?.map(r => spotifyArtistUrl(r.url?.resource)).find(Boolean) || ''
+  return { genre, land: landOf(artist.country), text: pick.text, wiki: pick.wiki || '', spotify }
 }
 
 // Weitere Schreibweisen, wenn der ganze Name nichts findet: Tour-/Absage-Zusätze ab, Teile vor/nach ":",
@@ -300,6 +306,9 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     assert.deepEqual(variants('Kraftklub'), [])
     assert.deepEqual(variants('VERSCHOBEN: Omah Lay'), ['Omah Lay'])
     assert.equal(mbSentence({ type: 'Person' }), '')
+    assert.equal(spotifyArtistUrl('4k5sW5EIvtOpqbhLb8haQE'), 'https://open.spotify.com/artist/4k5sW5EIvtOpqbhLb8haQE')
+    assert.equal(spotifyArtistUrl('https://open.spotify.com/artist/4k5sW5EIvtOpqbhLb8haQE'), 'https://open.spotify.com/artist/4k5sW5EIvtOpqbhLb8haQE')
+    assert.equal(spotifyArtistUrl('https://open.spotify.com/album/4k5sW5EIvtOpqbhLb8haQE'), '')
     assert.equal(lastfmGenre([{ name: 'german', count: 100 }, { name: 'indie', count: 98 }, { name: 'seen live', count: 50 }, { name: 'rock', count: 44 }, { name: 'Cologne', count: 30 }, { name: 'deutsch rock', count: 13 }, { name: 'emo', count: 5 }]), 'Indie · Rock · Deutsch Rock')
     assert.equal(lastfmGenre([{ name: 'Horn', count: 100 }, { name: 'Rock im Park 2025', count: 90 }, { name: 'Die Anderen Bands', count: 80 }, { name: 'metalcore', count: 70 }, { name: 'r&b', count: 60 }]), 'Metalcore · R&B')
     assert.equal(fixGenre('metalcore · Metalcore · post-punk · edm'), 'Metalcore · Post-Punk · EDM')
@@ -331,6 +340,21 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     }
     fs.writeFileSync(CACHE_FILE, JSON.stringify(cache))
     console.log('Umgestellt:', i)
+  } else if (cmd === 'spotify') {   // einmalig: Spotify-Profil für vorhandene Treffer nachtragen (Flag s)
+    const file = fileURLToPath(new URL('../public/events.json', import.meta.url))
+    const orig = new Map(JSON.parse(fs.readFileSync(file, 'utf8')).map(mainAct).filter(Boolean).map(n => [n.toLowerCase(), n]))
+    let found = 0, i = 0
+    const cache = JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8'))
+    for (const [k, c] of Object.entries(cache)) if (c.info && !c.s && orig.has(k)) {
+      try {
+        let sp = (await wdFacts(c.info.wiki)).spotify
+        if (!sp) { const r = await findArtist(orig.get(k)); if (r && r.wiki === c.info.wiki) sp = r.spotify }   // nur derselbe Artist
+        c.info.spotify = sp || ''; c.s = 1; if (sp) found++
+      } catch (err) { console.log(k, err.message) }
+      if (++i % 25 === 0) { fs.writeFileSync(CACHE_FILE, JSON.stringify(cache)); console.log(i, found) }
+    }
+    fs.writeFileSync(CACHE_FILE, JSON.stringify(cache))
+    console.log('Spotify:', found, 'von', i)
   } else if (cmd === 'misses') {   // bisherige Fehlschläge mit Varianten + Last.fm nachprüfen (Flag m)
     const file = fileURLToPath(new URL('../public/events.json', import.meta.url))
     const orig = new Map(JSON.parse(fs.readFileSync(file, 'utf8')).map(mainAct).filter(Boolean).map(n => [n.toLowerCase(), n]))
