@@ -151,19 +151,6 @@
     "addedAt": "2026-11-18"
   },
   {
-    "id": 1686383659,
-    "title": "Horns[dʒæz]Session – Eintritt frei",
-    "date": "2026-12-10",
-    "time": "19:30",
-    "locationId": 19,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://horns-erben.de/event/hornsd%ca%92aezsession-eintritt-frei-49/",
-    "spotifyUrl": "",
-    "source": "hornserben",
-    "addedAt": "2026-11-07"
-  },
-  {
     "id": 776062240,
     "title": "Jake Xerxes Fussell",
     "date": "2026-12-10",
@@ -247,26 +234,6 @@
     "spotifyUrl": "",
     "source": "heimathafen",
     "addedAt": "2026-08-17"
-  },
-  {
-    "id": 422393984,
-    "title": "Ina Forsman",
-    "date": "2026-12-10",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Blues",
-      "text": "Ina Forsman ist eine finnische Sängerin und Songwriterin, deren Musik im Spannungsfeld zwischen Soul, Jazz und Blues angesiedelt ist.",
-      "wiki": "https://de.wikipedia.org/wiki/Ina_Forsman",
-      "land": "Finnland",
-      "spotify": "https://open.spotify.com/artist/6YVaWx92qxstwulKJXqN2b"
-    }
   },
   {
     "id": 1259024396,
@@ -373,17 +340,24 @@
     }
   },
   {
-    "id": 1088678250,
-    "title": "Havel Slam",
+    "id": 422393984,
+    "title": "Ina Forsman",
     "date": "2026-12-10",
     "time": "20:00",
-    "locationId": 58,
+    "locationId": 6,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://loveyourartist.com/de/profiles/waschhaus-potsdam-HDSUW1/events/havel-slam-havel-slam-potsdam-EUH3XQK",
+    "ticketUrl": "https://frannz.eu/",
     "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06"
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Blues",
+      "text": "Ina Forsman ist eine finnische Sängerin und Songwriterin, deren Musik im Spannungsfeld zwischen Soul, Jazz und Blues angesiedelt ist.",
+      "wiki": "https://de.wikipedia.org/wiki/Ina_Forsman",
+      "land": "Finnland",
+      "spotify": "https://open.spotify.com/artist/6YVaWx92qxstwulKJXqN2b"
+    }
   },
   {
     "id": 303038089,
@@ -411,19 +385,6 @@
     "addedAt": "2026-09-21"
   },
   {
-    "id": 1381608312,
-    "title": "Red RHYTHM – Swing Dance Night",
-    "date": "2026-12-10",
-    "time": "20:30",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-11"
-  },
-  {
     "id": 1418107916,
     "title": "rustre",
     "date": "2026-12-10",
@@ -435,6 +396,19 @@
     "spotifyUrl": "",
     "source": "nbl",
     "addedAt": "2026-11-18"
+  },
+  {
+    "id": 1381608312,
+    "title": "Red RHYTHM – Swing Dance Night",
+    "date": "2026-12-10",
+    "time": "20:30",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-11"
   },
   {
     "id": 1675941537,
@@ -749,26 +723,6 @@
     }
   },
   {
-    "id": 845631248,
-    "title": "WOOD IN DI FIRE",
-    "date": "2026-12-11",
-    "time": "20:00",
-    "locationId": 11,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/103685-tickets-wood-in-di-fire-schokoladen-berlin-am-11-12-2026",
-    "spotifyUrl": "",
-    "source": "schokoladen",
-    "addedAt": "2026-11-30",
-    "bandInfo": {
-      "genre": "Reggae · Ska · Jazz",
-      "land": "Deutschland",
-      "text": "",
-      "wiki": "",
-      "spotify": ""
-    }
-  },
-  {
     "id": 1969832020,
     "title": "Jule von Da & Love, The Twains – Deutschpop und Indie Pop",
     "date": "2026-12-11",
@@ -800,19 +754,6 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/4zVm5tLHItVgFyNWcBzLDo"
     }
-  },
-  {
-    "id": 1400332919,
-    "title": "SingAlong – Das große Mitsing-Konzert -ausverkauft-",
-    "date": "2026-12-11",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 1962739325,
@@ -993,6 +934,19 @@
     }
   },
   {
+    "id": 1400332919,
+    "title": "SingAlong – Das große Mitsing-Konzert -ausverkauft-",
+    "date": "2026-12-11",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 481816088,
     "title": "Drei Schwestern | DAS ÜZ",
     "date": "2026-12-11",
@@ -1006,6 +960,26 @@
     "addedAt": "2026-11-01"
   },
   {
+    "id": 845631248,
+    "title": "WOOD IN DI FIRE",
+    "date": "2026-12-11",
+    "time": "20:00",
+    "locationId": 11,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/103685-tickets-wood-in-di-fire-schokoladen-berlin-am-11-12-2026",
+    "spotifyUrl": "",
+    "source": "schokoladen",
+    "addedAt": "2026-11-30",
+    "bandInfo": {
+      "genre": "Reggae · Ska · Jazz",
+      "land": "Deutschland",
+      "text": "",
+      "wiki": "",
+      "spotify": ""
+    }
+  },
+  {
     "id": 955699879,
     "title": "MAUZZ",
     "date": "2026-12-11",
@@ -1017,19 +991,6 @@
     "spotifyUrl": "",
     "source": "nbl",
     "addedAt": "2026-11-28"
-  },
-  {
-    "id": 1041708991,
-    "title": "KOROWA — A Night of Live & Dark Sounds",
-    "date": "2026-12-11",
-    "time": "21:00",
-    "locationId": 21,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.urbanspree.com/program/concerts/korowa-—-a-night-of-live-and-dark-sounds.html",
-    "spotifyUrl": "",
-    "source": "urbanspree",
-    "addedAt": "2026-11-29"
   },
   {
     "id": 131593009,
@@ -1091,6 +1052,19 @@
     "addedAt": "2026-11-20"
   },
   {
+    "id": 1041708991,
+    "title": "KOROWA — A Night of Live & Dark Sounds",
+    "date": "2026-12-11",
+    "time": "21:00",
+    "locationId": 21,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.urbanspree.com/program/concerts/korowa-—-a-night-of-live-and-dark-sounds.html",
+    "spotifyUrl": "",
+    "source": "urbanspree",
+    "addedAt": "2026-11-29"
+  },
+  {
     "id": 1130288486,
     "title": "Downtown Steppas + Vorprogram: Wolara Drums + Aftershow Djs Antamauna (Soullab) und Bass-T",
     "date": "2026-12-11",
@@ -1102,19 +1076,6 @@
     "spotifyUrl": "",
     "source": "supamolly",
     "addedAt": "2026-11-25"
-  },
-  {
-    "id": 1526441180,
-    "title": "Tannz im Frannz -auf 2 Floors-",
-    "date": "2026-12-11",
-    "time": "22:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/5c4a7e28-c291-4343-9ed9-76b12c7b05ed",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-28"
   },
   {
     "id": 1282145436,
@@ -1154,6 +1115,19 @@
     "spotifyUrl": "",
     "source": "ritterbutzke",
     "addedAt": "2026-12-03"
+  },
+  {
+    "id": 1526441180,
+    "title": "Tannz im Frannz -auf 2 Floors-",
+    "date": "2026-12-11",
+    "time": "22:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/5c4a7e28-c291-4343-9ed9-76b12c7b05ed",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-28"
   },
   {
     "id": 668869936,
@@ -1371,19 +1345,6 @@
     }
   },
   {
-    "id": 1194723011,
-    "title": "A night with GULVØSS II",
-    "date": "2026-12-12",
-    "time": "19:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17"
-  },
-  {
     "id": 845777343,
     "title": "PAULK",
     "date": "2026-12-12",
@@ -1448,6 +1409,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-11"
+  },
+  {
+    "id": 1194723011,
+    "title": "A night with GULVØSS II",
+    "date": "2026-12-12",
+    "time": "19:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17"
   },
   {
     "id": 1911475502,
@@ -1588,19 +1562,6 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 1530474744,
-    "title": "duesenjaeger + Tremors",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "locationId": 11,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/101924-tickets-duesenjaeger-tremors-schokoladen-berlin-am-12-12-2026",
-    "spotifyUrl": "",
-    "source": "schokoladen",
-    "addedAt": "2026-12-03"
-  },
-  {
     "id": 547531452,
     "title": "Sync madres  – Math Rock",
     "date": "2026-12-12",
@@ -1612,26 +1573,6 @@
     "spotifyUrl": "",
     "source": "hornserben",
     "addedAt": "2026-11-07"
-  },
-  {
-    "id": 1678114495,
-    "title": "TWIN NOIR + HINFORT",
-    "date": "2026-12-12",
-    "time": "20:00",
-    "locationId": 21,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.urbanspree.com/program/concerts/twin-noir-hinfort-urban-spree,-berlin.html",
-    "spotifyUrl": "",
-    "source": "urbanspree",
-    "addedAt": "2026-11-29",
-    "bandInfo": {
-      "genre": "New Wave · Punk",
-      "text": "",
-      "wiki": "",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/1KoxeC2flL5xPQObYS5554"
-    }
   },
   {
     "id": 1106670014,
@@ -1823,6 +1764,39 @@
     "addedAt": "2026-11-11"
   },
   {
+    "id": 1530474744,
+    "title": "duesenjaeger + Tremors",
+    "date": "2026-12-12",
+    "time": "20:00",
+    "locationId": 11,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/101924-tickets-duesenjaeger-tremors-schokoladen-berlin-am-12-12-2026",
+    "spotifyUrl": "",
+    "source": "schokoladen",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": 1678114495,
+    "title": "TWIN NOIR + HINFORT",
+    "date": "2026-12-12",
+    "time": "20:00",
+    "locationId": 21,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.urbanspree.com/program/concerts/twin-noir-hinfort-urban-spree,-berlin.html",
+    "spotifyUrl": "",
+    "source": "urbanspree",
+    "addedAt": "2026-11-29",
+    "bandInfo": {
+      "genre": "New Wave · Punk",
+      "text": "",
+      "wiki": "",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/1KoxeC2flL5xPQObYS5554"
+    }
+  },
+  {
     "id": 261913641,
     "title": "Samsta + ?",
     "date": "2026-12-12",
@@ -1860,19 +1834,6 @@
     "spotifyUrl": "",
     "source": "supamolly",
     "addedAt": "2026-11-30"
-  },
-  {
-    "id": 1797865703,
-    "title": "Millennial Mixtape",
-    "date": "2026-12-12",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/7b46d993-62fd-4c98-8fab-041d149dc71a",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-18"
   },
   {
     "id": 195535803,
@@ -1945,6 +1906,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1797865703,
+    "title": "Millennial Mixtape",
+    "date": "2026-12-12",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/7b46d993-62fd-4c98-8fab-041d149dc71a",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-18"
   },
   {
     "id": 2048337981,
@@ -2434,39 +2408,6 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 1687278423,
-    "title": "YOK - pocketpunk spielt FUCK 10 CHECK",
-    "date": "2026-12-13",
-    "time": "20:00",
-    "locationId": 11,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/100775-tickets-yok-pocketpunk-spielt-fuck-10-check-schokoladen-berlin-am-13-12-2026",
-    "spotifyUrl": "",
-    "source": "schokoladen",
-    "addedAt": "2026-12-03"
-  },
-  {
-    "id": 129361179,
-    "title": "Sebastian Hämer",
-    "date": "2026-12-13",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim-light.com/de/a/60895dd7a2027845db426ef9/e/69dcbb81033faf7a4fb2ba75",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Soul",
-      "text": "Sebastian Hämer ist ein deutscher Sänger.",
-      "wiki": "https://de.wikipedia.org/wiki/Sebastian_H%C3%A4mer",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/6tzKDtQMrplyQ6N6GMNeUr"
-    }
-  },
-  {
     "id": 448256838,
     "title": "Dayseeker",
     "date": "2026-12-13",
@@ -2513,6 +2454,26 @@
     "addedAt": "2026-11-28"
   },
   {
+    "id": 129361179,
+    "title": "Sebastian Hämer",
+    "date": "2026-12-13",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim-light.com/de/a/60895dd7a2027845db426ef9/e/69dcbb81033faf7a4fb2ba75",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Soul",
+      "text": "Sebastian Hämer ist ein deutscher Sänger.",
+      "wiki": "https://de.wikipedia.org/wiki/Sebastian_H%C3%A4mer",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/6tzKDtQMrplyQ6N6GMNeUr"
+    }
+  },
+  {
     "id": 904517914,
     "title": "Drei Schwestern | DAS ÜZ",
     "date": "2026-12-13",
@@ -2524,6 +2485,19 @@
     "spotifyUrl": "",
     "source": "nato",
     "addedAt": "2026-11-01"
+  },
+  {
+    "id": 1687278423,
+    "title": "YOK - pocketpunk spielt FUCK 10 CHECK",
+    "date": "2026-12-13",
+    "time": "20:00",
+    "locationId": 11,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/100775-tickets-yok-pocketpunk-spielt-fuck-10-check-schokoladen-berlin-am-13-12-2026",
+    "spotifyUrl": "",
+    "source": "schokoladen",
+    "addedAt": "2026-12-03"
   },
   {
     "id": 864299221,
@@ -2957,26 +2931,6 @@
     }
   },
   {
-    "id": 1816964858,
-    "title": "LSD - Liebe Statt Drogen",
-    "date": "2026-12-15",
-    "time": "20:00",
-    "locationId": 11,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/104044-tickets-lsd-liebe-statt-drogen-schokoladen-berlin-am-15-12-2026",
-    "spotifyUrl": "",
-    "source": "schokoladen",
-    "addedAt": "2026-12-09",
-    "bandInfo": {
-      "genre": "Techno · Hip Hop · Punk",
-      "text": "LSD ist eine internationale Supergroup bestehend aus dem englischen Musiker Labrinth, der australischen Sängerin Sia und dem US-amerikanischen DJ und Musikproduzenten Diplo.",
-      "wiki": "https://de.wikipedia.org/wiki/LSD_(Musikgruppe)",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/6IZ4ctovY9dl7bgHClAvKJ"
-    }
-  },
-  {
     "id": 1198815290,
     "title": "ADOLF SÜDKNECHT – Die Seifenoper Improschau – … Adolf auf der Mustermesse",
     "date": "2026-12-15",
@@ -2988,26 +2942,6 @@
     "spotifyUrl": "",
     "source": "hornserben",
     "addedAt": "2026-11-07"
-  },
-  {
-    "id": 643560769,
-    "title": "Beaks",
-    "date": "2026-12-15",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82617/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Grunge · Post-Punk · Rock",
-      "text": "",
-      "wiki": "",
-      "land": "Österreich",
-      "spotify": "https://open.spotify.com/artist/5kO3K7cwt3Jq24Pb0km9PC"
-    }
   },
   {
     "id": 111302381,
@@ -3086,6 +3020,46 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1816964858,
+    "title": "LSD - Liebe Statt Drogen",
+    "date": "2026-12-15",
+    "time": "20:00",
+    "locationId": 11,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/104044-tickets-lsd-liebe-statt-drogen-schokoladen-berlin-am-15-12-2026",
+    "spotifyUrl": "",
+    "source": "schokoladen",
+    "addedAt": "2026-12-09",
+    "bandInfo": {
+      "genre": "Techno · Hip Hop · Punk",
+      "text": "LSD ist eine internationale Supergroup bestehend aus dem englischen Musiker Labrinth, der australischen Sängerin Sia und dem US-amerikanischen DJ und Musikproduzenten Diplo.",
+      "wiki": "https://de.wikipedia.org/wiki/LSD_(Musikgruppe)",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/6IZ4ctovY9dl7bgHClAvKJ"
+    }
+  },
+  {
+    "id": 643560769,
+    "title": "Beaks",
+    "date": "2026-12-15",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82617/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Grunge · Post-Punk · Rock",
+      "text": "",
+      "wiki": "",
+      "land": "Österreich",
+      "spotify": "https://open.spotify.com/artist/5kO3K7cwt3Jq24Pb0km9PC"
+    }
   },
   {
     "id": 1822488679,
@@ -3383,19 +3357,6 @@
     }
   },
   {
-    "id": 811259632,
-    "title": "Cloks Tik",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "locationId": 11,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/91049-tickets-cloks-tik-experimental-triphop-bern-schokoladen-berlin-am-16-12-2026",
-    "spotifyUrl": "",
-    "source": "schokoladen",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1986997986,
     "title": "Guillermo Valdivia Trio – Jazz/Latin/South American Folk",
     "date": "2026-12-16",
@@ -3407,26 +3368,6 @@
     "spotifyUrl": "",
     "source": "hornserben",
     "addedAt": "2026-11-11"
-  },
-  {
-    "id": 2065165565,
-    "title": "The Tubs",
-    "date": "2026-12-16",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82198/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Alternative Rock · Dream Pop · Folk Rock",
-      "text": "Band, gegründet 2018.",
-      "wiki": "",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/6kdAf6E0EouXKBpBZN1Sx9"
-    }
   },
   {
     "id": 590560679,
@@ -3603,6 +3544,39 @@
     "spotifyUrl": "",
     "source": "uberarena",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 811259632,
+    "title": "Cloks Tik",
+    "date": "2026-12-16",
+    "time": "20:00",
+    "locationId": 11,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/91049-tickets-cloks-tik-experimental-triphop-bern-schokoladen-berlin-am-16-12-2026",
+    "spotifyUrl": "",
+    "source": "schokoladen",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": 2065165565,
+    "title": "The Tubs",
+    "date": "2026-12-16",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82198/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Alternative Rock · Dream Pop · Folk Rock",
+      "text": "Band, gegründet 2018.",
+      "wiki": "",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/6kdAf6E0EouXKBpBZN1Sx9"
+    }
   },
   {
     "id": 810780519,
@@ -3847,59 +3821,6 @@
     }
   },
   {
-    "id": 1590721696,
-    "title": "LOS BABY JAGUARS",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "locationId": 11,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/101397-tickets-los-baby-jaguars-schokoladen-berlin-am-17-12-2026",
-    "spotifyUrl": "",
-    "source": "schokoladen",
-    "addedAt": "2026-12-09"
-  },
-  {
-    "id": 1140030119,
-    "title": "KKUBA102",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "locationId": 21,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.urbanspree.com/program/concerts/kkuba102.html",
-    "spotifyUrl": "",
-    "source": "urbanspree",
-    "addedAt": "2026-11-29",
-    "bandInfo": {
-      "genre": "Hip Hop",
-      "text": "",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/4fc3ii0Q4S0O9C7O9XRTxz"
-    }
-  },
-  {
-    "id": 1990327964,
-    "title": "Xeno & Oaklander",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82409/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Electronic · Dark Wave · Minimal Wave",
-      "text": "Band, gegründet 2004.",
-      "wiki": "",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/3pMGuYgBWUDurP8HzPrKoI"
-    }
-  },
-  {
     "id": 1512502820,
     "title": "Roncalli Weihnachtscircus 2026/2027",
     "date": "2026-12-17",
@@ -3930,26 +3851,6 @@
       "wiki": "",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/4ZtBx6rfSEXaqAgUWjCip6"
-    }
-  },
-  {
-    "id": 450462665,
-    "title": "David J  (Bauhaus / Love & Rockets)",
-    "date": "2026-12-17",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Alternative Rock · Gothic Rock · Indie Folk",
-      "text": "Musiker*in aus Northampton.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/2EftfRcBC3whzGDBGOwIVG"
     }
   },
   {
@@ -4005,6 +3906,26 @@
     "addedAt": "2026-11-25"
   },
   {
+    "id": 450462665,
+    "title": "David J  (Bauhaus / Love & Rockets)",
+    "date": "2026-12-17",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Alternative Rock · Gothic Rock · Indie Folk",
+      "text": "Musiker*in aus Northampton.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/2EftfRcBC3whzGDBGOwIVG"
+    }
+  },
+  {
     "id": 1699198044,
     "title": "Die Fantastischen Vier",
     "date": "2026-12-17",
@@ -4037,6 +3958,39 @@
     "addedAt": "2026-09-27"
   },
   {
+    "id": 1590721696,
+    "title": "LOS BABY JAGUARS",
+    "date": "2026-12-17",
+    "time": "20:00",
+    "locationId": 11,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/101397-tickets-los-baby-jaguars-schokoladen-berlin-am-17-12-2026",
+    "spotifyUrl": "",
+    "source": "schokoladen",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": 1140030119,
+    "title": "KKUBA102",
+    "date": "2026-12-17",
+    "time": "20:00",
+    "locationId": 21,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.urbanspree.com/program/concerts/kkuba102.html",
+    "spotifyUrl": "",
+    "source": "urbanspree",
+    "addedAt": "2026-11-29",
+    "bandInfo": {
+      "genre": "Hip Hop",
+      "text": "",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/4fc3ii0Q4S0O9C7O9XRTxz"
+    }
+  },
+  {
     "id": 1531505863,
     "title": "AFTER WORK im PETER EDEL präsentiert VIDEODOME",
     "date": "2026-12-17",
@@ -4050,17 +4004,24 @@
     "addedAt": "2026-11-01"
   },
   {
-    "id": 1598746961,
-    "title": "Red RHYTHM – Swing Dance Night",
+    "id": 1990327964,
+    "title": "Xeno & Oaklander",
     "date": "2026-12-17",
-    "time": "20:30",
-    "locationId": 6,
+    "time": "20:00",
+    "locationId": 24,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://frannz.eu/",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82409/",
     "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-11"
+    "source": "kantine",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Electronic · Dark Wave · Minimal Wave",
+      "text": "Band, gegründet 2004.",
+      "wiki": "",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/3pMGuYgBWUDurP8HzPrKoI"
+    }
   },
   {
     "id": 1152225577,
@@ -4074,6 +4035,19 @@
     "spotifyUrl": "",
     "source": "nbl",
     "addedAt": "2026-11-18"
+  },
+  {
+    "id": 1598746961,
+    "title": "Red RHYTHM – Swing Dance Night",
+    "date": "2026-12-17",
+    "time": "20:30",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-11"
   },
   {
     "id": 428584282,
@@ -4389,19 +4363,6 @@
     }
   },
   {
-    "id": 214007876,
-    "title": "GEILE LEUDE WEIHNACHTSFREUDE",
-    "date": "2026-12-18",
-    "time": "20:00",
-    "locationId": 11,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/102558-tickets-geile-leude-weihnachtsfreude-schokoladen-berlin-am-18-12-2026",
-    "spotifyUrl": "",
-    "source": "schokoladen",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 524526683,
     "title": "Sebastian Krämer – Weihnachtsspecial ein licht geht uns auf… – Chanson / Konzert",
     "date": "2026-12-18",
@@ -4433,19 +4394,6 @@
     "spotifyUrl": "",
     "source": "binuu",
     "addedAt": "2026-11-20"
-  },
-  {
-    "id": 246242096,
-    "title": "SingAlong – Das große Mitsing-Konzert-ausverkauft-",
-    "date": "2026-12-18",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 1762246364,
@@ -4593,6 +4541,19 @@
     }
   },
   {
+    "id": 246242096,
+    "title": "SingAlong – Das große Mitsing-Konzert-ausverkauft-",
+    "date": "2026-12-18",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 857300222,
     "title": "Cinesque | Leipzig Burlesque Club",
     "date": "2026-12-18",
@@ -4604,6 +4565,19 @@
     "spotifyUrl": "",
     "source": "nato",
     "addedAt": "2026-11-01"
+  },
+  {
+    "id": 214007876,
+    "title": "GEILE LEUDE WEIHNACHTSFREUDE",
+    "date": "2026-12-18",
+    "time": "20:00",
+    "locationId": 11,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/102558-tickets-geile-leude-weihnachtsfreude-schokoladen-berlin-am-18-12-2026",
+    "spotifyUrl": "",
+    "source": "schokoladen",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 578317151,
@@ -4624,19 +4598,6 @@
       "land": "Tschechien",
       "spotify": "https://open.spotify.com/artist/76KsF7zmlGiwXMoxU6HOl9"
     }
-  },
-  {
-    "id": 98560250,
-    "title": "Rock@Frannz -Unsilent Night XMas Special",
-    "date": "2026-12-18",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/7ab7c14e-f7b9-432f-b2d4-37b491617164",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-30"
   },
   {
     "id": 856590432,
@@ -4709,6 +4670,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 98560250,
+    "title": "Rock@Frannz -Unsilent Night XMas Special",
+    "date": "2026-12-18",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/7ab7c14e-f7b9-432f-b2d4-37b491617164",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-30"
   },
   {
     "id": 1324459104,
@@ -5111,19 +5085,6 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 1519004784,
-    "title": "The Special Guests feat. Willie Ocean",
-    "date": "2026-12-19",
-    "time": "20:00",
-    "locationId": 11,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/101174-tickets-the-special-guests-feat-willie-ocean-schokoladen-berlin-am-19-12-2026",
-    "spotifyUrl": "",
-    "source": "schokoladen",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1408359785,
     "title": "Knalltheater – Theater / Comedy / Musik",
     "date": "2026-12-19",
@@ -5135,26 +5096,6 @@
     "spotifyUrl": "",
     "source": "hornserben",
     "addedAt": "2026-11-07"
-  },
-  {
-    "id": 36873878,
-    "title": "hubris. (Postrock, CH) | Berlin Show @ Urban…",
-    "date": "2026-12-19",
-    "time": "20:00",
-    "locationId": 21,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.urbanspree.com/program/concerts/hubris.-(postrock,-ch)-berlin-show-urban-spree.html",
-    "spotifyUrl": "",
-    "source": "urbanspree",
-    "addedAt": "2026-11-29",
-    "bandInfo": {
-      "genre": "Post-Rock",
-      "text": "Band, gegründet 2014.",
-      "wiki": "",
-      "land": "Schweiz",
-      "spotify": ""
-    }
   },
   {
     "id": 632515842,
@@ -5285,6 +5226,39 @@
     "spotifyUrl": "",
     "source": "nato",
     "addedAt": "2026-11-01"
+  },
+  {
+    "id": 1519004784,
+    "title": "The Special Guests feat. Willie Ocean",
+    "date": "2026-12-19",
+    "time": "20:00",
+    "locationId": 11,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/101174-tickets-the-special-guests-feat-willie-ocean-schokoladen-berlin-am-19-12-2026",
+    "spotifyUrl": "",
+    "source": "schokoladen",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": 36873878,
+    "title": "hubris. (Postrock, CH) | Berlin Show @ Urban…",
+    "date": "2026-12-19",
+    "time": "20:00",
+    "locationId": 21,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.urbanspree.com/program/concerts/hubris.-(postrock,-ch)-berlin-show-urban-spree.html",
+    "spotifyUrl": "",
+    "source": "urbanspree",
+    "addedAt": "2026-11-29",
+    "bandInfo": {
+      "genre": "Post-Rock",
+      "text": "Band, gegründet 2014.",
+      "wiki": "",
+      "land": "Schweiz",
+      "spotify": ""
+    }
   },
   {
     "id": 558845100,
@@ -5737,19 +5711,6 @@
     }
   },
   {
-    "id": 746631981,
-    "title": "Christian Schottstädt -ausverkauft-",
-    "date": "2026-12-20",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1191514323,
     "title": "Sidos Weihnachtsshow 2026",
     "date": "2026-12-20",
@@ -5793,6 +5754,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 746631981,
+    "title": "Christian Schottstädt -ausverkauft-",
+    "date": "2026-12-20",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 229038131,
@@ -5873,19 +5847,6 @@
     "addedAt": "2026-11-11"
   },
   {
-    "id": 341172193,
-    "title": "JAGUWAR",
-    "date": "2026-12-21",
-    "time": "20:00",
-    "locationId": 11,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/103320-tickets-jaguwar-shoegaze-noise-pop-schokoladen-berlin-am-21-12-2026",
-    "spotifyUrl": "",
-    "source": "schokoladen",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1222534130,
     "title": "Sidos Weihnachtsshow 2026",
     "date": "2026-12-21",
@@ -5910,6 +5871,19 @@
     "spotifyUrl": "",
     "source": "nato",
     "addedAt": "2026-11-01"
+  },
+  {
+    "id": 341172193,
+    "title": "JAGUWAR",
+    "date": "2026-12-21",
+    "time": "20:00",
+    "locationId": 11,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/103320-tickets-jaguwar-shoegaze-noise-pop-schokoladen-berlin-am-21-12-2026",
+    "spotifyUrl": "",
+    "source": "schokoladen",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 814922836,
@@ -6003,19 +5977,6 @@
     }
   },
   {
-    "id": 1317302696,
-    "title": "Poledance",
-    "date": "2026-12-22",
-    "time": "20:00",
-    "locationId": 11,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/98708-tickets-poledance-emo-rock-alternative-pop-schokoladen-berlin-am-22-12-2026",
-    "spotifyUrl": "",
-    "source": "schokoladen",
-    "addedAt": "2026-12-10"
-  },
-  {
     "id": 1255035961,
     "title": "Ivo der Bandit",
     "date": "2026-12-22",
@@ -6066,6 +6027,19 @@
     "spotifyUrl": "",
     "source": "nato",
     "addedAt": "2026-11-04"
+  },
+  {
+    "id": 1317302696,
+    "title": "Poledance",
+    "date": "2026-12-22",
+    "time": "20:00",
+    "locationId": 11,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://schokoladen.tickettoaster.de/produkte/98708-tickets-poledance-emo-rock-alternative-pop-schokoladen-berlin-am-22-12-2026",
+    "spotifyUrl": "",
+    "source": "schokoladen",
+    "addedAt": "2026-12-10"
   },
   {
     "id": 203230106,
@@ -6480,19 +6454,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 1024028428,
-    "title": "Rebel Yell Love the 80s! – (Last) Xmas Edition",
-    "date": "2026-12-26",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/bc71a9cb-248c-4cde-a945-077b33912d30",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-25"
-  },
-  {
     "id": 1292063553,
     "title": "Factory",
     "date": "2026-12-26",
@@ -6530,6 +6491,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1024028428,
+    "title": "Rebel Yell Love the 80s! – (Last) Xmas Edition",
+    "date": "2026-12-26",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/bc71a9cb-248c-4cde-a945-077b33912d30",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-25"
   },
   {
     "id": 1975498902,
@@ -7618,19 +7592,6 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 2139605808,
-    "title": "Die Schöne Silvesterparty 2026 – Sing it back!",
-    "date": "2026-12-31",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-10-14"
-  },
-  {
     "id": 886720070,
     "title": "Baile Trama NYE – Lark & Fitzroy",
     "date": "2026-12-31",
@@ -7655,6 +7616,19 @@
     "spotifyUrl": "",
     "source": "zigzag",
     "addedAt": "2026-11-15"
+  },
+  {
+    "id": 2139605808,
+    "title": "Die Schöne Silvesterparty 2026 – Sing it back!",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-10-14"
   },
   {
     "id": 366892765,
@@ -8543,19 +8517,6 @@
     "addedAt": "2026-12-03"
   },
   {
-    "id": 1153908220,
-    "title": "Rebel Yell Love the 80s! -auf 3 Floors-",
-    "date": "2027-01-08",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/815eb3a6-0f72-480b-a312-2ae897d432bd",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17"
-  },
-  {
     "id": 2014873985,
     "title": "Veto + Barking Spiders",
     "date": "2027-01-08",
@@ -8574,6 +8535,19 @@
       "land": "Dänemark",
       "spotify": ""
     }
+  },
+  {
+    "id": 1153908220,
+    "title": "Rebel Yell Love the 80s! -auf 3 Floors-",
+    "date": "2027-01-08",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/815eb3a6-0f72-480b-a312-2ae897d432bd",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17"
   },
   {
     "id": 1518454992,
@@ -8861,39 +8835,6 @@
     "addedAt": "2026-12-10"
   },
   {
-    "id": 2132850111,
-    "title": "LINEAR MOVEMENT + DER KÜNFTIGE MUSIKANT +…",
-    "date": "2027-01-09",
-    "time": "20:00",
-    "locationId": 21,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.urbanspree.com/program/concerts/linear-movement-der-künftige-musikant-twilight-ritual.html",
-    "spotifyUrl": "",
-    "source": "urbanspree",
-    "addedAt": "2026-11-29",
-    "bandInfo": {
-      "genre": "Minimal Wave · Minimal Synth · New Wave",
-      "text": "Band aus Ghent, gegründet 1982.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/7KltORSuLEml1oONhXI3Uz"
-    }
-  },
-  {
-    "id": 990844083,
-    "title": "SingAlong -Das große Mitsing-Event",
-    "date": "2027-01-09",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-18"
-  },
-  {
     "id": 1011163550,
     "title": "Neuer Termin: Mine",
     "date": "2027-01-09",
@@ -8918,6 +8859,39 @@
     "spotifyUrl": "",
     "source": "zigzag",
     "addedAt": "2026-10-14"
+  },
+  {
+    "id": 990844083,
+    "title": "SingAlong -Das große Mitsing-Event",
+    "date": "2027-01-09",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-18"
+  },
+  {
+    "id": 2132850111,
+    "title": "LINEAR MOVEMENT + DER KÜNFTIGE MUSIKANT +…",
+    "date": "2027-01-09",
+    "time": "20:00",
+    "locationId": 21,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.urbanspree.com/program/concerts/linear-movement-der-künftige-musikant-twilight-ritual.html",
+    "spotifyUrl": "",
+    "source": "urbanspree",
+    "addedAt": "2026-11-29",
+    "bandInfo": {
+      "genre": "Minimal Wave · Minimal Synth · New Wave",
+      "text": "Band aus Ghent, gegründet 1982.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/7KltORSuLEml1oONhXI3Uz"
+    }
   },
   {
     "id": 94143549,
@@ -9808,26 +9782,6 @@
     }
   },
   {
-    "id": 1080202072,
-    "title": "Tonique & Man",
-    "date": "2027-01-14",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82234/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-04",
-    "bandInfo": {
-      "genre": "Disco",
-      "text": "Band aus Paris, gegründet 2018.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/42vNl6qfOzdJe4oiTPONpq"
-    }
-  },
-  {
     "id": 1742236725,
     "title": "Open Mic L. J. Fox + Gerardo Moncada (DJ-Set)",
     "date": "2027-01-14",
@@ -9871,6 +9825,26 @@
       "wiki": "",
       "land": "",
       "spotify": ""
+    }
+  },
+  {
+    "id": 1080202072,
+    "title": "Tonique & Man",
+    "date": "2027-01-14",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82234/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-04",
+    "bandInfo": {
+      "genre": "Disco",
+      "text": "Band aus Paris, gegründet 2018.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/42vNl6qfOzdJe4oiTPONpq"
     }
   },
   {
@@ -10018,26 +9992,6 @@
     }
   },
   {
-    "id": 20130302,
-    "title": "Lust for Youth",
-    "date": "2027-01-15",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82782/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-11",
-    "bandInfo": {
-      "genre": "Electronic · Experimental · Pop",
-      "text": "",
-      "wiki": "",
-      "land": "Dänemark",
-      "spotify": "https://open.spotify.com/artist/18x7cMASHAS2NJ4kcLJa1u"
-    }
-  },
-  {
     "id": 1856394915,
     "title": "Dieter Nuhr",
     "date": "2027-01-15",
@@ -10076,19 +10030,6 @@
       "land": "",
       "spotify": "https://open.spotify.com/artist/3vQtRdN3v7tuRnKaOjNzU0"
     }
-  },
-  {
-    "id": 685308654,
-    "title": "Singalong – Das große Mitsing-Event",
-    "date": "2027-01-15",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-18"
   },
   {
     "id": 817811970,
@@ -10147,6 +10088,39 @@
       "wiki": "",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/7biB33wdoy2Kz0sKoGfj53"
+    }
+  },
+  {
+    "id": 685308654,
+    "title": "Singalong – Das große Mitsing-Event",
+    "date": "2027-01-15",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-18"
+  },
+  {
+    "id": 20130302,
+    "title": "Lust for Youth",
+    "date": "2027-01-15",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82782/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-11",
+    "bandInfo": {
+      "genre": "Electronic · Experimental · Pop",
+      "text": "",
+      "wiki": "",
+      "land": "Dänemark",
+      "spotify": "https://open.spotify.com/artist/18x7cMASHAS2NJ4kcLJa1u"
     }
   },
   {
@@ -10235,19 +10209,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 406489566,
-    "title": "Friday I’m in Love – A Tribute to Post-Punk · Dark 80s",
-    "date": "2027-01-15",
-    "time": "22:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/fb57d989-4edf-4654-870e-3dd49808f200",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-20"
-  },
-  {
     "id": 1988450557,
     "title": "Community Rave",
     "date": "2027-01-15",
@@ -10259,6 +10220,19 @@
     "spotifyUrl": "",
     "source": "ritterbutzke",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 406489566,
+    "title": "Friday I’m in Love – A Tribute to Post-Punk · Dark 80s",
+    "date": "2027-01-15",
+    "time": "22:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/fb57d989-4edf-4654-870e-3dd49808f200",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-20"
   },
   {
     "id": 1981369283,
@@ -10417,26 +10391,6 @@
     }
   },
   {
-    "id": 1549787948,
-    "title": "Wishbone Ash",
-    "date": "2027-01-16",
-    "time": "19:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/wishbone-ash-road-warriors-tour-frannz-club-21950220",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-11",
-    "bandInfo": {
-      "genre": "Hard Rock · Progressive Rock · Blues Rock",
-      "text": "Wishbone Ash ist eine britische Rockband.",
-      "wiki": "https://de.wikipedia.org/wiki/Wishbone_Ash",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/77zwstbi3x1IxnbDFg6uns"
-    }
-  },
-  {
     "id": 1328414623,
     "title": "GADOGADO #1 - ĀNJÍ + BAERK. + Leng Seong",
     "date": "2027-01-16",
@@ -10461,6 +10415,26 @@
     "spotifyUrl": "",
     "source": "neue-zukunft",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 1549787948,
+    "title": "Wishbone Ash",
+    "date": "2027-01-16",
+    "time": "19:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/wishbone-ash-road-warriors-tour-frannz-club-21950220",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-11",
+    "bandInfo": {
+      "genre": "Hard Rock · Progressive Rock · Blues Rock",
+      "text": "Wishbone Ash ist eine britische Rockband.",
+      "wiki": "https://de.wikipedia.org/wiki/Wishbone_Ash",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/77zwstbi3x1IxnbDFg6uns"
+    }
   },
   {
     "id": 1398669436,
@@ -11317,19 +11291,6 @@
     }
   },
   {
-    "id": 1210909645,
-    "title": "VASSILINA",
-    "date": "2027-01-21",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83394/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1924076760,
     "title": "Das Phantom der Oper",
     "date": "2027-01-21",
@@ -11354,6 +11315,19 @@
     "spotifyUrl": "",
     "source": "nsl",
     "addedAt": "2026-11-25"
+  },
+  {
+    "id": 1210909645,
+    "title": "VASSILINA",
+    "date": "2027-01-21",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83394/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 1650958142,
@@ -11533,26 +11507,6 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 1187609390,
-    "title": "Clan Of Xymox",
-    "date": "2027-01-22",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/clan-of-xymox-frannz-club-21446686/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Gothic Rock · Dark Wave · Synth-Pop",
-      "text": "Clan of Xymox ist eine niederländische Dark-Wave- und Gothic-Rock-Band, die 1984 in Nijmegen gegründet wurde.",
-      "wiki": "https://de.wikipedia.org/wiki/Clan_of_Xymox",
-      "land": "Niederlande",
-      "spotify": "https://open.spotify.com/artist/1wHmR7I0UlF58WFQexCPha"
-    }
-  },
-  {
     "id": 1538622104,
     "title": "a night and a day double ep release party",
     "date": "2027-01-22",
@@ -11592,17 +11546,24 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 286246577,
-    "title": "Being Boiled – Disco to Goth",
+    "id": 1187609390,
+    "title": "Clan Of Xymox",
     "date": "2027-01-22",
-    "time": "21:00",
+    "time": "20:00",
     "locationId": 6,
-    "type": "party",
+    "type": "konzert",
     "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/a593bcf6-056a-4616-9919-80c66d1fe84c",
+    "ticketUrl": "https://www.eventim.de/event/clan-of-xymox-frannz-club-21446686/",
     "spotifyUrl": "",
     "source": "frannz",
-    "addedAt": "2026-11-01"
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Gothic Rock · Dark Wave · Synth-Pop",
+      "text": "Clan of Xymox ist eine niederländische Dark-Wave- und Gothic-Rock-Band, die 1984 in Nijmegen gegründet wurde.",
+      "wiki": "https://de.wikipedia.org/wiki/Clan_of_Xymox",
+      "land": "Niederlande",
+      "spotify": "https://open.spotify.com/artist/1wHmR7I0UlF58WFQexCPha"
+    }
   },
   {
     "id": 63519489,
@@ -11643,6 +11604,19 @@
       "wiki": "",
       "spotify": ""
     }
+  },
+  {
+    "id": 286246577,
+    "title": "Being Boiled – Disco to Goth",
+    "date": "2027-01-22",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/a593bcf6-056a-4616-9919-80c66d1fe84c",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 488336318,
@@ -11755,26 +11729,6 @@
     }
   },
   {
-    "id": 858093951,
-    "title": "Dave Hause & The Mermaid",
-    "date": "2027-01-23",
-    "time": "19:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/dave-hause-the-mermaid-cellmates-european-tour-2027-frannz-club-21573231/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Folk Punk · Folk · Heartland Rock",
-      "land": "USA",
-      "text": "Dave Hause ist ein amerikanischer Sänger und Songwriter.",
-      "wiki": "https://de.wikipedia.org/wiki/Dave_Hause",
-      "spotify": "https://open.spotify.com/artist/6b58ZzXRHPakxMhPx7xHAx"
-    }
-  },
-  {
     "id": 960438625,
     "title": "Transsylvanians",
     "date": "2027-01-23",
@@ -11806,6 +11760,26 @@
     "spotifyUrl": "",
     "source": "neue-zukunft",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 858093951,
+    "title": "Dave Hause & The Mermaid",
+    "date": "2027-01-23",
+    "time": "19:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/dave-hause-the-mermaid-cellmates-european-tour-2027-frannz-club-21573231/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Folk Punk · Folk · Heartland Rock",
+      "land": "USA",
+      "text": "Dave Hause ist ein amerikanischer Sänger und Songwriter.",
+      "wiki": "https://de.wikipedia.org/wiki/Dave_Hause",
+      "spotify": "https://open.spotify.com/artist/6b58ZzXRHPakxMhPx7xHAx"
+    }
   },
   {
     "id": 68923606,
@@ -12595,17 +12569,24 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 891323053,
-    "title": "Baba Stiltz",
+    "id": 755541472,
+    "title": "Levin Liam",
     "date": "2027-01-27",
     "time": "20:00",
-    "locationId": 24,
+    "locationId": 31,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83106/",
+    "ticketUrl": "https://huxleysneuewelt.de/event/2027-01-27-levin-liam",
     "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-12-10"
+    "source": "huxleys",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Pop",
+      "text": "Levin Liam ist ein deutscher Musiker, Schauspieler und Synchronsprecher.",
+      "wiki": "https://de.wikipedia.org/wiki/Levin_Liam",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/7qMDCTsnaGWM9h8rqTnk0q"
+    }
   },
   {
     "id": 1031222029,
@@ -12628,24 +12609,17 @@
     }
   },
   {
-    "id": 755541472,
-    "title": "Levin Liam",
+    "id": 891323053,
+    "title": "Baba Stiltz",
     "date": "2027-01-27",
     "time": "20:00",
-    "locationId": 31,
+    "locationId": 24,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://huxleysneuewelt.de/event/2027-01-27-levin-liam",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83106/",
     "spotifyUrl": "",
-    "source": "huxleys",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Pop",
-      "text": "Levin Liam ist ein deutscher Musiker, Schauspieler und Synchronsprecher.",
-      "wiki": "https://de.wikipedia.org/wiki/Levin_Liam",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/7qMDCTsnaGWM9h8rqTnk0q"
-    }
+    "source": "kantine",
+    "addedAt": "2026-12-10"
   },
   {
     "id": 1088544195,
@@ -12945,26 +12919,6 @@
     }
   },
   {
-    "id": 1537668825,
-    "title": "Transmission",
-    "date": "2027-01-29",
-    "time": "19:30",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/transmission-the-sound-of-joy-divison-love-will-tear-us-apart-tour-2027-frannz-club-22136003/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-21",
-    "bandInfo": {
-      "genre": "Post-Rock · Metal · Progressive Metal",
-      "text": "Band aus London, gegründet 2005.",
-      "wiki": "",
-      "land": "",
-      "spotify": ""
-    }
-  },
-  {
     "id": 571027923,
     "title": "Imminence",
     "date": "2027-01-29",
@@ -12982,6 +12936,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Imminence",
       "land": "Schweden",
       "spotify": "https://open.spotify.com/artist/7rqJQQxuUOCk052MK5kLsH"
+    }
+  },
+  {
+    "id": 1537668825,
+    "title": "Transmission",
+    "date": "2027-01-29",
+    "time": "19:30",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/transmission-the-sound-of-joy-divison-love-will-tear-us-apart-tour-2027-frannz-club-22136003/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-21",
+    "bandInfo": {
+      "genre": "Post-Rock · Metal · Progressive Metal",
+      "text": "Band aus London, gegründet 2005.",
+      "wiki": "",
+      "land": "",
+      "spotify": ""
     }
   },
   {
@@ -13078,26 +13052,6 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 930741842,
-    "title": "MØSTER!",
-    "date": "2027-01-29",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82499/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-15",
-    "bandInfo": {
-      "genre": "Experimental · Jazz · Rock",
-      "text": "",
-      "wiki": "",
-      "land": "Norwegen",
-      "spotify": "https://open.spotify.com/artist/3zvJ3MlnXfDnmw4aIWtBZf"
-    }
-  },
-  {
     "id": 823171364,
     "title": "STEVE NORMAN (von Spandau Ballet) & The Sleevz",
     "date": "2027-01-29",
@@ -13171,17 +13125,24 @@
     "addedAt": "2026-11-06"
   },
   {
-    "id": 761977302,
-    "title": "Rock@Frannz vs Friday I’m in Love",
+    "id": 930741842,
+    "title": "MØSTER!",
     "date": "2027-01-29",
-    "time": "21:00",
-    "locationId": 6,
+    "time": "20:00",
+    "locationId": 24,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://frannz.eu/",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82499/",
     "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-15"
+    "source": "kantine",
+    "addedAt": "2026-11-15",
+    "bandInfo": {
+      "genre": "Experimental · Jazz · Rock",
+      "text": "",
+      "wiki": "",
+      "land": "Norwegen",
+      "spotify": "https://open.spotify.com/artist/3zvJ3MlnXfDnmw4aIWtBZf"
+    }
   },
   {
     "id": 564652619,
@@ -13208,6 +13169,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 761977302,
+    "title": "Rock@Frannz vs Friday I’m in Love",
+    "date": "2027-01-29",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-15"
   },
   {
     "id": 946292246,
@@ -13401,19 +13375,6 @@
     }
   },
   {
-    "id": 707277709,
-    "title": "GRIN",
-    "date": "2027-01-30",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82724/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-20"
-  },
-  {
     "id": 178704642,
     "title": "Zate",
     "date": "2027-01-30",
@@ -13452,6 +13413,19 @@
       "land": "",
       "spotify": "https://open.spotify.com/artist/2l7Z2HP9bqMaMFSdPP012g"
     }
+  },
+  {
+    "id": 707277709,
+    "title": "GRIN",
+    "date": "2027-01-30",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82724/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-20"
   },
   {
     "id": 1687079560,
@@ -13768,26 +13742,6 @@
     "addedAt": "2026-12-03"
   },
   {
-    "id": 1411605510,
-    "title": "A Life Divided",
-    "date": "2027-01-31",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/a-life-divided-the-closing-tour-2027-frannz-club-21045974",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Industrial Rock · Nu Metal",
-      "text": "A Life Divided ist eine Dark- und Synth-Rock-Band aus Geretsried im Landkreis Bad Tölz-Wolfratshausen.",
-      "wiki": "https://de.wikipedia.org/wiki/A_Life_Divided",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/4wHdIaTVUorMdBaQlaVI9C"
-    }
-  },
-  {
     "id": 755330715,
     "title": "Get Well Soon",
     "date": "2027-01-31",
@@ -13805,6 +13759,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Get_Well_Soon",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/747B3lhFN6MsexRBAdYC9s"
+    }
+  },
+  {
+    "id": 1411605510,
+    "title": "A Life Divided",
+    "date": "2027-01-31",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/a-life-divided-the-closing-tour-2027-frannz-club-21045974",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Industrial Rock · Nu Metal",
+      "text": "A Life Divided ist eine Dark- und Synth-Rock-Band aus Geretsried im Landkreis Bad Tölz-Wolfratshausen.",
+      "wiki": "https://de.wikipedia.org/wiki/A_Life_Divided",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/4wHdIaTVUorMdBaQlaVI9C"
     }
   },
   {
@@ -14250,39 +14224,6 @@
     }
   },
   {
-    "id": 1116155532,
-    "title": "GOBLYNS - \"Who Do You Fight?\" Release Show",
-    "date": "2027-02-04",
-    "time": "20:00",
-    "locationId": 21,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.urbanspree.com/program/concerts/goblyns-who-do-you-fight-release-show.html",
-    "spotifyUrl": "",
-    "source": "urbanspree",
-    "addedAt": "2026-12-03"
-  },
-  {
-    "id": 583493057,
-    "title": "Dummy",
-    "date": "2027-02-04",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82690/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Ambient · Electronic · Indie Rock",
-      "text": "Band aus Los Angeles.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/51ymXnZGhf6Z4OcNXPviZC"
-    }
-  },
-  {
     "id": 372086788,
     "title": "Ina Müller und Band",
     "date": "2027-02-04",
@@ -14300,26 +14241,6 @@
       "text": "Ina Müller ist eine deutsche Sängerin, Musikkabarettistin und Fernsehmoderatorin.",
       "wiki": "https://de.wikipedia.org/wiki/Ina_M%C3%BCller",
       "spotify": "https://open.spotify.com/artist/4sX5aHE7Jnbl4bTrah2aDu"
-    }
-  },
-  {
-    "id": 462414687,
-    "title": "Show Me The Body",
-    "date": "2027-02-04",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/show-me-the-body-frannz-club-22338352",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-06",
-    "bandInfo": {
-      "genre": "Hardcore Punk · Art Punk · Noise Rock",
-      "text": "Band aus New York, gegründet 2012.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/5jh7sgXW2njALiIh0aPXjB"
     }
   },
   {
@@ -14354,6 +14275,59 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 462414687,
+    "title": "Show Me The Body",
+    "date": "2027-02-04",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/show-me-the-body-frannz-club-22338352",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Hardcore Punk · Art Punk · Noise Rock",
+      "text": "Band aus New York, gegründet 2012.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/5jh7sgXW2njALiIh0aPXjB"
+    }
+  },
+  {
+    "id": 1116155532,
+    "title": "GOBLYNS - \"Who Do You Fight?\" Release Show",
+    "date": "2027-02-04",
+    "time": "20:00",
+    "locationId": 21,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.urbanspree.com/program/concerts/goblyns-who-do-you-fight-release-show.html",
+    "spotifyUrl": "",
+    "source": "urbanspree",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": 583493057,
+    "title": "Dummy",
+    "date": "2027-02-04",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82690/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Ambient · Electronic · Indie Rock",
+      "text": "Band aus Los Angeles.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/51ymXnZGhf6Z4OcNXPviZC"
+    }
   },
   {
     "id": 672994120,
@@ -14903,26 +14877,6 @@
     }
   },
   {
-    "id": 1479218988,
-    "title": "unpeople - berlin",
-    "date": "2027-02-06",
-    "time": "19:30",
-    "locationId": 21,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.urbanspree.com/program/concerts/unpeople-berlin-urban-spree.html",
-    "spotifyUrl": "",
-    "source": "urbanspree",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Alternative Metal · Alternative Rock · Metal",
-      "text": "Band, gegründet 2023.",
-      "wiki": "",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/515JoZzxBrdm0TxOhHa2n2"
-    }
-  },
-  {
     "id": 1584931477,
     "title": "CAROLINA DESLANDES",
     "date": "2027-02-06",
@@ -14940,6 +14894,26 @@
       "wiki": "",
       "land": "",
       "spotify": "https://open.spotify.com/artist/6xolQjWFT24ykWke55u9fU"
+    }
+  },
+  {
+    "id": 1479218988,
+    "title": "unpeople - berlin",
+    "date": "2027-02-06",
+    "time": "19:30",
+    "locationId": 21,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.urbanspree.com/program/concerts/unpeople-berlin-urban-spree.html",
+    "spotifyUrl": "",
+    "source": "urbanspree",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Alternative Metal · Alternative Rock · Metal",
+      "text": "Band, gegründet 2023.",
+      "wiki": "",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/515JoZzxBrdm0TxOhHa2n2"
     }
   },
   {
@@ -15602,19 +15576,6 @@
     }
   },
   {
-    "id": 1803103784,
-    "title": "Lover - A Tribute to Taylor Swift",
-    "date": "2027-02-09",
-    "time": "20:00",
-    "locationId": 25,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.tempodrom.de/event/lover-a_tribute_to_taylor_swift_2027-02-09_20/",
-    "spotifyUrl": "",
-    "source": "tempodrom",
-    "addedAt": "2026-08-17"
-  },
-  {
     "id": 267142171,
     "title": "Leonard Cohen",
     "date": "2027-02-09",
@@ -15633,6 +15594,19 @@
       "land": "Kanada",
       "spotify": "https://open.spotify.com/artist/5l8VQNuIg0turYE1VtM9zV"
     }
+  },
+  {
+    "id": 1803103784,
+    "title": "Lover - A Tribute to Taylor Swift",
+    "date": "2027-02-09",
+    "time": "20:00",
+    "locationId": 25,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.tempodrom.de/event/lover-a_tribute_to_taylor_swift_2027-02-09_20/",
+    "spotifyUrl": "",
+    "source": "tempodrom",
+    "addedAt": "2026-08-17"
   },
   {
     "id": 1677571768,
@@ -16071,19 +16045,6 @@
     }
   },
   {
-    "id": 672308880,
-    "title": "NAFT",
-    "date": "2027-02-11",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-22"
-  },
-  {
     "id": 751299584,
     "title": "Editors",
     "date": "2027-02-11",
@@ -16154,6 +16115,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-25"
+  },
+  {
+    "id": 672308880,
+    "title": "NAFT",
+    "date": "2027-02-11",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-22"
   },
   {
     "id": 661765656,
@@ -16262,26 +16236,6 @@
     "addedAt": "2026-11-06"
   },
   {
-    "id": 1129946456,
-    "title": "Enemy Inside",
-    "date": "2027-02-12",
-    "time": "19:30",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/enemy-inside-european-tour-2027-frannz-club-22040737/?affiliate=UNE&utm_campaign=Undercover&utm_source=UNE&utm_medium=dp",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-28",
-    "bandInfo": {
-      "genre": "Alternative Metal · Heavy Metal",
-      "text": "Enemy Inside ist eine deutsche Dark-Rock-, Symphonic- und Alternative-Metal-Band aus Aschaffenburg.",
-      "wiki": "https://de.wikipedia.org/wiki/Enemy_Inside",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/4DX0ctdZRMWec9KCiigIXy"
-    }
-  },
-  {
     "id": 2132771366,
     "title": "Dirk Zöllner & Manuel Schmid",
     "date": "2027-02-12",
@@ -16299,6 +16253,26 @@
       "text": "Dirk Zöllner ist ein deutscher Sänger, Liedtexter, Komponist und Musicaldarsteller.",
       "wiki": "https://de.wikipedia.org/wiki/Dirk_Z%C3%B6llner",
       "spotify": "https://open.spotify.com/artist/5meb4QhPMeRmqXwyPEdmeB"
+    }
+  },
+  {
+    "id": 1129946456,
+    "title": "Enemy Inside",
+    "date": "2027-02-12",
+    "time": "19:30",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/enemy-inside-european-tour-2027-frannz-club-22040737/?affiliate=UNE&utm_campaign=Undercover&utm_source=UNE&utm_medium=dp",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-28",
+    "bandInfo": {
+      "genre": "Alternative Metal · Heavy Metal",
+      "text": "Enemy Inside ist eine deutsche Dark-Rock-, Symphonic- und Alternative-Metal-Band aus Aschaffenburg.",
+      "wiki": "https://de.wikipedia.org/wiki/Enemy_Inside",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/4DX0ctdZRMWec9KCiigIXy"
     }
   },
   {
@@ -16381,26 +16355,6 @@
     }
   },
   {
-    "id": 987075514,
-    "title": "In Color",
-    "date": "2027-02-12",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82399/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Indie Rock",
-      "text": "Band aus Nashville, gegründet 2025.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/7zNEP2UROEGrRn43h46zTk"
-    }
-  },
-  {
     "id": 2016014944,
     "title": "Tutty Tran",
     "date": "2027-02-12",
@@ -16452,6 +16406,26 @@
     "spotifyUrl": "",
     "source": "zigzag",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 987075514,
+    "title": "In Color",
+    "date": "2027-02-12",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82399/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Indie Rock",
+      "text": "Band aus Nashville, gegründet 2025.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/7zNEP2UROEGrRn43h46zTk"
+    }
   },
   {
     "id": 1871617290,
@@ -16697,19 +16671,6 @@
     }
   },
   {
-    "id": 1347874824,
-    "title": "Ugly",
-    "date": "2027-02-13",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83004/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 1886932225,
     "title": "Tutty Tran",
     "date": "2027-02-13",
@@ -16750,19 +16711,6 @@
     }
   },
   {
-    "id": 647341721,
-    "title": "Die Bolschewistische Kurkapelle Schwarz-Rot",
-    "date": "2027-02-13",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/43f45a29-2351-47ef-bb47-05710af707df",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17"
-  },
-  {
     "id": 1895391464,
     "title": "EZRA COLLECTIVE",
     "date": "2027-02-13",
@@ -16794,6 +16742,32 @@
     "spotifyUrl": "",
     "source": "zigzag",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 647341721,
+    "title": "Die Bolschewistische Kurkapelle Schwarz-Rot",
+    "date": "2027-02-13",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/43f45a29-2351-47ef-bb47-05710af707df",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17"
+  },
+  {
+    "id": 1347874824,
+    "title": "Ugly",
+    "date": "2027-02-13",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83004/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02"
   },
   {
     "id": 516103525,
@@ -17496,39 +17470,6 @@
     }
   },
   {
-    "id": 471443795,
-    "title": "Ryan Sheridan",
-    "date": "2027-02-17",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-22",
-    "bandInfo": {
-      "genre": "Pop",
-      "text": "Ryan Sheridan ist ein aus dem County Monaghan stammender irischer Sänger, Songwriter und Gitarrist.",
-      "wiki": "https://de.wikipedia.org/wiki/Ryan_Sheridan",
-      "land": "Irland",
-      "spotify": "https://open.spotify.com/artist/2kIKzdNBjtzSRxXrfkWi1R"
-    }
-  },
-  {
-    "id": 1106213292,
-    "title": "Henrik Freischlader",
-    "date": "2027-02-17",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/e1217557-99d3-414c-a864-a5cee61ad7b5",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1978601815,
     "title": "Masego",
     "date": "2027-02-17",
@@ -17569,6 +17510,39 @@
     }
   },
   {
+    "id": 471443795,
+    "title": "Ryan Sheridan",
+    "date": "2027-02-17",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-22",
+    "bandInfo": {
+      "genre": "Pop",
+      "text": "Ryan Sheridan ist ein aus dem County Monaghan stammender irischer Sänger, Songwriter und Gitarrist.",
+      "wiki": "https://de.wikipedia.org/wiki/Ryan_Sheridan",
+      "land": "Irland",
+      "spotify": "https://open.spotify.com/artist/2kIKzdNBjtzSRxXrfkWi1R"
+    }
+  },
+  {
+    "id": 1106213292,
+    "title": "Henrik Freischlader",
+    "date": "2027-02-17",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/e1217557-99d3-414c-a864-a5cee61ad7b5",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 463144360,
     "title": "Franziskas Erben",
     "date": "2027-02-17",
@@ -17607,19 +17581,6 @@
     "addedAt": "2026-11-01"
   },
   {
-    "id": 924206951,
-    "title": "Ch'ahom + Supports",
-    "date": "2027-02-18",
-    "time": "19:00",
-    "locationId": 21,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.urbanspree.com/program/concerts/chahom-supports.html",
-    "spotifyUrl": "",
-    "source": "urbanspree",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1871285758,
     "title": "Timey",
     "date": "2027-02-18",
@@ -17638,6 +17599,19 @@
       "land": "Italien",
       "spotify": "https://open.spotify.com/artist/46bGa2PmajRHj8aKDNmU8L"
     }
+  },
+  {
+    "id": 924206951,
+    "title": "Ch'ahom + Supports",
+    "date": "2027-02-18",
+    "time": "19:00",
+    "locationId": 21,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.urbanspree.com/program/concerts/chahom-supports.html",
+    "spotifyUrl": "",
+    "source": "urbanspree",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 1892112006,
@@ -17792,26 +17766,6 @@
     }
   },
   {
-    "id": 1842362079,
-    "title": "Yendry",
-    "date": "2027-02-18",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/yendry-como-agua-tour-frannz-club-22288069",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-10-25",
-    "bandInfo": {
-      "genre": "Latin",
-      "text": "Yendry Cony Fiorentino known mononymously as Yendry is a Dominican-Italian singer and songwriter.",
-      "wiki": "https://en.wikipedia.org/wiki/Yendry",
-      "land": "Italien",
-      "spotify": "https://open.spotify.com/artist/3Lk9AWrpD4bminO5LwmBOw"
-    }
-  },
-  {
     "id": 1753388883,
     "title": "Jeff Aug - Murat Parlak Quintet",
     "date": "2027-02-18",
@@ -17878,6 +17832,26 @@
     }
   },
   {
+    "id": 1842362079,
+    "title": "Yendry",
+    "date": "2027-02-18",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/yendry-como-agua-tour-frannz-club-22288069",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "Latin",
+      "text": "Yendry Cony Fiorentino known mononymously as Yendry is a Dominican-Italian singer and songwriter.",
+      "wiki": "https://en.wikipedia.org/wiki/Yendry",
+      "land": "Italien",
+      "spotify": "https://open.spotify.com/artist/3Lk9AWrpD4bminO5LwmBOw"
+    }
+  },
+  {
     "id": 462821852,
     "title": "Focus Line",
     "date": "2027-02-18",
@@ -17891,18 +17865,6 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 899751479,
-    "title": "LIYO",
-    "date": "2027-02-19",
-    "time": "18:30",
-    "type": "konzert",
-    "locationId": 7,
-    "source": "monarch",
-    "ticketUrl": "https://rausgegangen.de/events/liyos-first-headliner-show-1/",
-    "spotifyUrl": "",
-    "addedAt": "2026-11-30"
-  },
-  {
     "id": 1689159907,
     "title": "Donna The Show",
     "date": "2027-02-19",
@@ -17913,6 +17875,18 @@
     "ticketUrl": "https://tickets.donnatheshow.com/events/donnatheshow/2213154",
     "spotifyUrl": "",
     "addedAt": "2026-11-01"
+  },
+  {
+    "id": 899751479,
+    "title": "LIYO",
+    "date": "2027-02-19",
+    "time": "18:30",
+    "type": "konzert",
+    "locationId": 7,
+    "source": "monarch",
+    "ticketUrl": "https://rausgegangen.de/events/liyos-first-headliner-show-1/",
+    "spotifyUrl": "",
+    "addedAt": "2026-11-30"
   },
   {
     "id": 210385744,
@@ -18114,6 +18088,91 @@
     }
   },
   {
+    "id": 1995011959,
+    "title": "Dominguinho",
+    "date": "2027-02-19",
+    "time": "20:00",
+    "locationId": 25,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.tempodrom.de/event/dominguinho_2027-02-19_20/",
+    "spotifyUrl": "",
+    "source": "tempodrom",
+    "addedAt": "2026-08-17"
+  },
+  {
+    "id": 890254907,
+    "title": "BAC",
+    "date": "2027-02-19",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 26,
+    "description": "",
+    "ticketUrl": "https://heimathafen-neukoelln.de/events/bac/",
+    "spotifyUrl": "",
+    "source": "heimathafen",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Pop · Hip-Hop · Rap",
+      "text": "Bac ist ein österreichischer Singer-Songwriter und Rapper.",
+      "wiki": "https://de.wikipedia.org/wiki/Bac_(Rapper)",
+      "land": "Österreich",
+      "spotify": "https://open.spotify.com/artist/1ABhalCH6yn3eS3T46KmvF"
+    }
+  },
+  {
+    "id": 645541458,
+    "title": "MALCOLM TODD",
+    "date": "2027-02-19",
+    "time": "20:00",
+    "locationId": 32,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/malcolm-todd-do-that-again-tour-columbiahalle-22115205/?affiliate=SZ3&utm_campaign=SzeneTickets+GmbH&utm_source=SZ3&utm_medium=dp",
+    "spotifyUrl": "",
+    "source": "columbiahalle",
+    "addedAt": "2026-10-07",
+    "bandInfo": {
+      "genre": "R&B · Alternative Pop · Alternative R&B",
+      "text": "Musiker*in aus Los Angeles.",
+      "wiki": "",
+      "land": ""
+    }
+  },
+  {
+    "id": 1016280964,
+    "title": "Winterzirkus: Cirquemétrage",
+    "date": "2027-02-19",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "sonstige",
+    "description": "",
+    "ticketUrl": "https://t-werk.reservix.de/p/reservix/event/2644860",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": 1341634246,
+    "title": "BRUNKE",
+    "date": "2027-02-19",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/brunke-tour-2027-frannz-club-21626756",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Pop",
+      "text": "",
+      "wiki": "",
+      "land": "Deutschland",
+      "spotify": ""
+    }
+  },
+  {
     "id": 1970186958,
     "title": "Nathalie Froehlich - Berlin",
     "date": "2027-02-19",
@@ -18152,91 +18211,6 @@
       "land": "Griechenland",
       "spotify": "https://open.spotify.com/artist/6DSgvyDzMvtQ7dAkLdNwo5"
     }
-  },
-  {
-    "id": 1995011959,
-    "title": "Dominguinho",
-    "date": "2027-02-19",
-    "time": "20:00",
-    "locationId": 25,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.tempodrom.de/event/dominguinho_2027-02-19_20/",
-    "spotifyUrl": "",
-    "source": "tempodrom",
-    "addedAt": "2026-08-17"
-  },
-  {
-    "id": 890254907,
-    "title": "BAC",
-    "date": "2027-02-19",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 26,
-    "description": "",
-    "ticketUrl": "https://heimathafen-neukoelln.de/events/bac/",
-    "spotifyUrl": "",
-    "source": "heimathafen",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Pop · Hip-Hop · Rap",
-      "text": "Bac ist ein österreichischer Singer-Songwriter und Rapper.",
-      "wiki": "https://de.wikipedia.org/wiki/Bac_(Rapper)",
-      "land": "Österreich",
-      "spotify": "https://open.spotify.com/artist/1ABhalCH6yn3eS3T46KmvF"
-    }
-  },
-  {
-    "id": 1341634246,
-    "title": "BRUNKE",
-    "date": "2027-02-19",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/brunke-tour-2027-frannz-club-21626756",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Pop",
-      "text": "",
-      "wiki": "",
-      "land": "Deutschland",
-      "spotify": ""
-    }
-  },
-  {
-    "id": 645541458,
-    "title": "MALCOLM TODD",
-    "date": "2027-02-19",
-    "time": "20:00",
-    "locationId": 32,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/malcolm-todd-do-that-again-tour-columbiahalle-22115205/?affiliate=SZ3&utm_campaign=SzeneTickets+GmbH&utm_source=SZ3&utm_medium=dp",
-    "spotifyUrl": "",
-    "source": "columbiahalle",
-    "addedAt": "2026-10-07",
-    "bandInfo": {
-      "genre": "R&B · Alternative Pop · Alternative R&B",
-      "text": "Musiker*in aus Los Angeles.",
-      "wiki": "",
-      "land": ""
-    }
-  },
-  {
-    "id": 1016280964,
-    "title": "Winterzirkus: Cirquemétrage",
-    "date": "2027-02-19",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "sonstige",
-    "description": "",
-    "ticketUrl": "https://t-werk.reservix.de/p/reservix/event/2644860",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 1713548485,
@@ -18960,24 +18934,17 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 433089045,
-    "title": "Moyka",
+    "id": 1667606247,
+    "title": "Keïta / Brönnimann / Niggli",
     "date": "2027-02-21",
     "time": "20:00",
-    "locationId": 24,
+    "locationId": 43,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82432/",
+    "ticketUrl": "https://www.zigzag-jazzclub.berlin/program-mai/keibrn",
     "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Pop · Synthpop · Indie Pop",
-      "text": "Monika Engeseth ist eine norwegische Sängerin, Songwriterin und Musikproduzentin.",
-      "wiki": "https://de.wikipedia.org/wiki/Moyka",
-      "land": "Norwegen",
-      "spotify": "https://open.spotify.com/artist/2u7pjisWrThF8JErPVIPlJ"
-    }
+    "source": "zigzag",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 657643681,
@@ -19000,19 +18967,6 @@
     }
   },
   {
-    "id": 1667606247,
-    "title": "Keïta / Brönnimann / Niggli",
-    "date": "2027-02-21",
-    "time": "20:00",
-    "locationId": 43,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.zigzag-jazzclub.berlin/program-mai/keibrn",
-    "spotifyUrl": "",
-    "source": "zigzag",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1242911934,
     "title": "RUSH",
     "date": "2027-02-21",
@@ -19030,6 +18984,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Rush",
       "land": "Kanada",
       "spotify": "https://open.spotify.com/artist/2Hkut4rAAyrQxRdof7FVJq"
+    }
+  },
+  {
+    "id": 433089045,
+    "title": "Moyka",
+    "date": "2027-02-21",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82432/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Pop · Synthpop · Indie Pop",
+      "text": "Monika Engeseth ist eine norwegische Sängerin, Songwriterin und Musikproduzentin.",
+      "wiki": "https://de.wikipedia.org/wiki/Moyka",
+      "land": "Norwegen",
+      "spotify": "https://open.spotify.com/artist/2u7pjisWrThF8JErPVIPlJ"
     }
   },
   {
@@ -19378,6 +19352,19 @@
     }
   },
   {
+    "id": 1481615971,
+    "title": "BERLIN IN EINEM ZUG",
+    "date": "2027-02-23",
+    "time": "20:00",
+    "locationId": 62,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://kunstfabrik-schlot.de/event/berlin-in-einem-zug-13/",
+    "spotifyUrl": "",
+    "source": "kunstfabrik-schlot",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 1587278877,
     "title": "Bernth",
     "date": "2027-02-23",
@@ -19396,19 +19383,6 @@
       "land": "",
       "spotify": "https://open.spotify.com/artist/0Ca8QNi2jA2pemnFC6Rydj"
     }
-  },
-  {
-    "id": 1481615971,
-    "title": "BERLIN IN EINEM ZUG",
-    "date": "2027-02-23",
-    "time": "20:00",
-    "locationId": 62,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://kunstfabrik-schlot.de/event/berlin-in-einem-zug-13/",
-    "spotifyUrl": "",
-    "source": "kunstfabrik-schlot",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 1667003778,
@@ -19444,25 +19418,6 @@
     }
   },
   {
-    "id": 824990872,
-    "title": "COCON",
-    "date": "2027-02-24",
-    "time": "19:00",
-    "type": "konzert",
-    "locationId": 7,
-    "source": "monarch",
-    "ticketUrl": "https://dice.fm/event/8edln7-cocon-la-vita-bella-tour-berlin-24th-feb-monarch-bar-berlin-tickets?lng=de",
-    "spotifyUrl": "",
-    "addedAt": "2026-11-18",
-    "bandInfo": {
-      "genre": "Hip-Hop · Avant-Garde · Abstract Hip-Hop",
-      "text": "",
-      "wiki": "",
-      "land": "Deutschland",
-      "spotify": ""
-    }
-  },
-  {
     "id": 1829706419,
     "title": "Daisychain",
     "date": "2027-02-24",
@@ -19487,6 +19442,25 @@
     "spotifyUrl": "",
     "source": "neue-zukunft",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 824990872,
+    "title": "COCON",
+    "date": "2027-02-24",
+    "time": "19:00",
+    "type": "konzert",
+    "locationId": 7,
+    "source": "monarch",
+    "ticketUrl": "https://dice.fm/event/8edln7-cocon-la-vita-bella-tour-berlin-24th-feb-monarch-bar-berlin-tickets?lng=de",
+    "spotifyUrl": "",
+    "addedAt": "2026-11-18",
+    "bandInfo": {
+      "genre": "Hip-Hop · Avant-Garde · Abstract Hip-Hop",
+      "text": "",
+      "wiki": "",
+      "land": "Deutschland",
+      "spotify": ""
+    }
   },
   {
     "id": 676191121,
@@ -19853,26 +19827,6 @@
     }
   },
   {
-    "id": 1184307160,
-    "title": "THE HEADLINES",
-    "date": "2027-02-25",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82246/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Punk · Punk Rock · Pop",
-      "text": "Band aus Malmö, gegründet 2005.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/4UEJ1BN9aU7QKDyI05yEPE"
-    }
-  },
-  {
     "id": 1780756726,
     "title": "Bloodred Hourglass + Byrmir + Pridian",
     "date": "2027-02-25",
@@ -19890,26 +19844,6 @@
       "wiki": "",
       "land": "",
       "spotify": "https://open.spotify.com/artist/5LDGgIxaWuRV4KlY6oob6b"
-    }
-  },
-  {
-    "id": 55746832,
-    "title": "Luca Vasta",
-    "date": "2027-02-25",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/luca-vasta-disco-mare-tour-2027-frannz-club-21590949/?affiliate=SZ3&utm_campaign=SzeneTickets+GmbH&utm_source=SZ3&utm_medium=dp",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Indie Pop",
-      "text": "Luca Vasta ist der Künstlername von Nadine Vasta.",
-      "wiki": "https://de.wikipedia.org/wiki/Luca_Vasta",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/1JVjSV4iG3WPqLLkKA9bCU"
     }
   },
   {
@@ -19973,6 +19907,26 @@
     }
   },
   {
+    "id": 55746832,
+    "title": "Luca Vasta",
+    "date": "2027-02-25",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/luca-vasta-disco-mare-tour-2027-frannz-club-21590949/?affiliate=SZ3&utm_campaign=SzeneTickets+GmbH&utm_source=SZ3&utm_medium=dp",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Indie Pop",
+      "text": "Luca Vasta ist der Künstlername von Nadine Vasta.",
+      "wiki": "https://de.wikipedia.org/wiki/Luca_Vasta",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/1JVjSV4iG3WPqLLkKA9bCU"
+    }
+  },
+  {
     "id": 823395615,
     "title": "Matze Rossi & Band",
     "date": "2027-02-25",
@@ -19990,6 +19944,26 @@
       "text": "Matze Rossi, auf den ersten Alben noch Senore Matze Rossi, ist ein deutschsprachiger Sänger und Songwriter und ehemaliger Gitarrist und Sänger der Punk-Rock-Band Tagtraum.",
       "wiki": "https://de.wikipedia.org/wiki/Matze_Rossi",
       "spotify": "https://open.spotify.com/artist/7LVSso4U72noPCtolOU4nd"
+    }
+  },
+  {
+    "id": 1184307160,
+    "title": "THE HEADLINES",
+    "date": "2027-02-25",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82246/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Punk · Punk Rock · Pop",
+      "text": "Band aus Malmö, gegründet 2005.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/4UEJ1BN9aU7QKDyI05yEPE"
     }
   },
   {
@@ -20204,26 +20178,6 @@
     }
   },
   {
-    "id": 1847156046,
-    "title": "Night Tempo",
-    "date": "2027-02-26",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82361/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Future Funk",
-      "text": "",
-      "wiki": "",
-      "land": "Südkorea",
-      "spotify": ""
-    }
-  },
-  {
     "id": 1836774464,
     "title": "Holiday on Ice",
     "date": "2027-02-26",
@@ -20327,6 +20281,26 @@
       "text": "",
       "wiki": "",
       "spotify": "https://open.spotify.com/artist/5werWAihKr8q1phj4AJU8F"
+    }
+  },
+  {
+    "id": 1847156046,
+    "title": "Night Tempo",
+    "date": "2027-02-26",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82361/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Future Funk",
+      "text": "",
+      "wiki": "",
+      "land": "Südkorea",
+      "spotify": ""
     }
   },
   {
@@ -20830,19 +20804,6 @@
     }
   },
   {
-    "id": 451144863,
-    "title": "error",
-    "date": "2027-02-28",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82435/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 1111942313,
     "title": "soak",
     "date": "2027-02-28",
@@ -20881,6 +20842,19 @@
       "land": "Sowjetunion",
       "spotify": "https://open.spotify.com/artist/2igtm1MhKEpmG3PzToJT40"
     }
+  },
+  {
+    "id": 451144863,
+    "title": "error",
+    "date": "2027-02-28",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82435/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02"
   },
   {
     "id": 176526690,
@@ -21023,26 +20997,6 @@
     }
   },
   {
-    "id": 1963634833,
-    "title": "WizTheMc",
-    "date": "2027-03-02",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-25",
-    "bandInfo": {
-      "genre": "Pop Rap",
-      "text": "",
-      "wiki": "",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5"
-    }
-  },
-  {
     "id": 245489933,
     "title": "Emeli Sande",
     "date": "2027-03-02",
@@ -21099,6 +21053,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Piss",
       "land": "Kanada",
       "spotify": ""
+    }
+  },
+  {
+    "id": 1963634833,
+    "title": "WizTheMc",
+    "date": "2027-03-02",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-25",
+    "bandInfo": {
+      "genre": "Pop Rap",
+      "text": "",
+      "wiki": "",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5"
     }
   },
   {
@@ -21195,26 +21169,6 @@
     }
   },
   {
-    "id": 2051798111,
-    "title": "Ciarán (Bearface)",
-    "date": "2027-03-03",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83041/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-15",
-    "bandInfo": {
-      "genre": "",
-      "text": "Musiker*in aus Belfast.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/5HgoNOsxY7EPHk2MvsECfc"
-    }
-  },
-  {
     "id": 1776144772,
     "title": "MADELINE JUNO",
     "date": "2027-03-03",
@@ -21277,6 +21231,26 @@
       "text": "James „Midge“ Ure, OBE ist ein schottischer Rockmusik-Gitarrist und Singer-Songwriter.",
       "wiki": "https://de.wikipedia.org/wiki/Midge_Ure",
       "spotify": "https://open.spotify.com/artist/2N4isf5pypyuDVpBofqEN8"
+    }
+  },
+  {
+    "id": 2051798111,
+    "title": "Ciarán (Bearface)",
+    "date": "2027-03-03",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83041/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-15",
+    "bandInfo": {
+      "genre": "",
+      "text": "Musiker*in aus Belfast.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/5HgoNOsxY7EPHk2MvsECfc"
     }
   },
   {
@@ -21399,26 +21373,6 @@
     "addedAt": "2026-09-21"
   },
   {
-    "id": 1996700639,
-    "title": "SHXCXCHCXSH",
-    "date": "2027-03-04",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82678/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Techno · Ambient Techno · Dub Techno",
-      "text": "",
-      "wiki": "",
-      "land": "Schweden",
-      "spotify": "https://open.spotify.com/artist/6s1SjCXRjeNAa3aRNiYROK"
-    }
-  },
-  {
     "id": 1277826118,
     "title": "Blanco White",
     "date": "2027-03-04",
@@ -21503,23 +21457,23 @@
     }
   },
   {
-    "id": 1045063782,
-    "title": "Winona Riders - El Sueño de Dominar el Planeta…",
+    "id": 1996700639,
+    "title": "SHXCXCHCXSH",
     "date": "2027-03-04",
-    "time": "21:00",
-    "locationId": 21,
+    "time": "20:00",
+    "locationId": 24,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://www.urbanspree.com/program/concerts/winona-riders-el-sueño-de-dominar-el-planeta-se-renueva.html",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82678/",
     "spotifyUrl": "",
-    "source": "urbanspree",
+    "source": "kantine",
     "addedAt": "2026-11-02",
     "bandInfo": {
-      "genre": "Acid Rock · Garage Rock · Neo-Psychedelia",
-      "text": "Band, gegründet 2019.",
+      "genre": "Techno · Ambient Techno · Dub Techno",
+      "text": "",
       "wiki": "",
-      "land": "Argentinien",
-      "spotify": "https://open.spotify.com/artist/6ipac2Z0d0L6LWS7tTudcp"
+      "land": "Schweden",
+      "spotify": "https://open.spotify.com/artist/6s1SjCXRjeNAa3aRNiYROK"
     }
   },
   {
@@ -21540,6 +21494,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Los_Fastidios",
       "land": "Italien",
       "spotify": "https://open.spotify.com/artist/7mj1qBxQNKorkNUCHXjOw9"
+    }
+  },
+  {
+    "id": 1045063782,
+    "title": "Winona Riders - El Sueño de Dominar el Planeta…",
+    "date": "2027-03-04",
+    "time": "21:00",
+    "locationId": 21,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.urbanspree.com/program/concerts/winona-riders-el-sueño-de-dominar-el-planeta-se-renueva.html",
+    "spotifyUrl": "",
+    "source": "urbanspree",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Acid Rock · Garage Rock · Neo-Psychedelia",
+      "text": "Band, gegründet 2019.",
+      "wiki": "",
+      "land": "Argentinien",
+      "spotify": "https://open.spotify.com/artist/6ipac2Z0d0L6LWS7tTudcp"
     }
   },
   {
@@ -22806,26 +22780,6 @@
     }
   },
   {
-    "id": 979603632,
-    "title": "Jayler",
-    "date": "2027-03-09",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/jayler-voices-unheard-europe-tour-2027-frannz-club-22325405",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-10-25",
-    "bandInfo": {
-      "genre": "Hard Rock · Rock",
-      "text": "Band, gegründet 2022.",
-      "wiki": "",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/2cqlQm5f8HXjQ7LCMVsZ7f"
-    }
-  },
-  {
     "id": 943562162,
     "title": "DELTA GOODREM",
     "date": "2027-03-09",
@@ -22843,6 +22797,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Delta_Goodrem",
       "land": "Australien",
       "spotify": "https://open.spotify.com/artist/2g6fa86fL6oLcoDqanBbuR"
+    }
+  },
+  {
+    "id": 979603632,
+    "title": "Jayler",
+    "date": "2027-03-09",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/jayler-voices-unheard-europe-tour-2027-frannz-club-22325405",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "Hard Rock · Rock",
+      "text": "Band, gegründet 2022.",
+      "wiki": "",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/2cqlQm5f8HXjQ7LCMVsZ7f"
     }
   },
   {
@@ -23038,26 +23012,6 @@
     }
   },
   {
-    "id": 426845467,
-    "title": "LA Priest",
-    "date": "2027-03-10",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83059/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Electronic · Experimental · Minimal",
-      "text": "Samuel Eastgate ist ein Musiker und Komponist sowie ehemaliger Sänger der Musikgruppe Late of the Pier.",
-      "wiki": "https://de.wikipedia.org/wiki/Samuel_Eastgate",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/2JYMUWD8r1jFFjD1V3WcCX"
-    }
-  },
-  {
     "id": 133642644,
     "title": "Evil Invaders + Heathen + Exhorder",
     "date": "2027-03-10",
@@ -23095,26 +23049,6 @@
       "wiki": "",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/1hm4J3Mp8Yh2TDhOp6u7sM"
-    }
-  },
-  {
-    "id": 1496151779,
-    "title": "Paula Cole",
-    "date": "2027-03-10",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-10-07",
-    "bandInfo": {
-      "genre": "Pop Rock · Art Pop · Pop",
-      "text": "Paula Dorothy Cole ist eine US-amerikanische Singer-Songwriterin und Grammy-Preisträgerin.",
-      "wiki": "https://de.wikipedia.org/wiki/Paula_Cole",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/08DLZqQd6XDAVteF9nSEJ1"
     }
   },
   {
@@ -23167,6 +23101,46 @@
       "wiki": "https://de.wikipedia.org/wiki/Manja_Pr%C3%A4kels",
       "land": "Deutschland",
       "spotify": ""
+    }
+  },
+  {
+    "id": 1496151779,
+    "title": "Paula Cole",
+    "date": "2027-03-10",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-10-07",
+    "bandInfo": {
+      "genre": "Pop Rock · Art Pop · Pop",
+      "text": "Paula Dorothy Cole ist eine US-amerikanische Singer-Songwriterin und Grammy-Preisträgerin.",
+      "wiki": "https://de.wikipedia.org/wiki/Paula_Cole",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/08DLZqQd6XDAVteF9nSEJ1"
+    }
+  },
+  {
+    "id": 426845467,
+    "title": "LA Priest",
+    "date": "2027-03-10",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83059/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Electronic · Experimental · Minimal",
+      "text": "Samuel Eastgate ist ein Musiker und Komponist sowie ehemaliger Sänger der Musikgruppe Late of the Pier.",
+      "wiki": "https://de.wikipedia.org/wiki/Samuel_Eastgate",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/2JYMUWD8r1jFFjD1V3WcCX"
     }
   },
   {
@@ -23376,26 +23350,6 @@
     }
   },
   {
-    "id": 433600874,
-    "title": "BIG WETT",
-    "date": "2027-03-11",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83293/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-20",
-    "bandInfo": {
-      "genre": "Electropop",
-      "text": "",
-      "wiki": "",
-      "land": "Australien",
-      "spotify": "https://open.spotify.com/artist/5EbB3qseTBegpJEACqHfHB"
-    }
-  },
-  {
     "id": 1129907631,
     "title": "CULT OF LUNA",
     "date": "2027-03-11",
@@ -23505,6 +23459,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Teddy_Swims",
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
+    }
+  },
+  {
+    "id": 433600874,
+    "title": "BIG WETT",
+    "date": "2027-03-11",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83293/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-20",
+    "bandInfo": {
+      "genre": "Electropop",
+      "text": "",
+      "wiki": "",
+      "land": "Australien",
+      "spotify": "https://open.spotify.com/artist/5EbB3qseTBegpJEACqHfHB"
     }
   },
   {
@@ -24042,19 +24016,6 @@
     }
   },
   {
-    "id": 958633345,
-    "title": "MORITZ SIMON GEIST",
-    "date": "2027-03-13",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82460/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 721470860,
     "title": "MARIKA HACKMAN",
     "date": "2027-03-13",
@@ -24197,6 +24158,19 @@
     "spotifyUrl": "",
     "source": "peter-edel",
     "addedAt": "2026-09-27"
+  },
+  {
+    "id": 958633345,
+    "title": "MORITZ SIMON GEIST",
+    "date": "2027-03-13",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82460/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02"
   },
   {
     "id": 946427060,
@@ -24390,46 +24364,6 @@
     }
   },
   {
-    "id": 654529487,
-    "title": "NENE HEROINE",
-    "date": "2027-03-14",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83000/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-20",
-    "bandInfo": {
-      "genre": "Jazz · Post-Rock",
-      "text": "Band aus Gdańsk.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/682FUdadxb0BbBEJosAiSR"
-    }
-  },
-  {
-    "id": 780197059,
-    "title": "Kalandra",
-    "date": "2027-03-14",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-28",
-    "bandInfo": {
-      "genre": "Folk Rock · Rock · Folk",
-      "text": "Kalandra ist eine Band aus Norwegen sowie Schweden.",
-      "wiki": "https://de.wikipedia.org/wiki/Kalandra_(Band)",
-      "land": "Norwegen",
-      "spotify": "https://open.spotify.com/artist/2N0vFuOoMtAQfBmhsRo24e"
-    }
-  },
-  {
     "id": 1037782256,
     "title": "DIE DREI ??? UND DER SELTSAME WECKER",
     "date": "2027-03-14",
@@ -24454,6 +24388,26 @@
     "spotifyUrl": "",
     "source": "zigzag",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 780197059,
+    "title": "Kalandra",
+    "date": "2027-03-14",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-28",
+    "bandInfo": {
+      "genre": "Folk Rock · Rock · Folk",
+      "text": "Kalandra ist eine Band aus Norwegen sowie Schweden.",
+      "wiki": "https://de.wikipedia.org/wiki/Kalandra_(Band)",
+      "land": "Norwegen",
+      "spotify": "https://open.spotify.com/artist/2N0vFuOoMtAQfBmhsRo24e"
+    }
   },
   {
     "id": 529572805,
@@ -24501,6 +24455,26 @@
     "addedAt": "2026-09-27"
   },
   {
+    "id": 654529487,
+    "title": "NENE HEROINE",
+    "date": "2027-03-14",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83000/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-20",
+    "bandInfo": {
+      "genre": "Jazz · Post-Rock",
+      "text": "Band aus Gdańsk.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/682FUdadxb0BbBEJosAiSR"
+    }
+  },
+  {
     "id": 930931243,
     "title": "International Ocean Film Tour Volume 13",
     "date": "2027-03-15",
@@ -24531,26 +24505,6 @@
       "wiki": "",
       "land": "",
       "spotify": "https://open.spotify.com/artist/2mjBLM7k51GwUPhN1miEHY"
-    }
-  },
-  {
-    "id": 1806126518,
-    "title": "Tomode",
-    "date": "2027-03-15",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82201/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-03",
-    "bandInfo": {
-      "genre": "Psychedelic Rock · Electronic · Indie Pop",
-      "text": "Band, gegründet 2021.",
-      "wiki": "",
-      "land": "Schweden",
-      "spotify": "https://open.spotify.com/artist/5Q5iKvamaJt7Gz1Bz1JRGA"
     }
   },
   {
@@ -24591,6 +24545,26 @@
       "wiki": "",
       "land": "",
       "spotify": "https://open.spotify.com/artist/5a4wwtDgBVk5RKDQzWxYbE"
+    }
+  },
+  {
+    "id": 1806126518,
+    "title": "Tomode",
+    "date": "2027-03-15",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82201/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-03",
+    "bandInfo": {
+      "genre": "Psychedelic Rock · Electronic · Indie Pop",
+      "text": "Band, gegründet 2021.",
+      "wiki": "",
+      "land": "Schweden",
+      "spotify": "https://open.spotify.com/artist/5Q5iKvamaJt7Gz1Bz1JRGA"
     }
   },
   {
@@ -24686,19 +24660,6 @@
     "addedAt": "2026-11-18"
   },
   {
-    "id": 286186985,
-    "title": "THE DEVON ALLMAN BLUES SUMMIT",
-    "date": "2027-03-16",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-15"
-  },
-  {
     "id": 2079613405,
     "title": "Mark Eitzel (+ Our Man In The Field)",
     "date": "2027-03-16",
@@ -24722,6 +24683,19 @@
     "spotifyUrl": "",
     "source": "nsl",
     "addedAt": "2026-10-21"
+  },
+  {
+    "id": 286186985,
+    "title": "THE DEVON ALLMAN BLUES SUMMIT",
+    "date": "2027-03-16",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-15"
   },
   {
     "id": 1822273492,
@@ -24903,19 +24877,6 @@
     }
   },
   {
-    "id": 93631957,
-    "title": "Edelle",
-    "date": "2027-03-17",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/edelle-a-night-about-adele-frannz-club-22006706/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-02"
-  },
-  {
     "id": 558060186,
     "title": "PaulWetz",
     "date": "2027-03-17",
@@ -24993,6 +24954,19 @@
       "land": "Deutschland",
       "spotify": ""
     }
+  },
+  {
+    "id": 93631957,
+    "title": "Edelle",
+    "date": "2027-03-17",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/edelle-a-night-about-adele-frannz-club-22006706/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-02"
   },
   {
     "id": 770624182,
@@ -25199,19 +25173,6 @@
     }
   },
   {
-    "id": 536680483,
-    "title": "Agassi",
-    "date": "2027-03-18",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82636/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 1920713986,
     "title": "Jerry Vsan",
     "date": "2027-03-18",
@@ -25283,6 +25244,19 @@
       "land": "Irland",
       "spotify": "https://open.spotify.com/artist/67e4k4hUdeTb0UIm878liJ"
     }
+  },
+  {
+    "id": 536680483,
+    "title": "Agassi",
+    "date": "2027-03-18",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82636/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02"
   },
   {
     "id": 539720315,
@@ -25484,26 +25458,6 @@
     }
   },
   {
-    "id": 1721470684,
-    "title": "Ruby Haunt",
-    "date": "2027-03-19",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/ruby-haunt-north-america-europe-tour-frannz-club-21917281",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-27",
-    "bandInfo": {
-      "genre": "Alternative Rock · Dream Pop · Indie Rock",
-      "text": "Band aus Los Angeles.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/7LpofGzdLlzTnTLOFUhDD5"
-    }
-  },
-  {
     "id": 1433371141,
     "title": "Kakkmaddafakka",
     "date": "2027-03-19",
@@ -25580,6 +25534,26 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-12-10"
+  },
+  {
+    "id": 1721470684,
+    "title": "Ruby Haunt",
+    "date": "2027-03-19",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/ruby-haunt-north-america-europe-tour-frannz-club-21917281",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-27",
+    "bandInfo": {
+      "genre": "Alternative Rock · Dream Pop · Indie Rock",
+      "text": "Band aus Los Angeles.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/7LpofGzdLlzTnTLOFUhDD5"
+    }
   },
   {
     "id": 1589711709,
@@ -27163,26 +27137,6 @@
     }
   },
   {
-    "id": 555061793,
-    "title": "Brooke Combe",
-    "date": "2027-03-30",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-03",
-    "bandInfo": {
-      "genre": "Soul",
-      "text": "Musiker*in aus Dalkeith.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/0JXwYf8x27ZfMO2gGuh6HO"
-    }
-  },
-  {
     "id": 520600043,
     "title": "Honahlei",
     "date": "2027-03-30",
@@ -27200,6 +27154,26 @@
       "wiki": "",
       "land": "",
       "spotify": "https://open.spotify.com/artist/7MDlzyZFI4z01Tnyblyhwy"
+    }
+  },
+  {
+    "id": 555061793,
+    "title": "Brooke Combe",
+    "date": "2027-03-30",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-03",
+    "bandInfo": {
+      "genre": "Soul",
+      "text": "Musiker*in aus Dalkeith.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/0JXwYf8x27ZfMO2gGuh6HO"
     }
   },
   {
@@ -27316,26 +27290,6 @@
     }
   },
   {
-    "id": 1817891091,
-    "title": "Verifiziert",
-    "date": "2027-03-31",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83274/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-04",
-    "bandInfo": {
-      "genre": "Rap",
-      "text": "Verifiziert ist eine österreichische Sängerin.",
-      "wiki": "https://de.wikipedia.org/wiki/Verifiziert",
-      "land": "Österreich",
-      "spotify": "https://open.spotify.com/artist/1SF4jakSq8kI38MYjFdaJG"
-    }
-  },
-  {
     "id": 1051507898,
     "title": "TAHNEE",
     "date": "2027-03-31",
@@ -27347,6 +27301,26 @@
     "spotifyUrl": "",
     "source": "tempodrom",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 1518842454,
+    "title": "JORDAN RAKEI",
+    "date": "2027-03-31",
+    "time": "20:00",
+    "locationId": 31,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://huxleysneuewelt.de/event/2027-03-31-jordan-rakei-2",
+    "spotifyUrl": "",
+    "source": "huxleys",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Alternative R&B · R&B · Reggae",
+      "text": "",
+      "wiki": "",
+      "land": "Neuseeland",
+      "spotify": ""
+    }
   },
   {
     "id": 1557359796,
@@ -27369,23 +27343,23 @@
     }
   },
   {
-    "id": 1518842454,
-    "title": "JORDAN RAKEI",
+    "id": 1817891091,
+    "title": "Verifiziert",
     "date": "2027-03-31",
     "time": "20:00",
-    "locationId": 31,
+    "locationId": 24,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://huxleysneuewelt.de/event/2027-03-31-jordan-rakei-2",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83274/",
     "spotifyUrl": "",
-    "source": "huxleys",
-    "addedAt": "2026-08-17",
+    "source": "kantine",
+    "addedAt": "2026-11-04",
     "bandInfo": {
-      "genre": "Alternative R&B · R&B · Reggae",
-      "text": "",
-      "wiki": "",
-      "land": "Neuseeland",
-      "spotify": ""
+      "genre": "Rap",
+      "text": "Verifiziert ist eine österreichische Sängerin.",
+      "wiki": "https://de.wikipedia.org/wiki/Verifiziert",
+      "land": "Österreich",
+      "spotify": "https://open.spotify.com/artist/1SF4jakSq8kI38MYjFdaJG"
     }
   },
   {
@@ -28396,6 +28370,18 @@
     }
   },
   {
+    "id": 511440004,
+    "title": "herbst",
+    "date": "2027-04-06",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 34,
+    "source": "hole44",
+    "ticketUrl": "https://hole-berlin.de/event/2027-04-06-herbst/",
+    "spotifyUrl": "",
+    "addedAt": "2026-10-14"
+  },
+  {
     "id": 1075133067,
     "title": "Wednesday Campanella",
     "date": "2027-04-06",
@@ -28414,18 +28400,6 @@
       "land": "Japan",
       "spotify": "https://open.spotify.com/artist/0bp9CvkjQYhUJvWRHjFRWI"
     }
-  },
-  {
-    "id": 511440004,
-    "title": "herbst",
-    "date": "2027-04-06",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 34,
-    "source": "hole44",
-    "ticketUrl": "https://hole-berlin.de/event/2027-04-06-herbst/",
-    "spotifyUrl": "",
-    "addedAt": "2026-10-14"
   },
   {
     "id": 1476421563,
@@ -28620,19 +28594,6 @@
     }
   },
   {
-    "id": 1830614562,
-    "title": "Iggi Kelly Nachholtermin vom 28.04.26-",
-    "date": "2027-04-08",
-    "time": "19:30",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/2027-04-08-19-30-veranstaltungen-tickets--berlin.html-20625221",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17"
-  },
-  {
     "id": 401277128,
     "title": "Wladimir Kaminer",
     "date": "2027-04-08",
@@ -28651,6 +28612,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/48ADPqKo4qL5XHXcWJiV0V"
     }
+  },
+  {
+    "id": 1830614562,
+    "title": "Iggi Kelly Nachholtermin vom 28.04.26-",
+    "date": "2027-04-08",
+    "time": "19:30",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/2027-04-08-19-30-veranstaltungen-tickets--berlin.html-20625221",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17"
   },
   {
     "id": 1080231983,
@@ -28970,26 +28944,6 @@
     }
   },
   {
-    "id": 36717021,
-    "title": "Die Art",
-    "date": "2027-04-09",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/508c4a76-ee73-40f7-bedd-c7299e93cddb",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Post-Punk · Indie",
-      "text": "Die Art ist eine Band, die 1985 in Leipzig aus der Vorgängerband Die Zucht entstand und zu den Anderen Bands zählt, die die Wende in der DDR in musikalischer Hinsicht prägten.",
-      "wiki": "https://de.wikipedia.org/wiki/Die_Art",
-      "land": "Deutsche Demokratische Republik",
-      "spotify": "https://open.spotify.com/artist/0l2OJbph0vAW79xKBngfiO"
-    }
-  },
-  {
     "id": 1140445112,
     "title": "Nouvelle Vague",
     "date": "2027-04-09",
@@ -29054,6 +29008,26 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 36717021,
+    "title": "Die Art",
+    "date": "2027-04-09",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/508c4a76-ee73-40f7-bedd-c7299e93cddb",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Post-Punk · Indie",
+      "text": "Die Art ist eine Band, die 1985 in Leipzig aus der Vorgängerband Die Zucht entstand und zu den Anderen Bands zählt, die die Wende in der DDR in musikalischer Hinsicht prägten.",
+      "wiki": "https://de.wikipedia.org/wiki/Die_Art",
+      "land": "Deutsche Demokratische Republik",
+      "spotify": "https://open.spotify.com/artist/0l2OJbph0vAW79xKBngfiO"
+    }
   },
   {
     "id": 263658985,
@@ -29294,26 +29268,6 @@
     }
   },
   {
-    "id": 1461702926,
-    "title": "Jack Pott",
-    "date": "2027-04-10",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/jack-pott-in-bewegung-tour-2027-frannz-club-22054789/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-15",
-    "bandInfo": {
-      "genre": "Pop-Punk · Deutschpunk",
-      "text": "Jack Pott ist eine im Dezember 2018 in Bad Schwartau gegründete Punkband.",
-      "wiki": "https://de.wikipedia.org/wiki/Jack_Pott",
-      "land": "Deutschland",
-      "spotify": ""
-    }
-  },
-  {
     "id": 1944389863,
     "title": "LEONY",
     "date": "2027-04-10",
@@ -29404,6 +29358,26 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 1461702926,
+    "title": "Jack Pott",
+    "date": "2027-04-10",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/jack-pott-in-bewegung-tour-2027-frannz-club-22054789/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-15",
+    "bandInfo": {
+      "genre": "Pop-Punk · Deutschpunk",
+      "text": "Jack Pott ist eine im Dezember 2018 in Bad Schwartau gegründete Punkband.",
+      "wiki": "https://de.wikipedia.org/wiki/Jack_Pott",
+      "land": "Deutschland",
+      "spotify": ""
+    }
   },
   {
     "id": 862637095,
@@ -29543,18 +29517,6 @@
     }
   },
   {
-    "id": 1001964720,
-    "title": "BABA BLAKES",
-    "date": "2027-04-11",
-    "time": "19:00",
-    "type": "konzert",
-    "locationId": 7,
-    "source": "monarch",
-    "ticketUrl": "https://www.eventbrite.de/e/baba-blakes-monarch-berlin-tickets-2001903405977?aff=odcleoeventsincollection",
-    "spotifyUrl": "",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 1229780829,
     "title": "Queen Mahoro",
     "date": "2027-04-11",
@@ -29575,6 +29537,18 @@
     }
   },
   {
+    "id": 1001964720,
+    "title": "BABA BLAKES",
+    "date": "2027-04-11",
+    "time": "19:00",
+    "type": "konzert",
+    "locationId": 7,
+    "source": "monarch",
+    "ticketUrl": "https://www.eventbrite.de/e/baba-blakes-monarch-berlin-tickets-2001903405977?aff=odcleoeventsincollection",
+    "spotifyUrl": "",
+    "addedAt": "2026-11-02"
+  },
+  {
     "id": 1009193758,
     "title": "ISLANDMAN",
     "date": "2027-04-11",
@@ -29592,26 +29566,6 @@
       "wiki": "",
       "land": "Türkei",
       "spotify": "https://open.spotify.com/artist/3So3vlAfrEh2FbpvG7sxO4"
-    }
-  },
-  {
-    "id": 845939283,
-    "title": "Cowboy Hunters",
-    "date": "2027-04-11",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83174/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-11",
-    "bandInfo": {
-      "genre": "Grunge · Punk · Punk Rock",
-      "text": "Band aus Glasgow.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/5GSSYBJxAbpSyj2w2vr5Cp"
     }
   },
   {
@@ -29659,6 +29613,26 @@
     "spotifyUrl": "",
     "source": "ubereatsmusichall",
     "addedAt": "2026-10-07"
+  },
+  {
+    "id": 845939283,
+    "title": "Cowboy Hunters",
+    "date": "2027-04-11",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83174/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-11",
+    "bandInfo": {
+      "genre": "Grunge · Punk · Punk Rock",
+      "text": "Band aus Glasgow.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/5GSSYBJxAbpSyj2w2vr5Cp"
+    }
   },
   {
     "id": 1438179319,
@@ -29840,26 +29814,6 @@
     }
   },
   {
-    "id": 29062532,
-    "title": "Kellermensch",
-    "date": "2027-04-13",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/kellermensch-frannz-club-22087538",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-09",
-    "bandInfo": {
-      "genre": "Post-Metal · Rock · Experimental",
-      "text": "Kellermensch ist eine dänische Rockband, die 2006 in Esbjerg gegründet wurde.",
-      "wiki": "https://de.wikipedia.org/wiki/Kellermensch",
-      "land": "Dänemark",
-      "spotify": ""
-    }
-  },
-  {
     "id": 1720239728,
     "title": "MASTODON",
     "date": "2027-04-13",
@@ -29932,6 +29886,26 @@
     "addedAt": "2026-11-11"
   },
   {
+    "id": 29062532,
+    "title": "Kellermensch",
+    "date": "2027-04-13",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/kellermensch-frannz-club-22087538",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-09",
+    "bandInfo": {
+      "genre": "Post-Metal · Rock · Experimental",
+      "text": "Kellermensch ist eine dänische Rockband, die 2006 in Esbjerg gegründet wurde.",
+      "wiki": "https://de.wikipedia.org/wiki/Kellermensch",
+      "land": "Dänemark",
+      "spotify": ""
+    }
+  },
+  {
     "id": 274955769,
     "title": "TEMMIS",
     "date": "2027-04-13",
@@ -29972,26 +29946,6 @@
     }
   },
   {
-    "id": 1590477967,
-    "title": "June McDoom - BERLIN • URBAN SPREE",
-    "date": "2027-04-14",
-    "time": "19:00",
-    "locationId": 21,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.urbanspree.com/program/concerts/june-mcdoom-berlin-•-urban-spree.html",
-    "spotifyUrl": "",
-    "source": "urbanspree",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Singer-Songwriter · Folk",
-      "text": "Musiker*in aus Fort Lauderdale.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/01dkMVgxs4d9pNMIOgyXVV"
-    }
-  },
-  {
     "id": 1906722231,
     "title": "LAURENZ NIKOLAUS",
     "date": "2027-04-14",
@@ -30009,6 +29963,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Laurenz_Nikolaus",
       "land": "Österreich",
       "spotify": "https://open.spotify.com/artist/0Sml2R0cEKWDqHaVLavNQq"
+    }
+  },
+  {
+    "id": 1590477967,
+    "title": "June McDoom - BERLIN • URBAN SPREE",
+    "date": "2027-04-14",
+    "time": "19:00",
+    "locationId": 21,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.urbanspree.com/program/concerts/june-mcdoom-berlin-•-urban-spree.html",
+    "spotifyUrl": "",
+    "source": "urbanspree",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Singer-Songwriter · Folk",
+      "text": "Musiker*in aus Fort Lauderdale.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/01dkMVgxs4d9pNMIOgyXVV"
     }
   },
   {
@@ -30131,26 +30105,6 @@
     }
   },
   {
-    "id": 626066321,
-    "title": "Jonah Yano",
-    "date": "2027-04-14",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83131/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-20",
-    "bandInfo": {
-      "genre": "Alternative R&B",
-      "text": "Musiker*in aus Hiroshima.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/4Js9qeA7KMFyjBYHEjFaeJ"
-    }
-  },
-  {
     "id": 46725974,
     "title": "RY X",
     "date": "2027-04-14",
@@ -30247,6 +30201,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Hinnerk_K%C3%B6hn",
       "land": "Deutschland",
       "spotify": ""
+    }
+  },
+  {
+    "id": 626066321,
+    "title": "Jonah Yano",
+    "date": "2027-04-14",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83131/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-20",
+    "bandInfo": {
+      "genre": "Alternative R&B",
+      "text": "Musiker*in aus Hiroshima.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/4Js9qeA7KMFyjBYHEjFaeJ"
     }
   },
   {
@@ -30575,26 +30549,6 @@
     }
   },
   {
-    "id": 1431257313,
-    "title": "GIRLS UNDER GLASS + SUPPORT",
-    "date": "2027-04-16",
-    "time": "20:00",
-    "locationId": 21,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.urbanspree.com/program/concerts/girls-under-glass-support.html",
-    "spotifyUrl": "",
-    "source": "urbanspree",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Dark Wave · Gothic",
-      "text": "Girls Under Glass ist eine Band, die 1986 von Thomas Lücke, Hauke Harms und Volker Zacharias als Nachfolgeband von Calling Dead Red Roses in Hamburg gegründet wurde.",
-      "wiki": "https://de.wikipedia.org/wiki/Girls_Under_Glass",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/5eTXnFPGx2tTzCEYwCNy5v"
-    }
-  },
-  {
     "id": 1039375232,
     "title": "MARC ATLAS",
     "date": "2027-04-16",
@@ -30612,26 +30566,6 @@
       "wiki": "",
       "land": "",
       "spotify": "https://open.spotify.com/artist/6PsCB1ta5pOcrvcK1ZDzG5"
-    }
-  },
-  {
-    "id": 1742670392,
-    "title": "Les Bummms Boys",
-    "date": "2027-04-16",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/b3ea180a-b8cf-4733-bca9-143c7adae43a",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "",
-      "text": "",
-      "wiki": "",
-      "land": "Deutschland",
-      "spotify": ""
     }
   },
   {
@@ -30655,6 +30589,26 @@
     }
   },
   {
+    "id": 1742670392,
+    "title": "Les Bummms Boys",
+    "date": "2027-04-16",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/b3ea180a-b8cf-4733-bca9-143c7adae43a",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "",
+      "wiki": "",
+      "land": "Deutschland",
+      "spotify": ""
+    }
+  },
+  {
     "id": 1741883561,
     "title": "Daniel Norgren",
     "date": "2027-04-16",
@@ -30671,6 +30625,26 @@
       "wiki": "",
       "land": "",
       "spotify": ""
+    }
+  },
+  {
+    "id": 1431257313,
+    "title": "GIRLS UNDER GLASS + SUPPORT",
+    "date": "2027-04-16",
+    "time": "20:00",
+    "locationId": 21,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.urbanspree.com/program/concerts/girls-under-glass-support.html",
+    "spotifyUrl": "",
+    "source": "urbanspree",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Dark Wave · Gothic",
+      "text": "Girls Under Glass ist eine Band, die 1986 von Thomas Lücke, Hauke Harms und Volker Zacharias als Nachfolgeband von Calling Dead Red Roses in Hamburg gegründet wurde.",
+      "wiki": "https://de.wikipedia.org/wiki/Girls_Under_Glass",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/5eTXnFPGx2tTzCEYwCNy5v"
     }
   },
   {
@@ -31195,19 +31169,6 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 226525307,
-    "title": "pippa",
-    "date": "2027-04-19",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82687/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 1798618463,
     "title": "ASHE",
     "date": "2027-04-19",
@@ -31325,6 +31286,19 @@
       "land": "Norwegen",
       "spotify": "https://open.spotify.com/artist/6BF0bXbsdujMSMeFZBGcBq"
     }
+  },
+  {
+    "id": 226525307,
+    "title": "pippa",
+    "date": "2027-04-19",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82687/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02"
   },
   {
     "id": 386080185,
@@ -31703,26 +31677,6 @@
     }
   },
   {
-    "id": 1588498983,
-    "title": "Dent May",
-    "date": "2027-04-22",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82626/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Indie Pop · Singer-Songwriter · Acoustic",
-      "text": "Musiker*in aus Jackson.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/34me8hAxavRmcDIwhxa3b7"
-    }
-  },
-  {
     "id": 1706762679,
     "title": "SHOUT OUT LOUDS",
     "date": "2027-04-22",
@@ -31740,26 +31694,6 @@
       "wiki": "https://de.wikipedia.org/wiki/Shout_Out_Louds",
       "land": "Schweden",
       "spotify": "https://open.spotify.com/artist/0UOrN3LNaKApiOSdvJiETl"
-    }
-  },
-  {
-    "id": 2030258619,
-    "title": "Rasha Nahas",
-    "date": "2027-04-22",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-29",
-    "bandInfo": {
-      "genre": "Rock",
-      "text": "Musiker*in aus Haifa.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/6kA597KeEKoghJHvQ92RYO"
     }
   },
   {
@@ -31796,6 +31730,26 @@
     "addedAt": "2026-11-20"
   },
   {
+    "id": 2030258619,
+    "title": "Rasha Nahas",
+    "date": "2027-04-22",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-29",
+    "bandInfo": {
+      "genre": "Rock",
+      "text": "Musiker*in aus Haifa.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/6kA597KeEKoghJHvQ92RYO"
+    }
+  },
+  {
     "id": 1314741327,
     "title": "Chase Atlantic",
     "date": "2027-04-22",
@@ -31827,6 +31781,26 @@
     "spotifyUrl": "",
     "source": "peter-edel",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1588498983,
+    "title": "Dent May",
+    "date": "2027-04-22",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82626/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Indie Pop · Singer-Songwriter · Acoustic",
+      "text": "Musiker*in aus Jackson.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/34me8hAxavRmcDIwhxa3b7"
+    }
   },
   {
     "id": 1616730609,
@@ -31948,26 +31922,6 @@
     }
   },
   {
-    "id": 1095848672,
-    "title": "Pure Obsessions & Red Nights + Nico Amara…",
-    "date": "2027-04-23",
-    "time": "20:00",
-    "locationId": 21,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.urbanspree.com/program/concerts/pure-obsessions-and-red-nights-nico-amara-urban-spree-berlin.html",
-    "spotifyUrl": "",
-    "source": "urbanspree",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Gothic · Industrial Rock · Alternative Rock",
-      "text": "Band aus Grenoble, gegründet 1999.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/6m9fysdVTyH0KxNhG3DDaT"
-    }
-  },
-  {
     "id": 537620831,
     "title": "OSAN YARAN",
     "date": "2027-04-23",
@@ -32046,17 +32000,24 @@
     }
   },
   {
-    "id": 1509840094,
-    "title": "A Strange Night 2027 – The Cure & Depeche Mode Ritual Across Two Floors – Twice the Darkness",
+    "id": 1095848672,
+    "title": "Pure Obsessions & Red Nights + Nico Amara…",
     "date": "2027-04-23",
-    "time": "21:00",
-    "locationId": 6,
+    "time": "20:00",
+    "locationId": 21,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/7322312e-66f2-41d8-a929-0b61d3d43bae",
+    "ticketUrl": "https://www.urbanspree.com/program/concerts/pure-obsessions-and-red-nights-nico-amara-urban-spree-berlin.html",
     "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-25"
+    "source": "urbanspree",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Gothic · Industrial Rock · Alternative Rock",
+      "text": "Band aus Grenoble, gegründet 1999.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/6m9fysdVTyH0KxNhG3DDaT"
+    }
   },
   {
     "id": 984936357,
@@ -32070,6 +32031,19 @@
     "spotifyUrl": "",
     "source": "wildatheart",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1509840094,
+    "title": "A Strange Night 2027 – The Cure & Depeche Mode Ritual Across Two Floors – Twice the Darkness",
+    "date": "2027-04-23",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/7322312e-66f2-41d8-a929-0b61d3d43bae",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-25"
   },
   {
     "id": 182853534,
@@ -32218,26 +32192,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 1250358662,
-    "title": "MOONKID",
-    "date": "2027-04-24",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/artist/moonkid/moonkid-der-letzte-deutsche-rockstar-4187189/?srsltid=AfmBOopE8Q-lNqO2F1p5nL-Ai-Z1LDaKWFXeWNAlwZdAokoBCR8ughRT",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Pop",
-      "text": "Moonkid ist ein deutscher Sänger und Songwriter aus Kiel.",
-      "wiki": "https://de.wikipedia.org/wiki/Moonkid",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/3WxwK3gG6z16jveKwtThfv"
-    }
-  },
-  {
     "id": 1365306909,
     "title": "Waving The Guns",
     "date": "2027-04-24",
@@ -32281,6 +32235,26 @@
     "ticketUrl": "https://hole-berlin.de/event/2027-04-24-the-lainey-wilson-experience/",
     "spotifyUrl": "",
     "addedAt": "2026-09-15"
+  },
+  {
+    "id": 1250358662,
+    "title": "MOONKID",
+    "date": "2027-04-24",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/artist/moonkid/moonkid-der-letzte-deutsche-rockstar-4187189/?srsltid=AfmBOopE8Q-lNqO2F1p5nL-Ai-Z1LDaKWFXeWNAlwZdAokoBCR8ughRT",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Pop",
+      "text": "Moonkid ist ein deutscher Sänger und Songwriter aus Kiel.",
+      "wiki": "https://de.wikipedia.org/wiki/Moonkid",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/3WxwK3gG6z16jveKwtThfv"
+    }
   },
   {
     "id": 161700337,
@@ -32433,26 +32407,6 @@
     }
   },
   {
-    "id": 378081528,
-    "title": "Krissy Matthews",
-    "date": "2027-04-25",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/krissy-matthews-guitarmania-2027-frannz-club-22121922",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-16",
-    "bandInfo": {
-      "genre": "Blues",
-      "text": "Krissy Matthews ist ein britisch-norwegischer Bluesrock-Gitarrist und Singer-Songwriter.",
-      "wiki": "https://de.wikipedia.org/wiki/Krissy_Matthews",
-      "land": "",
-      "spotify": ""
-    }
-  },
-  {
     "id": 1019620350,
     "title": "Remode",
     "date": "2027-04-25",
@@ -32470,6 +32424,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Remode",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/2PFBVbnWhehoeGaCJhXeHn"
+    }
+  },
+  {
+    "id": 378081528,
+    "title": "Krissy Matthews",
+    "date": "2027-04-25",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/krissy-matthews-guitarmania-2027-frannz-club-22121922",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-16",
+    "bandInfo": {
+      "genre": "Blues",
+      "text": "Krissy Matthews ist ein britisch-norwegischer Bluesrock-Gitarrist und Singer-Songwriter.",
+      "wiki": "https://de.wikipedia.org/wiki/Krissy_Matthews",
+      "land": "",
+      "spotify": ""
     }
   },
   {
@@ -32697,26 +32671,6 @@
     }
   },
   {
-    "id": 372156199,
-    "title": "OSLO TWINS",
-    "date": "2027-04-28",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82592/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-11",
-    "bandInfo": {
-      "genre": "",
-      "text": "",
-      "wiki": "",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/2rpkPoe2Qc5unwCOmWpN5y"
-    }
-  },
-  {
     "id": 1803770209,
     "title": "MERVE",
     "date": "2027-04-28",
@@ -32754,26 +32708,6 @@
       "wiki": "",
       "land": "Großbritannien",
       "spotify": "https://open.spotify.com/artist/06qfcPQQZ3AplWOg3KxsQ9"
-    }
-  },
-  {
-    "id": 1442890947,
-    "title": "THE CORONAS",
-    "date": "2027-04-28",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Rock",
-      "text": "The Coronas ist eine irische Indie-Rock-Alternative-Band aus Terenure, Dublin.",
-      "wiki": "https://de.wikipedia.org/wiki/The_Coronas",
-      "land": "Irland",
-      "spotify": "https://open.spotify.com/artist/2tppd6KkhK4ULAd217Ecq1"
     }
   },
   {
@@ -32817,6 +32751,26 @@
     }
   },
   {
+    "id": 1442890947,
+    "title": "THE CORONAS",
+    "date": "2027-04-28",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Rock",
+      "text": "The Coronas ist eine irische Indie-Rock-Alternative-Band aus Terenure, Dublin.",
+      "wiki": "https://de.wikipedia.org/wiki/The_Coronas",
+      "land": "Irland",
+      "spotify": "https://open.spotify.com/artist/2tppd6KkhK4ULAd217Ecq1"
+    }
+  },
+  {
     "id": 1228877865,
     "title": "Rudelsingen - Das Original aus Münster",
     "date": "2027-04-28",
@@ -32828,6 +32782,26 @@
     "spotifyUrl": "",
     "source": "peter-edel",
     "addedAt": "2026-11-28"
+  },
+  {
+    "id": 372156199,
+    "title": "OSLO TWINS",
+    "date": "2027-04-28",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82592/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-11",
+    "bandInfo": {
+      "genre": "",
+      "text": "",
+      "wiki": "",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/2rpkPoe2Qc5unwCOmWpN5y"
+    }
   },
   {
     "id": 40724369,
@@ -32943,26 +32917,6 @@
     }
   },
   {
-    "id": 1068005051,
-    "title": "This Is The Kit",
-    "date": "2027-04-29",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-23",
-    "bandInfo": {
-      "genre": "Alternative Rock · Indie Folk · Indie Rock",
-      "text": "Band aus Winchester, gegründet 2003.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/0ZUyFEafMwocvApBjTXvdo"
-    }
-  },
-  {
     "id": 1804364926,
     "title": "Fuffifufzich",
     "date": "2027-04-29",
@@ -32980,6 +32934,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Vanessa_Loibl",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/0OTPSlPphf1sKeK7rjl2uv"
+    }
+  },
+  {
+    "id": 1068005051,
+    "title": "This Is The Kit",
+    "date": "2027-04-29",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-23",
+    "bandInfo": {
+      "genre": "Alternative Rock · Indie Folk · Indie Rock",
+      "text": "Band aus Winchester, gegründet 2003.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/0ZUyFEafMwocvApBjTXvdo"
     }
   },
   {
@@ -33336,26 +33310,6 @@
     "addedAt": "2026-12-10"
   },
   {
-    "id": 1106580211,
-    "title": "Jazzkantine",
-    "date": "2027-05-02",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/jazzkantine-bang-bang-tour-2027-frannz-club-22314724/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-10-21",
-    "bandInfo": {
-      "genre": "Jazz",
-      "text": "Die Jazzkantine ist eine Jazz-Rap-Band aus Braunschweig.",
-      "wiki": "https://de.wikipedia.org/wiki/Jazzkantine",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/0uJX9YwS8rkQw0mxxD2dMW"
-    }
-  },
-  {
     "id": 1444752622,
     "title": "ELLICE",
     "date": "2027-05-02",
@@ -33392,6 +33346,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Los_Pibes_Chorros",
       "land": "Argentinien",
       "spotify": "https://open.spotify.com/artist/3TINnlLcMBQA88OoalsvYR"
+    }
+  },
+  {
+    "id": 1106580211,
+    "title": "Jazzkantine",
+    "date": "2027-05-02",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/jazzkantine-bang-bang-tour-2027-frannz-club-22314724/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-10-21",
+    "bandInfo": {
+      "genre": "Jazz",
+      "text": "Die Jazzkantine ist eine Jazz-Rap-Band aus Braunschweig.",
+      "wiki": "https://de.wikipedia.org/wiki/Jazzkantine",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/0uJX9YwS8rkQw0mxxD2dMW"
     }
   },
   {
@@ -33448,26 +33422,6 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 1365045317,
-    "title": "Boogie Belgique",
-    "date": "2027-05-04",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83030/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-15",
-    "bandInfo": {
-      "genre": "Electronic · Electronica · Instrumental Hip Hop",
-      "text": "Band aus Ekeren, gegründet 2012.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/4TIrC99WSg0tOtBCGDjMRY"
-    }
-  },
-  {
     "id": 1444188964,
     "title": "FLORENCE ROAD",
     "date": "2027-05-04",
@@ -33499,6 +33453,26 @@
     "spotifyUrl": "",
     "source": "peter-edel",
     "addedAt": "2026-11-15"
+  },
+  {
+    "id": 1365045317,
+    "title": "Boogie Belgique",
+    "date": "2027-05-04",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83030/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-15",
+    "bandInfo": {
+      "genre": "Electronic · Electronica · Instrumental Hip Hop",
+      "text": "Band aus Ekeren, gegründet 2012.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/4TIrC99WSg0tOtBCGDjMRY"
+    }
   },
   {
     "id": 475071567,
@@ -34029,26 +34003,6 @@
     }
   },
   {
-    "id": 588381575,
-    "title": "Cardinal Black",
-    "date": "2027-05-08",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-06",
-    "bandInfo": {
-      "genre": "Indie Rock · R&B · Rock",
-      "text": "Band, gegründet 2020.",
-      "wiki": "",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/39oKFGoKzTEZlc8PMP7kQ3"
-    }
-  },
-  {
     "id": 1708914697,
     "title": "Tom Hengst",
     "date": "2027-05-08",
@@ -34099,6 +34053,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Jennifer_Rostock",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/6Sh3owUrsFjZ4qCjtpPV7G"
+    }
+  },
+  {
+    "id": 588381575,
+    "title": "Cardinal Black",
+    "date": "2027-05-08",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Indie Rock · R&B · Rock",
+      "text": "Band, gegründet 2020.",
+      "wiki": "",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/39oKFGoKzTEZlc8PMP7kQ3"
     }
   },
   {
@@ -34200,6 +34174,19 @@
     "addedAt": "2026-12-03"
   },
   {
+    "id": 548040159,
+    "title": "Momcore",
+    "date": "2027-05-09",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/momcore/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-28"
+  },
+  {
     "id": 923972471,
     "title": "Bokassa",
     "date": "2027-05-09",
@@ -34218,19 +34205,6 @@
       "land": "Norwegen",
       "spotify": "https://open.spotify.com/artist/3QgBKy7myJIAIMe1A1y7uq"
     }
-  },
-  {
-    "id": 548040159,
-    "title": "Momcore",
-    "date": "2027-05-09",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/momcore/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-28"
   },
   {
     "id": 1259987782,
@@ -34971,26 +34945,6 @@
     "addedAt": "2026-09-16"
   },
   {
-    "id": 1079295672,
-    "title": "Snayx",
-    "date": "2027-05-18",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/82777/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Crank Wave · Post-Punk · Garage Punk",
-      "text": "",
-      "wiki": "",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/4kQgsrHUSc9IjuwWP30gf0"
-    }
-  },
-  {
     "id": 2032939941,
     "title": "7:77 - Die Open Stage mit Andrea Baccomo",
     "date": "2027-05-18",
@@ -35021,6 +34975,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Wilhelmine_(S%C3%A4ngerin)",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/4f5pBvQZzdOGpFF0pwtUZG"
+    }
+  },
+  {
+    "id": 1079295672,
+    "title": "Snayx",
+    "date": "2027-05-18",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82777/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Crank Wave · Post-Punk · Garage Punk",
+      "text": "",
+      "wiki": "",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/4kQgsrHUSc9IjuwWP30gf0"
     }
   },
   {
@@ -35408,19 +35382,6 @@
     "addedAt": "2026-11-01"
   },
   {
-    "id": 914186608,
-    "title": "Christoph Sakwerda",
-    "date": "2027-05-22",
-    "time": "19:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17"
-  },
-  {
     "id": 1528742454,
     "title": "Tyler Hilton",
     "date": "2027-05-22",
@@ -35439,6 +35400,19 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/1bKdOEfMk4ftojJQdyV2Ik"
     }
+  },
+  {
+    "id": 914186608,
+    "title": "Christoph Sakwerda",
+    "date": "2027-05-22",
+    "time": "19:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17"
   },
   {
     "id": 1634139168,
@@ -36768,6 +36742,18 @@
     "addedAt": "2026-12-03"
   },
   {
+    "id": 806786890,
+    "title": "3OH!3",
+    "date": "2027-06-16",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 34,
+    "source": "hole44",
+    "ticketUrl": "https://hole-berlin.de/event/2027-06-16-3oh3/",
+    "spotifyUrl": "",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 942628734,
     "title": "Prong",
     "date": "2027-06-16",
@@ -36786,18 +36772,6 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/6SER9tY2pDIDVWVf5Ql97B"
     }
-  },
-  {
-    "id": 806786890,
-    "title": "3OH!3",
-    "date": "2027-06-16",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 34,
-    "source": "hole44",
-    "ticketUrl": "https://hole-berlin.de/event/2027-06-16-3oh3/",
-    "spotifyUrl": "",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 426885710,
@@ -39102,39 +39076,6 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 1506630238,
-    "title": "hank",
-    "date": "2027-10-08",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83237/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-12-09"
-  },
-  {
-    "id": 1831877460,
-    "title": "D/TROIT",
-    "date": "2027-10-08",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/dtroit-frannz-club-22026353/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Soul",
-      "text": "D/troit ist eine Soul-Band aus Kopenhagen.",
-      "wiki": "https://de.wikipedia.org/wiki/D%2Ftroit",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/4tq47Sky0d5VYZLD1DepwV"
-    }
-  },
-  {
     "id": 682641543,
     "title": "Tom Twers",
     "date": "2027-10-08",
@@ -39185,6 +39126,39 @@
     "ticketUrl": "https://gimmegimmeparty.com/n/npotsdam-08102027",
     "spotifyUrl": "",
     "source": "waschhaus",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": 1831877460,
+    "title": "D/TROIT",
+    "date": "2027-10-08",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/dtroit-frannz-club-22026353/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Soul",
+      "text": "D/troit ist eine Soul-Band aus Kopenhagen.",
+      "wiki": "https://de.wikipedia.org/wiki/D%2Ftroit",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/4tq47Sky0d5VYZLD1DepwV"
+    }
+  },
+  {
+    "id": 1506630238,
+    "title": "hank",
+    "date": "2027-10-08",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83237/",
+    "spotifyUrl": "",
+    "source": "kantine",
     "addedAt": "2026-12-09"
   },
   {
@@ -39531,26 +39505,6 @@
     }
   },
   {
-    "id": 1191844761,
-    "title": "Teer",
-    "date": "2027-10-16",
-    "time": "20:00",
-    "locationId": 24,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.berghain.berlin/de/event/83139/",
-    "spotifyUrl": "",
-    "source": "kantine",
-    "addedAt": "2026-11-28",
-    "bandInfo": {
-      "genre": "Techno · Pop · Electronic",
-      "text": "",
-      "wiki": "",
-      "land": "USA",
-      "spotify": ""
-    }
-  },
-  {
     "id": 970447011,
     "title": "Timon Krause",
     "date": "2027-10-16",
@@ -39606,6 +39560,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Andreas_Gabalier",
       "land": "Österreich",
       "spotify": "https://open.spotify.com/artist/4rp8rIXbwp93MnStnqDGQD"
+    }
+  },
+  {
+    "id": 1191844761,
+    "title": "Teer",
+    "date": "2027-10-16",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/83139/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-11-28",
+    "bandInfo": {
+      "genre": "Techno · Pop · Electronic",
+      "text": "",
+      "wiki": "",
+      "land": "USA",
+      "spotify": ""
     }
   },
   {
@@ -40901,19 +40875,6 @@
     }
   },
   {
-    "id": 2028584893,
-    "title": "Roller Derby",
-    "date": "2027-11-13",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/roller-derby-live-2027-frannz-club-22412196",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1646576287,
     "title": "SCHILLER",
     "date": "2027-11-13",
@@ -40952,6 +40913,19 @@
       "land": "Königreich Dänemark",
       "spotify": "https://open.spotify.com/artist/1rKrEdI6GKirxWHxIUPYms"
     }
+  },
+  {
+    "id": 2028584893,
+    "title": "Roller Derby",
+    "date": "2027-11-13",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/roller-derby-live-2027-frannz-club-22412196",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 652973096,
@@ -41378,19 +41352,6 @@
     }
   },
   {
-    "id": 416343059,
-    "title": "Wylhelm",
-    "date": "2027-11-24",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-10"
-  },
-  {
     "id": 1957107403,
     "title": "Hang Massive",
     "date": "2027-11-24",
@@ -41422,6 +41383,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 416343059,
+    "title": "Wylhelm",
+    "date": "2027-11-24",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-10"
   },
   {
     "id": 363656777,
