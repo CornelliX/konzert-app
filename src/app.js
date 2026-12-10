@@ -666,7 +666,7 @@ const SETTINGS_GUIDE = [
   ['Events', [
     ['Überblick', 'Alle Konzerte und Partys in Berlin und Leipzig, nach Datum sortiert.'],
     ['Filtern und suchen', 'Nach Stadt und Location filtern, über die Suchleiste suchen (z. B. nach einem Künstler). Über der Liste steht, wie viele Events passen.'],
-    ['Suche leert sich selbst', 'Gibt es keinen Treffer, fragt die App „In Radar übernehmen?“: „Ja“ setzt den Künstler auf Deine Radar-Liste (Anmeldung nötig), „Nein“ leert das Suchfeld und zeigt wieder alle Events. Gibt es Treffer, wird das Suchfeld geleert, sobald Du ein Event vormerkst oder „Bin dabei“ wählst, oder wenn Du 8 Sekunden lang nichts tippst oder berührst.'],
+    ['Suche leert sich selbst', 'Gibt es keinen Treffer, fragt die App „In Radar übernehmen?“: „Ja“ setzt den Künstler auf Deine Radar-Liste (Anmeldung nötig), „Nein“ leert das Suchfeld und zeigt wieder alle Events. Steht er dort schon, sagt sie Dir das. Gibt es Treffer, wird das Suchfeld geleert, sobald Du ein Event vormerkst oder „Bin dabei“ wählst, oder wenn Du 8 Sekunden lang nichts tippst oder berührst.'],
     ['Hilfe und Tipp', 'Der Knopf „? Hilfe“ über der Filterleiste zeigt diese Anleitung. Den einmaligen Tipp oben in der Liste schließt Du mit ×.'],
     ['Doppeltipp', 'Doppeltipp auf den Reiter „Events“ springt in der Liste ganz nach oben. Die Liste lädt beim Scrollen von selbst weiter und endet beim letzten Event.'],
     ['Karte wischen', 'Nach links wischen: {herz} „Vormerken“ oder {haken} „Bin dabei“ auswählen, nochmal wählen nimmt es zurück. Unten erscheint kurz „Rückgängig“.'],
@@ -2147,6 +2147,14 @@ function armSearchAutoClear() {
 // Selbst eingetippte Suche ohne Treffer: anbieten, den Artist ins Radar zu übernehmen (Events und Kalender)
 function searchMissHtml() {
   if (!searchTyped || !filters.search || searchHasHits()) return ''
+  const known = radar.find(r => sameName(r.artist, filters.search))
+  if (known) {
+    return `<div class="glass rounded-2xl p-5 mb-5 text-center" role="status">
+      <p class="text-sm" style="color:rgba(255,255,255,0.75); overflow-wrap:anywhere;">„${esc(known.artist)}“</p>
+      <p class="syne font-semibold text-white" style="margin-top:8px;">Nicht gefunden, steht schon im Radar</p>
+      <button type="button" data-search-radar="nein" class="btn-glass rounded-xl syne text-sm font-semibold text-white" style="min-height:44px; min-width:96px; margin-top:16px;">OK</button>
+    </div>`
+  }
   return `<div class="glass rounded-2xl p-5 mb-5 text-center" role="status">
       <p class="text-sm" style="color:rgba(255,255,255,0.75); overflow-wrap:anywhere;">„${esc(filters.search)}“ wurde nicht gefunden.</p>
       <p class="syne font-semibold text-white" style="margin-top:8px;">In Radar übernehmen?</p>
