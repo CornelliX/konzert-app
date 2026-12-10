@@ -160,6 +160,8 @@ function onGlobalClick(e) {
     updateView(true)
     return
   }
+  const miss = t.closest?.('[data-search-radar]')
+  if (miss) { answerSearchMiss(miss); return }
   const tip = t.closest?.('[data-dismiss-tip]')
   if (tip) { saveData('tipSeen', true); tip.closest('[data-first-tip]')?.remove(); return }
   if (t.closest?.('[data-open-help]')) openHelp()
@@ -664,7 +666,7 @@ const SETTINGS_GUIDE = [
   ['Events', [
     ['Überblick', 'Alle Konzerte und Partys in Berlin und Leipzig, nach Datum sortiert.'],
     ['Filtern und suchen', 'Nach Stadt und Location filtern, über die Suchleiste suchen (z. B. nach einem Künstler). Über der Liste steht, wie viele Events passen.'],
-    ['Suche leert sich selbst', 'Gibt es keinen Treffer, verschwindet der Suchbegriff nach 2 Sekunden. Gibt es Treffer, wird das Suchfeld geleert, sobald Du ein Event vormerkst oder „Bin dabei“ wählst, oder wenn Du 8 Sekunden lang nichts tippst oder berührst.'],
+    ['Suche leert sich selbst', 'Gibt es keinen Treffer, fragt die App „In Radar übernehmen?“: „Ja“ setzt den Künstler auf Deine Radar-Liste (Anmeldung nötig), „Nein“ leert das Suchfeld und zeigt wieder alle Events. Gibt es Treffer, wird das Suchfeld geleert, sobald Du ein Event vormerkst oder „Bin dabei“ wählst, oder wenn Du 8 Sekunden lang nichts tippst oder berührst.'],
     ['Hilfe und Tipp', 'Der Knopf „? Hilfe“ über der Filterleiste zeigt diese Anleitung. Den einmaligen Tipp oben in der Liste schließt Du mit ×.'],
     ['Doppeltipp', 'Doppeltipp auf den Reiter „Events“ springt in der Liste ganz nach oben. Die Liste lädt beim Scrollen von selbst weiter und endet beim letzten Event.'],
     ['Karte wischen', 'Nach links wischen: {herz} „Vormerken“ oder {haken} „Bin dabei“ auswählen, nochmal wählen nimmt es zurück. Unten erscheint kurz „Rückgängig“.'],
@@ -1144,6 +1146,8 @@ function renderGroupedEvents() {
   const hasMore = future.length > filtered.length
   const groups = groupEventList(filtered, today)
   if (groups.length === 0) {
+    const miss = searchMissHtml()
+    if (miss) return miss
     return `<div class="text-center py-20" style="color:rgba(255,255,255,0.6);"><p class="syne text-2xl mb-2">—</p><p class="text-sm">Keine Events gefunden.</p>${(filters.search || filters.locationId !== 'alle') ? `<button data-reset-filters class="btn-glass rounded-xl syne text-sm font-semibold" style="height:44px; padding:0 22px; margin-top:18px; color:white;">Filter zurücksetzen</button>` : ''}</div>`
   }
   return `
@@ -1295,6 +1299,7 @@ function renderCalendarContent() {
   const filtered = filters.dates.length > 0 ? filteredAll.filter(e => filters.dates.includes(e.date)) : []
 
   return `
+    ${searchMissHtml()}
     <div class="glass rounded-2xl p-5 mb-5" style="position:relative; z-index:1;">
       <div class="flex items-center justify-between mb-5">
         <button data-cal-prev aria-label="Vorheriger Monat" class="btn-glass w-11 h-11 rounded-xl flex items-center justify-center text-slate-300 hover:text-white">‹</button>
@@ -2119,13 +2124,11 @@ function renderModals() {
 
 
 // ── Suchfeld leert sich selbst (nur bei einer selbst eingetippten Suche) ─────────────────────────
-// Ohne Treffer nach 2 s, mit Treffern nach 8 s ohne Eingabe/Berührung, und sofort nachdem der Nutzer aus den
+// Mit Treffern nach 8 s ohne Eingabe/Berührung (ohne Treffer fragt searchMissHtml stattdessen "In Radar übernehmen?"), und sofort nachdem der Nutzer aus den
 // Treffern ein Event vorgemerkt bzw. "Bin dabei" gewählt hat. Eine Suche, die die App selbst setzt (Sprung vom
 // Radar zu einem Event, siehe focusEvent), bleibt stehen - dort soll das angesprungene Event sichtbar bleiben.
-const SEARCH_MISS_CLEAR_MS = 2000
 const SEARCH_IDLE_CLEAR_MS = 8000
 let searchAutoClearTimer = null
-let searchClearMs = 0
 let searchTyped = false
 
 function searchHasHits() {
@@ -2134,12 +2137,35 @@ function searchHasHits() {
   return getFilteredEvents().some(e => new Date(e.date + 'T12:00:00') >= today)
 }
 
-// recheck: Treffer neu bestimmen (nach jeder Suche); sonst nur den Zeitgeber neu starten (nach Nutzeraktivität)
-function armSearchAutoClear(recheck = true) {
+function armSearchAutoClear() {
   clearTimeout(searchAutoClearTimer)
   if (!searchTyped || !filters.search) return
-  if (recheck) searchClearMs = searchHasHits() ? SEARCH_IDLE_CLEAR_MS : SEARCH_MISS_CLEAR_MS
-  searchAutoClearTimer = setTimeout(clearTypedSearch, searchClearMs)
+  // Treffer erst beim Ablauf prüfen: Stadt/Location können sich inzwischen geändert haben
+  searchAutoClearTimer = setTimeout(() => { if (searchHasHits()) clearTypedSearch() }, SEARCH_IDLE_CLEAR_MS)
+}
+
+// Selbst eingetippte Suche ohne Treffer: anbieten, den Artist ins Radar zu übernehmen (Events und Kalender)
+function searchMissHtml() {
+  if (!searchTyped || !filters.search || searchHasHits()) return ''
+  return `<div class="glass rounded-2xl p-5 mb-5 text-center" role="status">
+      <p class="text-sm" style="color:rgba(255,255,255,0.75); overflow-wrap:anywhere;">„${esc(filters.search)}“ wurde nicht gefunden.</p>
+      <p class="syne font-semibold text-white" style="margin-top:8px;">In Radar übernehmen?</p>
+      <div style="display:flex; justify-content:center; gap:12px; margin-top:16px;">
+        <button type="button" data-search-radar="ja" class="rounded-xl syne text-sm font-semibold text-white" style="background:linear-gradient(135deg, rgba(99,102,241,0.7), rgba(168,85,247,0.7)); border:1px solid rgba(99,102,241,0.3); min-height:44px; min-width:96px;">Ja</button>
+        <button type="button" data-search-radar="nein" class="btn-glass rounded-xl syne text-sm font-semibold text-white" style="min-height:44px; min-width:96px;">Nein</button>
+      </div>
+    </div>`
+}
+
+async function answerSearchMiss(btn) {
+  if (btn.dataset.searchRadar === 'nein') { clearTypedSearch(); return }
+  if (!currentUser) { alert('Bitte zuerst mit E-Mail anmelden.'); return }
+  const search = filters.search, artist = stripEdgeEmoji(search)
+  if (!artist) return
+  btn.disabled = true
+  if (radar.some(r => sameName(r.artist, artist))) showToast('📡 Steht schon im Radar', artist)
+  else if (await addHistoryArtistToRadar(artist) === false) { btn.disabled = false; return }
+  if (filters.search === search) clearTypedSearch()
 }
 
 function clearTypedSearch() {
@@ -2184,10 +2210,10 @@ function attachFilterBarEvents() {
   let searchDebounceTimer = null
   const commitSearch = (keepFocus = false) => {
     clearTimeout(searchDebounceTimer)
-    filters.search = searchInput ? searchInput.value : ''
+    filters.search = searchInput ? searchInput.value.trim() : ''
     if (!keepFocus) searchInput?.blur()
-    updateView(false)
     searchTyped = !!filters.search
+    updateView(false)
     armSearchAutoClear()
   }
   searchInput?.addEventListener('input', (e) => {
@@ -2200,10 +2226,10 @@ function attachFilterBarEvents() {
     if (e.key === 'Enter') { e.preventDefault(); commitSearch() }
   })
   document.getElementById('settings-open')?.addEventListener('click', () => openSettingsModal())
-  // Jede Eingabe oder Berührung startet die 8 Sekunden neu (nur wenn die Suche Treffer hat; ohne Treffer bleibt es bei 2 s)
+  // Jede Eingabe oder Berührung startet die 8 Sekunden neu
   if (!searchActivityBound) {
     searchActivityBound = true
-    const onActivity = () => { if (searchTyped && searchClearMs === SEARCH_IDLE_CLEAR_MS) armSearchAutoClear(false) }
+    const onActivity = () => { if (searchTyped) armSearchAutoClear() }
     for (const type of ['touchstart', 'pointerdown', 'keydown', 'scroll']) document.addEventListener(type, onActivity, { passive: true, capture: true })
   }
   // preventDefault auf mousedown verhindert, dass der Tap den Fokus kurz vom Input wegnimmt -
@@ -2808,6 +2834,7 @@ async function addHistoryArtistToRadar(artist) {
     showToast('📡 Zum Radar hinzugefügt', artist)
   } else {
     showToast('Fehler', 'Konnte nicht zum Radar hinzugefügt werden.')
+    return false
   }
 }
 
