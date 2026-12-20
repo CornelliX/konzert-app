@@ -3598,6 +3598,15 @@ async function main() {
     if (r.status === 'fulfilled') allEvents = allEvents.concat(r.value)
   }
 
+  // Uber Arena blockt GitHub-Server (HTTP 406): dann gelten die Termine, die lokal per
+  // `node scrape.js uberarena` geholt und als uberarena.json eingecheckt wurden
+  if (!allEvents.some(e => e.source === 'uberarena')) {
+    try {
+      const local = JSON.parse(fs.readFileSync(join(__dirname2, 'uberarena.json'), 'utf-8')).filter(e => e.date >= today())
+      if (local.length) { console.log(`  ⚠️  Uber Arena: ${local.length} Events aus uberarena.json (lokal geholt)`); allEvents = allEvents.concat(local) }
+    } catch (e) {}
+  }
+
   // Venues die 0 Events lieferten: aus letztem Snapshot nachladen (CI-IP-Blockierung)
   // Trinity zählt nicht: es meldet einzelne Shows fremder Venues mit - sonst gälte ein Venue schon
   // als gescraped, wenn nur Trinity ein paar Events liefert, und das volle Programm käme nicht aus dem Snapshot
@@ -3773,4 +3782,9 @@ allEvents = allEvents.map(e => ({ id: stableId(e.date + '|' + e.title + '|' + e.
   fs.writeFileSync(outPath, JSON.stringify(allEvents, null, 2), 'utf-8')
   console.log(`\n✅ Fertig! ${allEvents.length} Events gespeichert → public/events.json`)
 }
-main().catch(console.error)
+if (process.argv[2] === 'uberarena') {
+  // Nur Uber Arena holen (läuft auf einem normalen Rechner, nicht in CI) und als uberarena.json speichern
+  const ev = await scrapeUberArena()
+  if (!ev.length) { console.log('Keine Events, uberarena.json bleibt unverändert'); process.exit(1) }
+  fs.writeFileSync(join(__dirname2, 'uberarena.json'), JSON.stringify(ev, null, 2), 'utf-8')
+} else main().catch(console.error)
