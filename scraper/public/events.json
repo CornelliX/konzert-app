@@ -605,26 +605,6 @@
     "addedAt": "2026-11-01"
   },
   {
-    "id": 372020866,
-    "title": "mitte - elektronisches zur nacht - die reihe",
-    "date": "2026-12-23",
-    "time": "21:00",
-    "locationId": 20,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-8.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-11-07",
-    "bandInfo": {
-      "genre": "Dance",
-      "text": "",
-      "wiki": "",
-      "land": "Südkorea",
-      "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
-    }
-  },
-  {
     "id": 506813876,
     "title": "Seksendört - Live 2026",
     "date": "2026-12-23",
@@ -649,6 +629,26 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 372020866,
+    "title": "mitte - elektronisches zur nacht - die reihe",
+    "date": "2026-12-23",
+    "time": "21:00",
+    "locationId": 20,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-8.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-11-07",
+    "bandInfo": {
+      "genre": "Dance",
+      "text": "",
+      "wiki": "",
+      "land": "Südkorea",
+      "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
+    }
   },
   {
     "id": 1018905440,
@@ -788,19 +788,6 @@
     "addedAt": "2026-12-03"
   },
   {
-    "id": 821251005,
-    "title": "House of Giving",
-    "date": "2026-12-25",
-    "time": "21:00",
-    "locationId": 53,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://club.ritterbutzke.com/event/251226-HouseofGiving",
-    "spotifyUrl": "",
-    "source": "ritterbutzke",
-    "addedAt": "2026-11-03"
-  },
-  {
     "id": 1307393001,
     "title": "Invitation Quartett mit Hahn / Di Puccio / Bottiglieri / Marcelli",
     "date": "2026-12-25",
@@ -812,6 +799,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 821251005,
+    "title": "House of Giving",
+    "date": "2026-12-25",
+    "time": "21:00",
+    "locationId": 53,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://club.ritterbutzke.com/event/251226-HouseofGiving",
+    "spotifyUrl": "",
+    "source": "ritterbutzke",
+    "addedAt": "2026-11-03"
   },
   {
     "id": 2120371372,
@@ -1390,19 +1390,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 1645998047,
-    "title": "HOTARU + Mirco Magnani & Valentina Bardazzi + Jurassique Parque (DJ-Set)",
-    "date": "2026-12-28",
-    "time": "20:00",
-    "locationId": 12,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://madameclaude.de/event/hotaru-mirco-magnani-valentina-bardazzijurassique-parque-dj-set/",
-    "spotifyUrl": "",
-    "source": "madameclaude",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 964967485,
     "title": "Loki & Dr. H live",
     "date": "2026-12-28",
@@ -1467,6 +1454,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/5yNrjeJnyfNVCSWIzTDC0v"
     }
+  },
+  {
+    "id": 1645998047,
+    "title": "HOTARU + Mirco Magnani & Valentina Bardazzi + Jurassique Parque (DJ-Set)",
+    "date": "2026-12-28",
+    "time": "20:00",
+    "locationId": 12,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://madameclaude.de/event/hotaru-mirco-magnani-valentina-bardazzijurassique-parque-dj-set/",
+    "spotifyUrl": "",
+    "source": "madameclaude",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 820862807,
@@ -1653,19 +1653,6 @@
     }
   },
   {
-    "id": 291041555,
-    "title": "GELEE (GER) & LYNT (GER) live @ Ilses Erika + A DISCO (80s vs. Italo Disco)",
-    "date": "2026-12-29",
-    "time": "20:30",
-    "locationId": 20,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/gelee-ger-lynt-ger-live-ilses-erika-a-disco-80s-vs-italo-disco.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-11-07"
-  },
-  {
     "id": 1248891027,
     "title": "17 Hippies",
     "date": "2026-12-29",
@@ -1677,6 +1664,19 @@
     "spotifyUrl": "",
     "source": "kesselhaus",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": 291041555,
+    "title": "GELEE (GER) & LYNT (GER) live @ Ilses Erika + A DISCO (80s vs. Italo Disco)",
+    "date": "2026-12-29",
+    "time": "20:30",
+    "locationId": 20,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/gelee-ger-lynt-ger-live-ilses-erika-a-disco-80s-vs-italo-disco.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-11-07"
   },
   {
     "id": 1760531462,
@@ -1830,19 +1830,6 @@
     }
   },
   {
-    "id": 1471677185,
-    "title": "Troy Mytea (DJ-Set)",
-    "date": "2026-12-30",
-    "time": "20:00",
-    "locationId": 12,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://madameclaude.de/event/troy-mytea-dj-set-2/",
-    "spotifyUrl": "",
-    "source": "madameclaude",
-    "addedAt": "2026-11-28"
-  },
-  {
     "id": 1301155114,
     "title": "Matti Klein Soul Trio",
     "date": "2026-12-30",
@@ -1893,6 +1880,19 @@
     "spotifyUrl": "",
     "source": "peter-edel",
     "addedAt": "2026-11-01"
+  },
+  {
+    "id": 1471677185,
+    "title": "Troy Mytea (DJ-Set)",
+    "date": "2026-12-30",
+    "time": "20:00",
+    "locationId": 12,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://madameclaude.de/event/troy-mytea-dj-set-2/",
+    "spotifyUrl": "",
+    "source": "madameclaude",
+    "addedAt": "2026-11-28"
   },
   {
     "id": 1590928791,
@@ -2181,19 +2181,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 886720070,
-    "title": "Baile Trama NYE – Lark & Fitzroy",
-    "date": "2026-12-31",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/baile-trama-nye/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-18"
-  },
-  {
     "id": 2105140934,
     "title": "Zig Zag Silvesterparty - Mike Russells Funky Soul Kitchen",
     "date": "2026-12-31",
@@ -2220,17 +2207,17 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 366892765,
-    "title": "SILVESTER IM ILSES ERIKA – Vorprogramm mit THE GOLDEN STALLONES (live) und Party mit dem Ilses Erika DJ-Team!",
+    "id": 886720070,
+    "title": "Baile Trama NYE – Lark & Fitzroy",
     "date": "2026-12-31",
-    "time": "21:00",
-    "locationId": 20,
-    "type": "party",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "konzert",
     "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/silvester-im-ilses-erika-vorprogramm-mit-the-golden-stallones-live-und-party-mit-dem-ilses-erika-dj-team.html",
+    "ticketUrl": "https://larkberlin.com/event/baile-trama-nye/",
     "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-11-07"
+    "source": "lark",
+    "addedAt": "2026-11-18"
   },
   {
     "id": 149727039,
@@ -2291,6 +2278,19 @@
     "addedAt": "2026-11-06"
   },
   {
+    "id": 366892765,
+    "title": "SILVESTER IM ILSES ERIKA – Vorprogramm mit THE GOLDEN STALLONES (live) und Party mit dem Ilses Erika DJ-Team!",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "locationId": 20,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/silvester-im-ilses-erika-vorprogramm-mit-the-golden-stallones-live-und-party-mit-dem-ilses-erika-dj-team.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-11-07"
+  },
+  {
     "id": 1008455102,
     "title": "KREUZBERG CALLING - SILVESTER SAUSE",
     "date": "2026-12-31",
@@ -2330,6 +2330,19 @@
     "addedAt": "2026-11-21"
   },
   {
+    "id": 2097033918,
+    "title": "Silvesterparty Independent Tanzparty",
+    "date": "2026-12-31",
+    "time": "22:00",
+    "locationId": 61,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://www.facebook.com/events/1164504379457332",
+    "spotifyUrl": "",
+    "source": "dunckerclub",
+    "addedAt": "2026-11-15"
+  },
+  {
     "id": 1963724765,
     "title": "Hippie New Year",
     "date": "2026-12-31",
@@ -2354,19 +2367,6 @@
     "spotifyUrl": "",
     "source": "ritterbutzke",
     "addedAt": "2026-11-20"
-  },
-  {
-    "id": 2097033918,
-    "title": "Silvesterparty Independent Tanzparty",
-    "date": "2026-12-31",
-    "time": "22:00",
-    "locationId": 61,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://www.facebook.com/events/1164504379457332",
-    "spotifyUrl": "",
-    "source": "dunckerclub",
-    "addedAt": "2026-11-15"
   },
   {
     "id": 952980880,
@@ -2434,19 +2434,6 @@
     "addedAt": "2026-08-17"
   },
   {
-    "id": 1231315314,
-    "title": "Oberst Panizza (DJ-Set)",
-    "date": "2027-01-01",
-    "time": "20:00",
-    "locationId": 12,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://madameclaude.de/event/oberst-panizza-dj-set-9/",
-    "spotifyUrl": "",
-    "source": "madameclaude",
-    "addedAt": "2026-11-15"
-  },
-  {
     "id": 1408200910,
     "title": "BRAUSEBOYS: AUF NIMMERWIEDERSEHEN 2026 – 20:00 Uhr",
     "date": "2027-01-01",
@@ -2458,6 +2445,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1231315314,
+    "title": "Oberst Panizza (DJ-Set)",
+    "date": "2027-01-01",
+    "time": "20:00",
+    "locationId": 12,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://madameclaude.de/event/oberst-panizza-dj-set-9/",
+    "spotifyUrl": "",
+    "source": "madameclaude",
+    "addedAt": "2026-11-15"
   },
   {
     "id": 1557871766,
@@ -2544,19 +2544,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 2042322331,
-    "title": "Khanh (DJ-Set)",
-    "date": "2027-01-02",
-    "time": "20:00",
-    "locationId": 12,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://madameclaude.de/event/khanh-dj-set/",
-    "spotifyUrl": "",
-    "source": "madameclaude",
-    "addedAt": "2026-11-15"
-  },
-  {
     "id": 1862072465,
     "title": "BRAUSEBOYS: AUF NIMMERWIEDERSEHEN 2026 – 20:00 Uhr",
     "date": "2027-01-02",
@@ -2568,6 +2555,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 2042322331,
+    "title": "Khanh (DJ-Set)",
+    "date": "2027-01-02",
+    "time": "20:00",
+    "locationId": 12,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://madameclaude.de/event/khanh-dj-set/",
+    "spotifyUrl": "",
+    "source": "madameclaude",
+    "addedAt": "2026-11-15"
   },
   {
     "id": 683561701,
@@ -2896,6 +2896,19 @@
     }
   },
   {
+    "id": 2058264077,
+    "title": "BRAUSEBOYS: AUF NIMMERWIEDERSEHEN 2026 – 20:00 Uhr",
+    "date": "2027-01-06",
+    "time": "20:00",
+    "locationId": 62,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://kunstfabrik-schlot.de/event/brauseboys-auf-nimmerwiedersehen-2026-2000-uhr-4/",
+    "spotifyUrl": "",
+    "source": "kunstfabrik-schlot",
+    "addedAt": "2026-11-20"
+  },
+  {
     "id": 676333585,
     "title": "Music Quiz",
     "date": "2027-01-06",
@@ -2909,17 +2922,17 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 2058264077,
-    "title": "BRAUSEBOYS: AUF NIMMERWIEDERSEHEN 2026 – 20:00 Uhr",
+    "id": 1998185581,
+    "title": "Eden Cami",
     "date": "2027-01-06",
-    "time": "20:00",
-    "locationId": 62,
+    "time": "21:00",
+    "locationId": 9,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://kunstfabrik-schlot.de/event/brauseboys-auf-nimmerwiedersehen-2026-2000-uhr-4/",
+    "ticketUrl": "https://www.wildatheartberlin.de/concerts.php",
     "spotifyUrl": "",
-    "source": "kunstfabrik-schlot",
-    "addedAt": "2026-11-20"
+    "source": "wildatheart",
+    "addedAt": "2026-10-21"
   },
   {
     "id": 875981028,
@@ -2940,19 +2953,6 @@
       "land": "Südkorea",
       "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
     }
-  },
-  {
-    "id": 1998185581,
-    "title": "Eden Cami",
-    "date": "2027-01-06",
-    "time": "21:00",
-    "locationId": 9,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.wildatheartberlin.de/concerts.php",
-    "spotifyUrl": "",
-    "source": "wildatheart",
-    "addedAt": "2026-10-21"
   },
   {
     "id": 1790077791,
@@ -3275,19 +3275,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 1309940652,
-    "title": "ADAM FROST + MATTAM + EMMANUELLE 5 (DJ-Set)",
-    "date": "2027-01-08",
-    "time": "20:00",
-    "locationId": 12,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://madameclaude.de/event/adam-frost-mattam-emmanuelle-5-dj-set/",
-    "spotifyUrl": "",
-    "source": "madameclaude",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1929045675,
     "title": "Mike Leon Grosch",
     "date": "2027-01-08",
@@ -3312,6 +3299,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1309940652,
+    "title": "ADAM FROST + MATTAM + EMMANUELLE 5 (DJ-Set)",
+    "date": "2027-01-08",
+    "time": "20:00",
+    "locationId": 12,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://madameclaude.de/event/adam-frost-mattam-emmanuelle-5-dj-set/",
+    "spotifyUrl": "",
+    "source": "madameclaude",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 1709555282,
@@ -4198,19 +4198,6 @@
     "addedAt": "2026-12-10"
   },
   {
-    "id": 780112313,
-    "title": "Hatipoğlu X Sarıgöl Duo + Peter Cusack + Filipe Moreno + Forrest Gimp (DJ-Set)",
-    "date": "2027-01-11",
-    "time": "20:00",
-    "locationId": 12,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://madameclaude.de/event/hatipoglu-x-sarigol-duo-peter-cusack-filipe-moreno-forrest-gimp-dj-set/",
-    "spotifyUrl": "",
-    "source": "madameclaude",
-    "addedAt": "2026-11-28"
-  },
-  {
     "id": 1063940806,
     "title": "U.D.O.",
     "date": "2027-01-11",
@@ -4228,6 +4215,19 @@
       "text": "U.D.O. ist eine deutsche Heavy-Metal-Band, benannt nach deren Sänger Udo Dirkschneider.",
       "wiki": "https://www.last.fm/music/U.D.O."
     }
+  },
+  {
+    "id": 780112313,
+    "title": "Hatipoğlu X Sarıgöl Duo + Peter Cusack + Filipe Moreno + Forrest Gimp (DJ-Set)",
+    "date": "2027-01-11",
+    "time": "20:00",
+    "locationId": 12,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://madameclaude.de/event/hatipoglu-x-sarigol-duo-peter-cusack-filipe-moreno-forrest-gimp-dj-set/",
+    "spotifyUrl": "",
+    "source": "madameclaude",
+    "addedAt": "2026-11-28"
   },
   {
     "id": 1410383953,
@@ -4287,26 +4287,6 @@
     "spotifyUrl": "",
     "source": "ilseserika",
     "addedAt": "2026-12-09"
-  },
-  {
-    "id": 925112401,
-    "title": "Orden Ogan",
-    "date": "2027-01-12",
-    "time": "19:00",
-    "locationId": 29,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.kesselhaus.net/de/calendar/-OglEjFLhykTpmEqlg5j",
-    "spotifyUrl": "",
-    "source": "kesselhaus",
-    "addedAt": "2026-12-20",
-    "bandInfo": {
-      "genre": "Power Metal · Folk Metal",
-      "text": "Orden Ogan ist eine Power- und Folk-Metal-Band, die im Jahr 1996 in Arnsberg, Nordrhein-Westfalen, gegründet wurde.",
-      "wiki": "https://de.wikipedia.org/wiki/Orden_Ogan",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/3t5X2CVDf5mrlIx1SdvWYM"
-    }
   },
   {
     "id": 2113738104,
@@ -4564,39 +4544,6 @@
     }
   },
   {
-    "id": 1058307223,
-    "title": "Frohes Altes Neues oder Hangover Party",
-    "date": "2027-01-13",
-    "time": "20:30",
-    "locationId": 29,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://www.kesselhaus.net/de/calendar/-P6-WWHvsXmiyjJURqQK",
-    "spotifyUrl": "",
-    "source": "kesselhaus",
-    "addedAt": "2026-12-20"
-  },
-  {
-    "id": 1892857984,
-    "title": "mitte - elektronisches zur nacht - die reihe",
-    "date": "2027-01-13",
-    "time": "21:00",
-    "locationId": 20,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-10.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-09",
-    "bandInfo": {
-      "genre": "Dance",
-      "text": "",
-      "wiki": "",
-      "land": "Südkorea",
-      "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
-    }
-  },
-  {
     "id": 689143497,
     "title": "Shahak Shapira | CROWDSOURCED – 100% improvisiert | LEIPZIG | DEUTSCH",
     "date": "2027-01-13",
@@ -4640,6 +4587,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Diego_Pi%C3%B1era",
       "land": "Uruguay",
       "spotify": ""
+    }
+  },
+  {
+    "id": 1892857984,
+    "title": "mitte - elektronisches zur nacht - die reihe",
+    "date": "2027-01-13",
+    "time": "21:00",
+    "locationId": 20,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-10.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-12-09",
+    "bandInfo": {
+      "genre": "Dance",
+      "text": "",
+      "wiki": "",
+      "land": "Südkorea",
+      "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
     }
   },
   {
@@ -4820,19 +4787,6 @@
     }
   },
   {
-    "id": 1742236725,
-    "title": "Open Mic L. J. Fox + Gerardo Moncada (DJ-Set)",
-    "date": "2027-01-14",
-    "time": "20:00",
-    "locationId": 12,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://madameclaude.de/event/open-mic-l-j-fox-gerardo-moncada-dj-set-2/",
-    "spotifyUrl": "",
-    "source": "madameclaude",
-    "addedAt": "2026-11-28"
-  },
-  {
     "id": 315524591,
     "title": "Lawrence Fields Supersonic Trio",
     "date": "2027-01-14",
@@ -4877,6 +4831,19 @@
     "spotifyUrl": "",
     "source": "rbb-sendesaal",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": 1742236725,
+    "title": "Open Mic L. J. Fox + Gerardo Moncada (DJ-Set)",
+    "date": "2027-01-14",
+    "time": "20:00",
+    "locationId": 12,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://madameclaude.de/event/open-mic-l-j-fox-gerardo-moncada-dj-set-2/",
+    "spotifyUrl": "",
+    "source": "madameclaude",
+    "addedAt": "2026-11-28"
   },
   {
     "id": 1078638515,
@@ -5135,19 +5102,6 @@
     "addedAt": "2026-11-18"
   },
   {
-    "id": 774663881,
-    "title": "Boris Grebenshchikov und die Band Aquarium",
-    "date": "2027-01-15",
-    "time": "20:00",
-    "locationId": 29,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://www.kesselhaus.net/de/calendar/-P8UuoPRNENqDXhL8CMn",
-    "spotifyUrl": "",
-    "source": "kesselhaus",
-    "addedAt": "2026-12-20"
-  },
-  {
     "id": 817811970,
     "title": "Arcadius Didavi Quartet",
     "date": "2027-01-15",
@@ -5233,19 +5187,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 531978597,
-    "title": "RETURN OF THE PROPELLAS: CARAMBRELLAS RECORDS NIGHT x ILSES ERIKA",
-    "date": "2027-01-15",
-    "time": "21:00",
-    "locationId": 20,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/return-of-the-propellas-carambrellas-records-night-x-ilses-erika.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1219922202,
     "title": "Eight Piece Box + Pornscars",
     "date": "2027-01-15",
@@ -5277,6 +5218,19 @@
       "land": "Deutschland",
       "spotify": ""
     }
+  },
+  {
+    "id": 531978597,
+    "title": "RETURN OF THE PROPELLAS: CARAMBRELLAS RECORDS NIGHT x ILSES ERIKA",
+    "date": "2027-01-15",
+    "time": "21:00",
+    "locationId": 20,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/return-of-the-propellas-carambrellas-records-night-x-ilses-erika.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 1179073187,
@@ -6103,19 +6057,6 @@
     "addedAt": "2026-11-20"
   },
   {
-    "id": 2008174408,
-    "title": "SHE KNEW SHE WAS NOBODY’S MEAT -  Feministische Lesereihe im Ilses Erika",
-    "date": "2027-01-19",
-    "time": "19:00",
-    "locationId": 20,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/she-knew-she-was-nobody-s-meat-feministische-lesereihe-im-ilses-erika.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 965611260,
     "title": "ZAQ Medienquiz",
     "date": "2027-01-19",
@@ -6127,6 +6068,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": 2008174408,
+    "title": "SHE KNEW SHE WAS NOBODY’S MEAT -  Feministische Lesereihe im Ilses Erika",
+    "date": "2027-01-19",
+    "time": "19:00",
+    "locationId": 20,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/she-knew-she-was-nobody-s-meat-feministische-lesereihe-im-ilses-erika.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 1169709524,
@@ -6399,6 +6353,19 @@
     "addedAt": "2026-11-02"
   },
   {
+    "id": 1640476213,
+    "title": "Undead Abuelas",
+    "date": "2027-01-20",
+    "time": "21:00",
+    "locationId": 9,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.wildatheartberlin.de/concerts.php",
+    "spotifyUrl": "",
+    "source": "wildatheart",
+    "addedAt": "2026-09-22"
+  },
+  {
     "id": 366729700,
     "title": "mitte - elektronisches zur nacht - die reihe",
     "date": "2027-01-20",
@@ -6417,19 +6384,6 @@
       "land": "Südkorea",
       "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
     }
-  },
-  {
-    "id": 1640476213,
-    "title": "Undead Abuelas",
-    "date": "2027-01-20",
-    "time": "21:00",
-    "locationId": 9,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.wildatheartberlin.de/concerts.php",
-    "spotifyUrl": "",
-    "source": "wildatheart",
-    "addedAt": "2026-09-22"
   },
   {
     "id": 1770275707,
@@ -6805,19 +6759,6 @@
     }
   },
   {
-    "id": 1538622104,
-    "title": "a night and a day double ep release party",
-    "date": "2027-01-22",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/a-night-and-a-day-double-ep-release-party/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-12-03"
-  },
-  {
     "id": 927293875,
     "title": "SingAlong",
     "date": "2027-01-22",
@@ -6842,6 +6783,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 1538622104,
+    "title": "a night and a day double ep release party",
+    "date": "2027-01-22",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/a-night-and-a-day-double-ep-release-party/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-12-03"
   },
   {
     "id": 252747496,
@@ -7250,26 +7204,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 24615471,
-    "title": "Sainte Vie",
-    "date": "2027-01-23",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/sainte-vie/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Deep House · Downtempo · Electronic",
-      "text": "Musiker*in aus Ciudad de México.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/30oVwXZSlElygdNpcUIFBk"
-    }
-  },
-  {
     "id": 931200945,
     "title": "Karli Comedy Show",
     "date": "2027-01-23",
@@ -7320,6 +7254,26 @@
     "spotifyUrl": "",
     "source": "taeubchenthal",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 24615471,
+    "title": "Sainte Vie",
+    "date": "2027-01-23",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/sainte-vie/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Deep House · Downtempo · Electronic",
+      "text": "Musiker*in aus Ciudad de México.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/30oVwXZSlElygdNpcUIFBk"
+    }
   },
   {
     "id": 1373439350,
@@ -8072,19 +8026,6 @@
     "addedAt": "2026-12-03"
   },
   {
-    "id": 1385451248,
-    "title": "Chris Conde",
-    "date": "2027-01-27",
-    "time": "19:30",
-    "locationId": 50,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#chris-conde",
-    "spotifyUrl": "",
-    "source": "nbl",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 1884360819,
     "title": "André Rieu",
     "date": "2027-01-27",
@@ -8103,6 +8044,19 @@
       "land": "Niederlande",
       "spotify": "https://open.spotify.com/artist/3hJv5p2HwekJysNB2NDnEC"
     }
+  },
+  {
+    "id": 1385451248,
+    "title": "Chris Conde",
+    "date": "2027-01-27",
+    "time": "19:30",
+    "locationId": 50,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#chris-conde",
+    "spotifyUrl": "",
+    "source": "nbl",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 568272910,
@@ -8204,26 +8158,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 1088544195,
-    "title": "mitte - elektronisches zur nacht - die reihe",
-    "date": "2027-01-27",
-    "time": "21:00",
-    "locationId": 20,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-11.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-09",
-    "bandInfo": {
-      "genre": "Dance",
-      "text": "",
-      "wiki": "",
-      "land": "Südkorea",
-      "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
-    }
-  },
-  {
     "id": 1498343900,
     "title": "Lowmind",
     "date": "2027-01-27",
@@ -8257,6 +8191,26 @@
     "addedAt": "2026-11-20"
   },
   {
+    "id": 1088544195,
+    "title": "mitte - elektronisches zur nacht - die reihe",
+    "date": "2027-01-27",
+    "time": "21:00",
+    "locationId": 20,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-11.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-12-09",
+    "bandInfo": {
+      "genre": "Dance",
+      "text": "",
+      "wiki": "",
+      "land": "Südkorea",
+      "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
+    }
+  },
+  {
     "id": 1277857242,
     "title": "EMERGENZA BERLIN",
     "date": "2027-01-28",
@@ -8283,19 +8237,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 513136070,
-    "title": "NERD QUIZ",
-    "date": "2027-01-28",
-    "time": "19:00",
-    "locationId": 20,
-    "type": "sonstige",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/nerd-quiz.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1838151942,
     "title": "Off the Rails #9: Av Freya & Vega Vi",
     "date": "2027-01-28",
@@ -8306,6 +8247,19 @@
     "ticketUrl": "https://badehaus-berlin.com/events/off-the-rails-9-av-freya-vega-vi/",
     "spotifyUrl": "",
     "source": "badehaus",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": 513136070,
+    "title": "NERD QUIZ",
+    "date": "2027-01-28",
+    "time": "19:00",
+    "locationId": 20,
+    "type": "sonstige",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/nerd-quiz.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
     "addedAt": "2026-12-09"
   },
   {
@@ -8329,19 +8283,6 @@
     }
   },
   {
-    "id": 1058331213,
-    "title": "Matching Drapes + BUBBY & BUBBY",
-    "date": "2027-01-28",
-    "time": "19:30",
-    "locationId": 50,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#matching-drapes",
-    "spotifyUrl": "",
-    "source": "nbl",
-    "addedAt": "2026-12-20"
-  },
-  {
     "id": 564402070,
     "title": "HORST EVERS",
     "date": "2027-01-28",
@@ -8360,6 +8301,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/30vCuQxn5qM98oPF5dYnUi"
     }
+  },
+  {
+    "id": 1058331213,
+    "title": "Matching Drapes + BUBBY & BUBBY",
+    "date": "2027-01-28",
+    "time": "19:30",
+    "locationId": 50,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#matching-drapes",
+    "spotifyUrl": "",
+    "source": "nbl",
+    "addedAt": "2026-12-20"
   },
   {
     "id": 1739848827,
@@ -8857,19 +8811,6 @@
     "addedAt": "2026-11-01"
   },
   {
-    "id": 1037805102,
-    "title": "Soziale Wärme",
-    "date": "2027-01-29",
-    "time": "21:00",
-    "locationId": 50,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#soziale-waerme",
-    "spotifyUrl": "",
-    "source": "nbl",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 1696162145,
     "title": "Humboldt Night",
     "date": "2027-01-29",
@@ -8894,6 +8835,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1037805102,
+    "title": "Soziale Wärme",
+    "date": "2027-01-29",
+    "time": "21:00",
+    "locationId": 50,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#soziale-waerme",
+    "spotifyUrl": "",
+    "source": "nbl",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 1237797949,
@@ -9205,19 +9159,6 @@
     }
   },
   {
-    "id": 2118188891,
-    "title": "Death Party (US) + Spucke + boy please",
-    "date": "2027-01-30",
-    "time": "20:00",
-    "locationId": 50,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#death-party-us-spucke-boy-please",
-    "spotifyUrl": "",
-    "source": "nbl",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 1899721172,
     "title": "FLOOR JANSEN",
     "date": "2027-01-30",
@@ -9236,6 +9177,19 @@
       "land": "Niederlande",
       "spotify": "https://open.spotify.com/artist/2ZNTJ9Bu9QMJwBboMSpQgJ"
     }
+  },
+  {
+    "id": 2118188891,
+    "title": "Death Party (US) + Spucke + boy please",
+    "date": "2027-01-30",
+    "time": "20:00",
+    "locationId": 50,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#death-party-us-spucke-boy-please",
+    "spotifyUrl": "",
+    "source": "nbl",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 1687079560,
@@ -9375,19 +9329,6 @@
     "addedAt": "2026-10-14"
   },
   {
-    "id": 1722894597,
-    "title": "Township Rebellion Invites",
-    "date": "2027-01-30",
-    "time": "22:00",
-    "locationId": 53,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://club.ritterbutzke.com/event/300127-TownshipRebellionInvites",
-    "spotifyUrl": "",
-    "source": "ritterbutzke",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1411234587,
     "title": "Dörrdy Dancing",
     "date": "2027-01-30",
@@ -9399,6 +9340,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1722894597,
+    "title": "Township Rebellion Invites",
+    "date": "2027-01-30",
+    "time": "22:00",
+    "locationId": 53,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://club.ritterbutzke.com/event/300127-TownshipRebellionInvites",
+    "spotifyUrl": "",
+    "source": "ritterbutzke",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 313264007,
@@ -10534,19 +10488,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 1117271180,
-    "title": "BLUSH ALWAYS (GER) live @ Ilses Erika + Party w/ Ms Lightning (female fronted Indie/Pop)",
-    "date": "2027-02-05",
-    "time": "21:00",
-    "locationId": 20,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/blush-always-ger-live-ilses-erika-party-w-mrs-lightning-female-fronted-indie-pop.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 154517093,
     "title": "Vicious Victorious + Not Your Mother",
     "date": "2027-02-05",
@@ -10578,6 +10519,19 @@
       "land": "Deutschland",
       "spotify": ""
     }
+  },
+  {
+    "id": 1117271180,
+    "title": "BLUSH ALWAYS (GER) live @ Ilses Erika + Party w/ Ms Lightning (female fronted Indie/Pop)",
+    "date": "2027-02-05",
+    "time": "21:00",
+    "locationId": 20,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/blush-always-ger-live-ilses-erika-party-w-mrs-lightning-female-fronted-indie-pop.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 1434381855,
@@ -11625,19 +11579,6 @@
     }
   },
   {
-    "id": 1803103784,
-    "title": "Lover - A Tribute to Taylor Swift",
-    "date": "2027-02-09",
-    "time": "20:00",
-    "locationId": 25,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.tempodrom.de/event/lover-a_tribute_to_taylor_swift_2027-02-09_20/",
-    "spotifyUrl": "",
-    "source": "tempodrom",
-    "addedAt": "2026-08-17"
-  },
-  {
     "id": 267142171,
     "title": "Leonard Cohen",
     "date": "2027-02-09",
@@ -11656,6 +11597,19 @@
       "land": "Kanada",
       "spotify": "https://open.spotify.com/artist/5l8VQNuIg0turYE1VtM9zV"
     }
+  },
+  {
+    "id": 1803103784,
+    "title": "Lover - A Tribute to Taylor Swift",
+    "date": "2027-02-09",
+    "time": "20:00",
+    "locationId": 25,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.tempodrom.de/event/lover-a_tribute_to_taylor_swift_2027-02-09_20/",
+    "spotifyUrl": "",
+    "source": "tempodrom",
+    "addedAt": "2026-08-17"
   },
   {
     "id": 1677571768,
@@ -11877,19 +11831,6 @@
     }
   },
   {
-    "id": 635696612,
-    "title": "ELI",
-    "date": "2027-02-10",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/eli/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 1276694396,
     "title": "Yannicks Salon - Meisterwerke der Kammermusik",
     "date": "2027-02-10",
@@ -11913,6 +11854,19 @@
     "ticketUrl": "https://www.taeubchenthal.com/programm/basement-leipzig-2027",
     "spotifyUrl": "",
     "source": "taeubchenthal",
+    "addedAt": "2026-11-02"
+  },
+  {
+    "id": 635696612,
+    "title": "ELI",
+    "date": "2027-02-10",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/eli/",
+    "spotifyUrl": "",
+    "source": "lark",
     "addedAt": "2026-11-02"
   },
   {
@@ -12173,19 +12127,6 @@
     }
   },
   {
-    "id": 505682449,
-    "title": "Oscar Lindsey",
-    "date": "2027-02-11",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/oscar-lindsey/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 646243377,
     "title": "Oded Tzur Quartet",
     "date": "2027-02-11",
@@ -12243,6 +12184,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/0quqEXdtbPoN1TMUnrCB2R"
     }
+  },
+  {
+    "id": 505682449,
+    "title": "Oscar Lindsey",
+    "date": "2027-02-11",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/oscar-lindsey/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-02"
   },
   {
     "id": 1980526635,
@@ -14055,26 +14009,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 274988741,
-    "title": "John Summit",
-    "date": "2027-02-18",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/john-summit-ufo-2027-02-18",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Dance · EDM · House",
-      "text": "John Summit ist ein US-amerikanischer DJ und Musikproduzent im Bereich Tech House.",
-      "wiki": "https://de.wikipedia.org/wiki/John_Summit",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205"
-    }
-  },
-  {
     "id": 668534519,
     "title": "Betti Kruse",
     "date": "2027-02-18",
@@ -14092,6 +14026,26 @@
       "wiki": "",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/5vC8iRhh9UyoIBc72VaPe5"
+    }
+  },
+  {
+    "id": 274988741,
+    "title": "John Summit",
+    "date": "2027-02-18",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/john-summit-ufo-2027-02-18",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Dance · EDM · House",
+      "text": "John Summit ist ein US-amerikanischer DJ und Musikproduzent im Bereich Tech House.",
+      "wiki": "https://de.wikipedia.org/wiki/John_Summit",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205"
     }
   },
   {
@@ -14521,19 +14475,6 @@
     "addedAt": "2026-11-06"
   },
   {
-    "id": 306363252,
-    "title": "Lilly Palmer",
-    "date": "2027-02-19",
-    "time": "22:00",
-    "locationId": 53,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://club.ritterbutzke.com/event/190227-LillyPalmer",
-    "spotifyUrl": "",
-    "source": "ritterbutzke",
-    "addedAt": "2026-12-03"
-  },
-  {
     "id": 1881988128,
     "title": "Waschhaus 80er",
     "date": "2027-02-19",
@@ -14544,6 +14485,19 @@
     "ticketUrl": "https://t.rausgegangen.de/tickets/waschhaus-80er-1",
     "spotifyUrl": "",
     "source": "waschhaus",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": 306363252,
+    "title": "Lilly Palmer",
+    "date": "2027-02-19",
+    "time": "22:00",
+    "locationId": 53,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://club.ritterbutzke.com/event/190227-LillyPalmer",
+    "spotifyUrl": "",
+    "source": "ritterbutzke",
     "addedAt": "2026-12-03"
   },
   {
@@ -14890,26 +14844,6 @@
     }
   },
   {
-    "id": 1313603170,
-    "title": "Chase & Status",
-    "date": "2027-02-20",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/chase-status-ufo-2027-02-20",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Drum and Bass · Electronic · Dubstep",
-      "text": "Chase & Status sind ein in London lebendes Electronica-Duo, das Musik aus den Kategorien Drum and Bass und Dubstep produziert.",
-      "wiki": "https://de.wikipedia.org/wiki/Chase_%26_Status",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq"
-    }
-  },
-  {
     "id": 696952858,
     "title": "Winterzirkus: Cirquemétrage",
     "date": "2027-02-20",
@@ -14954,6 +14888,26 @@
     "spotifyUrl": "",
     "source": "taeubchenthal",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 1313603170,
+    "title": "Chase & Status",
+    "date": "2027-02-20",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/chase-status-ufo-2027-02-20",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Drum and Bass · Electronic · Dubstep",
+      "text": "Chase & Status sind ein in London lebendes Electronica-Duo, das Musik aus den Kategorien Drum and Bass und Dubstep produziert.",
+      "wiki": "https://de.wikipedia.org/wiki/Chase_%26_Status",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq"
+    }
   },
   {
     "id": 1285711879,
@@ -15027,19 +14981,6 @@
     "addedAt": "2026-10-14"
   },
   {
-    "id": 340752038,
-    "title": "REWI",
-    "date": "2027-02-20",
-    "time": "22:00",
-    "locationId": 53,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://club.ritterbutzke.com/event/200227-REWI",
-    "spotifyUrl": "",
-    "source": "ritterbutzke",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 1799657372,
     "title": "Rubys Revival Party",
     "date": "2027-02-20",
@@ -15051,6 +14992,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-12-20"
+  },
+  {
+    "id": 340752038,
+    "title": "REWI",
+    "date": "2027-02-20",
+    "time": "22:00",
+    "locationId": 53,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://club.ritterbutzke.com/event/200227-REWI",
+    "spotifyUrl": "",
+    "source": "ritterbutzke",
+    "addedAt": "2026-11-02"
   },
   {
     "id": 1222122330,
@@ -15929,6 +15883,19 @@
     "addedAt": "2026-08-17"
   },
   {
+    "id": 2125589616,
+    "title": "Neu-Zeit: Dr. Neu trifft Gabriele Gysi",
+    "date": "2027-02-24",
+    "time": "20:00",
+    "locationId": 41,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim-light.com/de/a/60d4251b9700c742d183bbe5/e/6ad76e8f71ca20fd0a2ad26f",
+    "spotifyUrl": "",
+    "source": "peter-edel",
+    "addedAt": "2026-11-06"
+  },
+  {
     "id": 157863661,
     "title": "Manowar",
     "date": "2027-02-24",
@@ -15947,19 +15914,6 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/4CzUzn54Cp9TQr6a7JIlMZ"
     }
-  },
-  {
-    "id": 2125589616,
-    "title": "Neu-Zeit: Dr. Neu trifft Gabriele Gysi",
-    "date": "2027-02-24",
-    "time": "20:00",
-    "locationId": 41,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim-light.com/de/a/60d4251b9700c742d183bbe5/e/6ad76e8f71ca20fd0a2ad26f",
-    "spotifyUrl": "",
-    "source": "peter-edel",
-    "addedAt": "2026-11-06"
   },
   {
     "id": 1497784287,
@@ -16564,26 +16518,6 @@
     }
   },
   {
-    "id": 1703090844,
-    "title": "NEØV",
-    "date": "2027-02-26",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/neov/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Dream Pop · Indie Pop",
-      "text": "Band aus Juankoski, gegründet 2012.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/6TgS8LDntw71vz2Wf7TJ8h"
-    }
-  },
-  {
     "id": 1168312527,
     "title": "Winterzirkus: OPA FASHION",
     "date": "2027-02-26",
@@ -16634,6 +16568,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Zeromancer",
       "land": "Norwegen",
       "spotify": "https://open.spotify.com/artist/0tQn2q1TIEenLgodtb8Nhx"
+    }
+  },
+  {
+    "id": 1703090844,
+    "title": "NEØV",
+    "date": "2027-02-26",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/neov/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Dream Pop · Indie Pop",
+      "text": "Band aus Juankoski, gegründet 2012.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/6TgS8LDntw71vz2Wf7TJ8h"
     }
   },
   {
@@ -16934,6 +16888,19 @@
     }
   },
   {
+    "id": 908896816,
+    "title": "Winterzirkus: OPA FASHION",
+    "date": "2027-02-27",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "sonstige",
+    "description": "",
+    "ticketUrl": "https://t-werk.reservix.de/p/reservix/event/2644868",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 1520423851,
     "title": "LEILA – 20 SOMETHING CLUB TOUR",
     "date": "2027-02-27",
@@ -16952,19 +16919,6 @@
       "land": "",
       "spotify": "https://open.spotify.com/artist/77uSxZ20fMeBEI804UuGX8"
     }
-  },
-  {
-    "id": 908896816,
-    "title": "Winterzirkus: OPA FASHION",
-    "date": "2027-02-27",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "sonstige",
-    "description": "",
-    "ticketUrl": "https://t-werk.reservix.de/p/reservix/event/2644868",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 1075191465,
@@ -17594,19 +17548,6 @@
     }
   },
   {
-    "id": 2011287633,
-    "title": "Wishy",
-    "date": "2027-03-03",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/wishy/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-12-03"
-  },
-  {
     "id": 2117248853,
     "title": "The Rumjacks",
     "date": "2027-03-03",
@@ -17637,6 +17578,19 @@
       "wiki": "https://de.wikipedia.org/wiki/Midge_Ure",
       "spotify": "https://open.spotify.com/artist/2N4isf5pypyuDVpBofqEN8"
     }
+  },
+  {
+    "id": 2011287633,
+    "title": "Wishy",
+    "date": "2027-03-03",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/wishy/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-12-03"
   },
   {
     "id": 157360512,
@@ -18644,26 +18598,6 @@
     "addedAt": "2026-11-01"
   },
   {
-    "id": 1950040374,
-    "title": "Kool & The Gang",
-    "date": "2027-03-06",
-    "time": "20:00",
-    "locationId": 54,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/kool-the-gang-max-schmeling-halle-2027-03-06",
-    "spotifyUrl": "",
-    "source": "max-schmeling-halle",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Funk · Disco · Jazz",
-      "text": "Kool & the Gang ist eine US-amerikanische Soul-, Funk und Disco-Band, die weltweit mehr als 80 Millionen Alben verkauft hat.",
-      "wiki": "https://de.wikipedia.org/wiki/Kool_%26_the_Gang",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/3VNITwohbvU5Wuy5PC6dsI"
-    }
-  },
-  {
     "id": 755675933,
     "title": "Carlito",
     "date": "2027-03-06",
@@ -18694,6 +18628,26 @@
       "wiki": "https://de.wikipedia.org/wiki/M._I._A.",
       "land": "Sri Lanka",
       "spotify": "https://open.spotify.com/artist/0QJIPDAEDILuo8AIq3pMuU"
+    }
+  },
+  {
+    "id": 1950040374,
+    "title": "Kool & The Gang",
+    "date": "2027-03-06",
+    "time": "20:00",
+    "locationId": 54,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/kool-the-gang-max-schmeling-halle-2027-03-06",
+    "spotifyUrl": "",
+    "source": "max-schmeling-halle",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Funk · Disco · Jazz",
+      "text": "Kool & the Gang ist eine US-amerikanische Soul-, Funk und Disco-Band, die weltweit mehr als 80 Millionen Alben verkauft hat.",
+      "wiki": "https://de.wikipedia.org/wiki/Kool_%26_the_Gang",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/3VNITwohbvU5Wuy5PC6dsI"
     }
   },
   {
@@ -20281,24 +20235,17 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 1654236736,
-    "title": "Xavier Naidoo",
+    "id": 391667428,
+    "title": "Klavierfest Berlin-Weißensee 2027 - Klavierabend",
     "date": "2027-03-12",
     "time": "20:00",
-    "locationId": 57,
+    "locationId": 41,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/xavier-naidoo-2027/2027-03-12-2000",
+    "ticketUrl": "https://www.klavierfest-bw.de/programm-2027/fr-12-3-20-00-eri-mantani/",
     "spotifyUrl": "",
-    "source": "uberarena",
-    "addedAt": "2026-11-06",
-    "bandInfo": {
-      "genre": "Soul · Pop · Pop Soul",
-      "text": "Xavier Kurt Naidoo ist ein deutscher Soul- und R&B-Sänger, Komponist und Musikproduzent.",
-      "wiki": "https://de.wikipedia.org/wiki/Xavier_Naidoo",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/47RPLpnGhBRTjQrRBOev9s"
-    }
+    "source": "peter-edel",
+    "addedAt": "2026-09-27"
   },
   {
     "id": 1455202685,
@@ -20320,17 +20267,24 @@
     }
   },
   {
-    "id": 391667428,
-    "title": "Klavierfest Berlin-Weißensee 2027 - Klavierabend",
+    "id": 1654236736,
+    "title": "Xavier Naidoo",
     "date": "2027-03-12",
     "time": "20:00",
-    "locationId": 41,
+    "locationId": 57,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://www.klavierfest-bw.de/programm-2027/fr-12-3-20-00-eri-mantani/",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/xavier-naidoo-2027/2027-03-12-2000",
     "spotifyUrl": "",
-    "source": "peter-edel",
-    "addedAt": "2026-09-27"
+    "source": "uberarena",
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Soul · Pop · Pop Soul",
+      "text": "Xavier Kurt Naidoo ist ein deutscher Soul- und R&B-Sänger, Komponist und Musikproduzent.",
+      "wiki": "https://de.wikipedia.org/wiki/Xavier_Naidoo",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/47RPLpnGhBRTjQrRBOev9s"
+    }
   },
   {
     "id": 829483522,
@@ -20938,25 +20892,6 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 529572805,
-    "title": "Anna Grey",
-    "date": "2027-03-14",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 30,
-    "source": "metropol",
-    "ticketUrl": "https://metropol-berlin.de/event/2027-03-14-anna-grey",
-    "spotifyUrl": "",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Pop",
-      "text": "Anna Grey ist eine deutsche Singer- und Songwriterin.",
-      "wiki": "https://de.wikipedia.org/wiki/Anna_Grey",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/5SFwozJTdBZNUFYYrAqH4q"
-    }
-  },
-  {
     "id": 1750231027,
     "title": "Klavierfest Berlin-Weißensee 2027 - Vortragskonzert",
     "date": "2027-03-14",
@@ -20981,6 +20916,25 @@
     "spotifyUrl": "",
     "source": "peter-edel",
     "addedAt": "2026-09-27"
+  },
+  {
+    "id": 529572805,
+    "title": "Anna Grey",
+    "date": "2027-03-14",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 30,
+    "source": "metropol",
+    "ticketUrl": "https://metropol-berlin.de/event/2027-03-14-anna-grey",
+    "spotifyUrl": "",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Pop",
+      "text": "Anna Grey ist eine deutsche Singer- und Songwriterin.",
+      "wiki": "https://de.wikipedia.org/wiki/Anna_Grey",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/5SFwozJTdBZNUFYYrAqH4q"
+    }
   },
   {
     "id": 1056067205,
@@ -21893,6 +21847,25 @@
     }
   },
   {
+    "id": 444314382,
+    "title": "GRAVEYARD & BLUES PILLSSupport: Spiders",
+    "date": "2027-03-19",
+    "time": "19:00",
+    "type": "konzert",
+    "locationId": 30,
+    "source": "metropol",
+    "ticketUrl": "https://metropol-berlin.de/event/2027-03-19-graveyard-blues-pills",
+    "spotifyUrl": "",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Stoner Rock · Blues Rock · Hard Rock",
+      "land": "Schweden",
+      "text": "Graveyard ist eine schwedische Hard-/Psychedelic-Rock-Band, die 2006 in Göteborg gegründet wurde.",
+      "wiki": "https://de.wikipedia.org/wiki/Graveyard_(schwedische_Band)",
+      "spotify": "https://open.spotify.com/artist/0hU5urLse5h1Z0b4zQkovL"
+    }
+  },
+  {
     "id": 665231066,
     "title": "Tash Sultana",
     "date": "2027-03-19",
@@ -21910,25 +21883,6 @@
       "wiki": "https://de.wikipedia.org/wiki/Tash_Sultana",
       "land": "Australien",
       "spotify": "https://open.spotify.com/artist/6zVFRTB0Y1whWyH7ZNmywf"
-    }
-  },
-  {
-    "id": 444314382,
-    "title": "GRAVEYARD & BLUES PILLSSupport: Spiders",
-    "date": "2027-03-19",
-    "time": "19:00",
-    "type": "konzert",
-    "locationId": 30,
-    "source": "metropol",
-    "ticketUrl": "https://metropol-berlin.de/event/2027-03-19-graveyard-blues-pills",
-    "spotifyUrl": "",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Stoner Rock · Blues Rock · Hard Rock",
-      "land": "Schweden",
-      "text": "Graveyard ist eine schwedische Hard-/Psychedelic-Rock-Band, die 2006 in Göteborg gegründet wurde.",
-      "wiki": "https://de.wikipedia.org/wiki/Graveyard_(schwedische_Band)",
-      "spotify": "https://open.spotify.com/artist/0hU5urLse5h1Z0b4zQkovL"
     }
   },
   {
@@ -22096,19 +22050,6 @@
     }
   },
   {
-    "id": 106844581,
-    "title": "EALA",
-    "date": "2027-03-19",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/eala/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-06"
-  },
-  {
     "id": 353183696,
     "title": "ZIG ZAG HALL: Stella Cole",
     "date": "2027-03-19",
@@ -22166,6 +22107,19 @@
       "land": "Großbritannien",
       "spotify": "https://open.spotify.com/artist/23ytwhG1pzX6DIVWRWvW1r"
     }
+  },
+  {
+    "id": 106844581,
+    "title": "EALA",
+    "date": "2027-03-19",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/eala/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-06"
   },
   {
     "id": 681822746,
@@ -22448,26 +22402,6 @@
     }
   },
   {
-    "id": 632181546,
-    "title": "Finn Forster",
-    "date": "2027-03-20",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/finn-forster/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-06",
-    "bandInfo": {
-      "genre": "Singer-Songwriter:innen",
-      "text": "",
-      "wiki": "",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/5wNzkW6AOF8pl4tCuPdVZh"
-    }
-  },
-  {
     "id": 1412581907,
     "title": "James Blunt",
     "date": "2027-03-20",
@@ -22505,6 +22439,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Anna-Maria_Zimmermann",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/0sAQ6ln7fHovbG6Tk2Phrf"
+    }
+  },
+  {
+    "id": 632181546,
+    "title": "Finn Forster",
+    "date": "2027-03-20",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/finn-forster/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Singer-Songwriter:innen",
+      "text": "",
+      "wiki": "",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/5wNzkW6AOF8pl4tCuPdVZh"
     }
   },
   {
@@ -23550,19 +23504,6 @@
     }
   },
   {
-    "id": 1731409997,
-    "title": "Tempers",
-    "date": "2027-03-27",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/tempers/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 1190283847,
     "title": "LANCE BUTTERS",
     "date": "2027-03-27",
@@ -23581,6 +23522,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/5fNCrHCBzuRdM8AbVajVh0"
     }
+  },
+  {
+    "id": 1731409997,
+    "title": "Tempers",
+    "date": "2027-03-27",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/tempers/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 446579520,
@@ -24297,6 +24251,19 @@
     "addedAt": "2026-11-02"
   },
   {
+    "id": 1273221715,
+    "title": "CLAIR OBSCUR: EXPEDITION 33 - A PAINTED SYMPHONY",
+    "date": "2027-04-01",
+    "time": "20:00",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/clair-obscur/2027-04-01-2000",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-02"
+  },
+  {
     "id": 1480200304,
     "title": "Megadeth",
     "date": "2027-04-01",
@@ -24315,19 +24282,6 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf"
     }
-  },
-  {
-    "id": 1273221715,
-    "title": "CLAIR OBSCUR: EXPEDITION 33 - A PAINTED SYMPHONY",
-    "date": "2027-04-01",
-    "time": "20:00",
-    "locationId": 57,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/clair-obscur/2027-04-01-2000",
-    "spotifyUrl": "",
-    "source": "uberarena",
-    "addedAt": "2026-11-02"
   },
   {
     "id": 96586695,
@@ -24592,6 +24546,26 @@
     "addedAt": "2026-10-14"
   },
   {
+    "id": 1524239872,
+    "title": "Kontrollverlust",
+    "date": "2027-04-02",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/en/event/kontrollverlust-maerchen-schreit-die-zeit-tour-202627-waschhaus-22260468/",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Pop-Rock · Rock",
+      "text": "Band aus Köln, gegründet 2008.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/4xPelDZ8JrhLr5ji8YrhHT"
+    }
+  },
+  {
     "id": 66991773,
     "title": "Fright Years",
     "date": "2027-04-02",
@@ -24622,26 +24596,6 @@
       "text": "Samra ist ein deutscher Rapper und Unternehmer, dessen Werke größtenteils dem Deutschrap zuzuordnen sind.",
       "wiki": "https://de.wikipedia.org/wiki/Samra",
       "spotify": "https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0"
-    }
-  },
-  {
-    "id": 1524239872,
-    "title": "Kontrollverlust",
-    "date": "2027-04-02",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/en/event/kontrollverlust-maerchen-schreit-die-zeit-tour-202627-waschhaus-22260468/",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06",
-    "bandInfo": {
-      "genre": "Pop-Rock · Rock",
-      "text": "Band aus Köln, gegründet 2008.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/4xPelDZ8JrhLr5ji8YrhHT"
     }
   },
   {
@@ -24847,26 +24801,6 @@
     }
   },
   {
-    "id": 1723912918,
-    "title": "AK Ausserkontrolle",
-    "date": "2027-04-03",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/ak-ausserkontrolle-ufo-2027-04-03",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Hip Hop · Gangsta Rap",
-      "text": "AK Ausserkontrolle, auch stilisiert AK AU65ERKONTROLLE, ist ein Deutschrapper kurdischer Herkunft aus Berlin-Wedding.",
-      "wiki": "https://de.wikipedia.org/wiki/AK_Ausserkontrolle",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/07SFzTMeYf5P8Rd32a9Zzw"
-    }
-  },
-  {
     "id": 978745001,
     "title": "ASP",
     "date": "2027-04-03",
@@ -24917,6 +24851,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Leony",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/2NpPlwwDVYR5dIj0F31EcC"
+    }
+  },
+  {
+    "id": 1723912918,
+    "title": "AK Ausserkontrolle",
+    "date": "2027-04-03",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/ak-ausserkontrolle-ufo-2027-04-03",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Hip Hop · Gangsta Rap",
+      "text": "AK Ausserkontrolle, auch stilisiert AK AU65ERKONTROLLE, ist ein Deutschrapper kurdischer Herkunft aus Berlin-Wedding.",
+      "wiki": "https://de.wikipedia.org/wiki/AK_Ausserkontrolle",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/07SFzTMeYf5P8Rd32a9Zzw"
     }
   },
   {
@@ -25072,26 +25026,6 @@
     }
   },
   {
-    "id": 902277711,
-    "title": "Trettmann",
-    "date": "2027-04-04",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/trettmann-ufo-2027-04-04",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Deutschrap · Rap · Hip-Hop",
-      "text": "Trettmann ist ein deutscher Rapper und Sänger, der Genres Hip-Hop, RnB und Dancehall.",
-      "wiki": "https://de.wikipedia.org/wiki/Trettmann",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/6QzzeKV0VcnT2vJMYDPuL4"
-    }
-  },
-  {
     "id": 2003033559,
     "title": "Schöne Töne Live",
     "date": "2027-04-04",
@@ -25121,6 +25055,26 @@
       "wiki": "https://de.wikipedia.org/wiki/The_Pineapple_Thief",
       "land": "Großbritannien",
       "spotify": "https://open.spotify.com/artist/4lrBMUSk8PiNnCEZfsmPAk"
+    }
+  },
+  {
+    "id": 902277711,
+    "title": "Trettmann",
+    "date": "2027-04-04",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/trettmann-ufo-2027-04-04",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Deutschrap · Rap · Hip-Hop",
+      "text": "Trettmann ist ein deutscher Rapper und Sänger, der Genres Hip-Hop, RnB und Dancehall.",
+      "wiki": "https://de.wikipedia.org/wiki/Trettmann",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/6QzzeKV0VcnT2vJMYDPuL4"
     }
   },
   {
@@ -25604,6 +25558,25 @@
     "addedAt": "2026-08-17"
   },
   {
+    "id": 460088276,
+    "title": "Pomme",
+    "date": "2027-04-08",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 30,
+    "source": "metropol",
+    "ticketUrl": "https://metropol-berlin.de/event/2027-04-08-pomme",
+    "spotifyUrl": "",
+    "addedAt": "2026-09-22",
+    "bandInfo": {
+      "genre": "Chanson Française · Ambient Pop · Chamber Folk",
+      "text": "Pomme ist eine französische Sängerin, Musikerin und Webvideoproduzentin.",
+      "wiki": "https://de.wikipedia.org/wiki/Pomme_(S%C3%A4ngerin)",
+      "land": "Frankreich",
+      "spotify": "https://open.spotify.com/artist/6e3pZKXUxrPfnUPJ960Hd9"
+    }
+  },
+  {
     "id": 234674711,
     "title": "die ärzte",
     "date": "2027-04-08",
@@ -25621,25 +25594,6 @@
       "wiki": "https://de.wikipedia.org/wiki/Die_%C3%84rzte",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/0cbL6CYnRqpAxf1evwUVQD"
-    }
-  },
-  {
-    "id": 460088276,
-    "title": "Pomme",
-    "date": "2027-04-08",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 30,
-    "source": "metropol",
-    "ticketUrl": "https://metropol-berlin.de/event/2027-04-08-pomme",
-    "spotifyUrl": "",
-    "addedAt": "2026-09-22",
-    "bandInfo": {
-      "genre": "Chanson Française · Ambient Pop · Chamber Folk",
-      "text": "Pomme ist eine französische Sängerin, Musikerin und Webvideoproduzentin.",
-      "wiki": "https://de.wikipedia.org/wiki/Pomme_(S%C3%A4ngerin)",
-      "land": "Frankreich",
-      "spotify": "https://open.spotify.com/artist/6e3pZKXUxrPfnUPJ960Hd9"
     }
   },
   {
@@ -25934,6 +25888,19 @@
     "addedAt": "2026-12-16"
   },
   {
+    "id": 803466855,
+    "title": "Gimme Gimme Party",
+    "date": "2027-04-09",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://gimmegimmeparty.com/n/npotsdam-09042027",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 1205903634,
     "title": "HAQAT & CAZAL",
     "date": "2027-04-09",
@@ -25965,19 +25932,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/0cbL6CYnRqpAxf1evwUVQD"
     }
-  },
-  {
-    "id": 803466855,
-    "title": "Gimme Gimme Party",
-    "date": "2027-04-09",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://gimmegimmeparty.com/n/npotsdam-09042027",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 263658985,
@@ -26303,6 +26257,19 @@
     }
   },
   {
+    "id": 1261599022,
+    "title": "KAMERUN QRELLA GROUP",
+    "date": "2027-04-10",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://t.rausgegangen.de/tickets/kamerun-qrella-group",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-11-06"
+  },
+  {
     "id": 637780692,
     "title": "Dressed Like Boys",
     "date": "2027-04-10",
@@ -26341,19 +26308,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/1f3unG8ouGKD4s3iscIA5h"
     }
-  },
-  {
-    "id": 1261599022,
-    "title": "KAMERUN QRELLA GROUP",
-    "date": "2027-04-10",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://t.rausgegangen.de/tickets/kamerun-qrella-group",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06"
   },
   {
     "id": 862637095,
@@ -26901,26 +26855,6 @@
     "addedAt": "2026-11-11"
   },
   {
-    "id": 274955769,
-    "title": "TEMMIS",
-    "date": "2027-04-13",
-    "time": "20:00",
-    "locationId": 36,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://cassiopeia-berlin.de/event/temmis-111695145",
-    "spotifyUrl": "",
-    "source": "cassiopeia",
-    "addedAt": "2026-11-15",
-    "bandInfo": {
-      "genre": "Post-Punk",
-      "text": "Band aus Tübingen, gegründet 2021.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/0zJI6wuVa9gi4ir8zlU6Km"
-    }
-  },
-  {
     "id": 924850978,
     "title": "Flower Face",
     "date": "2027-04-13",
@@ -26938,6 +26872,26 @@
       "wiki": "",
       "land": "Kanada",
       "spotify": "https://open.spotify.com/artist/0sYlth2PW1zWJMEU2vCukz"
+    }
+  },
+  {
+    "id": 274955769,
+    "title": "TEMMIS",
+    "date": "2027-04-13",
+    "time": "20:00",
+    "locationId": 36,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://cassiopeia-berlin.de/event/temmis-111695145",
+    "spotifyUrl": "",
+    "source": "cassiopeia",
+    "addedAt": "2026-11-15",
+    "bandInfo": {
+      "genre": "Post-Punk",
+      "text": "Band aus Tübingen, gegründet 2021.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/0zJI6wuVa9gi4ir8zlU6Km"
     }
   },
   {
@@ -27617,26 +27571,6 @@
     }
   },
   {
-    "id": 1192051608,
-    "title": "2HOLLIS",
-    "date": "2027-04-16",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/2hollis-ufo-2027-04-16",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Cloud Rap · Digicore · Electropop",
-      "text": "2hollis ist ein US-amerikanischer Rapper und Musikproduzent.",
-      "wiki": "https://de.wikipedia.org/wiki/2hollis",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/72NhFAGG5Pt91VbheJeEPG"
-    }
-  },
-  {
     "id": 1901277675,
     "title": "Massendefekt",
     "date": "2027-04-16",
@@ -27680,6 +27614,26 @@
     "spotifyUrl": "",
     "source": "taeubchenthal",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 1192051608,
+    "title": "2HOLLIS",
+    "date": "2027-04-16",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/2hollis-ufo-2027-04-16",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Cloud Rap · Digicore · Electropop",
+      "text": "2hollis ist ein US-amerikanischer Rapper und Musikproduzent.",
+      "wiki": "https://de.wikipedia.org/wiki/2hollis",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/72NhFAGG5Pt91VbheJeEPG"
+    }
   },
   {
     "id": 768767105,
@@ -28116,26 +28070,6 @@
     }
   },
   {
-    "id": 404841951,
-    "title": "Thirty Seconds To Mars",
-    "date": "2027-04-18",
-    "time": "20:00",
-    "locationId": 55,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.velodrom.de/events/event/thirty-seconds-to-mars-velodrom-2027-04-18",
-    "spotifyUrl": "",
-    "source": "velodrom",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Alternative Rock · Rock · Alternative Pop",
-      "text": "Thirty Seconds to Mars ist eine aus Los Angeles stammende Alternative-Rock-Band, die vom Schauspieler Jared Leto und seinem Bruder Shannon Leto gegründet wurde.",
-      "wiki": "https://de.wikipedia.org/wiki/Thirty_Seconds_to_Mars",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/0RqtSIYZmd4fiBKVFqyIqD"
-    }
-  },
-  {
     "id": 1710285563,
     "title": "Nichtseattle",
     "date": "2027-04-18",
@@ -28173,6 +28107,26 @@
       "wiki": "",
       "land": "",
       "spotify": "https://open.spotify.com/artist/5MwE8MYe6c9A0SKnfCix3Z"
+    }
+  },
+  {
+    "id": 404841951,
+    "title": "Thirty Seconds To Mars",
+    "date": "2027-04-18",
+    "time": "20:00",
+    "locationId": 55,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.velodrom.de/events/event/thirty-seconds-to-mars-velodrom-2027-04-18",
+    "spotifyUrl": "",
+    "source": "velodrom",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Alternative Rock · Rock · Alternative Pop",
+      "text": "Thirty Seconds to Mars ist eine aus Los Angeles stammende Alternative-Rock-Band, die vom Schauspieler Jared Leto und seinem Bruder Shannon Leto gegründet wurde.",
+      "wiki": "https://de.wikipedia.org/wiki/Thirty_Seconds_to_Mars",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/0RqtSIYZmd4fiBKVFqyIqD"
     }
   },
   {
@@ -28321,26 +28275,6 @@
     }
   },
   {
-    "id": 348069788,
-    "title": "Prima Queen",
-    "date": "2027-04-19",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/prima-queen-2/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-18",
-    "bandInfo": {
-      "genre": "Indie Pop · Indie Rock · Indie",
-      "text": "",
-      "wiki": "",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/52fhNGn51RhUvjlapHT5T2"
-    }
-  },
-  {
     "id": 1725683968,
     "title": "VON WEGEN LISBETH - Zusatzshow",
     "date": "2027-04-19",
@@ -28378,6 +28312,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Thomas_Bergersen",
       "land": "Norwegen",
       "spotify": "https://open.spotify.com/artist/6BF0bXbsdujMSMeFZBGcBq"
+    }
+  },
+  {
+    "id": 348069788,
+    "title": "Prima Queen",
+    "date": "2027-04-19",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/prima-queen-2/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-18",
+    "bandInfo": {
+      "genre": "Indie Pop · Indie Rock · Indie",
+      "text": "",
+      "wiki": "",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/52fhNGn51RhUvjlapHT5T2"
     }
   },
   {
@@ -28804,16 +28758,16 @@
     }
   },
   {
-    "id": 1061259801,
-    "title": "Tom River",
+    "id": 1193257502,
+    "title": "Schaun wir mal",
     "date": "2027-04-22",
     "time": "20:00",
-    "locationId": 39,
+    "locationId": 41,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://larkberlin.com/event/tom-river/",
+    "ticketUrl": "https://landstreicher-konzerte.de/konzerte/schaun-wir-mal-b-27",
     "spotifyUrl": "",
-    "source": "lark",
+    "source": "peter-edel",
     "addedAt": "2026-11-20"
   },
   {
@@ -28835,19 +28789,6 @@
       "land": "Australien",
       "spotify": "https://open.spotify.com/artist/7cYEt1pqMgXJdq00hAwVpT"
     }
-  },
-  {
-    "id": 1193257502,
-    "title": "Schaun wir mal",
-    "date": "2027-04-22",
-    "time": "20:00",
-    "locationId": 41,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://landstreicher-konzerte.de/konzerte/schaun-wir-mal-b-27",
-    "spotifyUrl": "",
-    "source": "peter-edel",
-    "addedAt": "2026-11-20"
   },
   {
     "id": 1155419439,
@@ -28881,6 +28822,19 @@
     "spotifyUrl": "",
     "source": "taeubchenthal",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 1061259801,
+    "title": "Tom River",
+    "date": "2027-04-22",
+    "time": "20:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/tom-river/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-20"
   },
   {
     "id": 1616730609,
@@ -30237,6 +30191,31 @@
     }
   },
   {
+    "id": 437055342,
+    "title": "Dirk von Lowtzow",
+    "date": "2027-04-30",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://t.rausgegangen.de/tickets/dirk-von-lowtzow-detektive-lesung-konzert-1",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-20"
+  },
+  {
+    "id": 222948860,
+    "title": "DAVE HILL’S SLADE",
+    "date": "2027-04-30",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 30,
+    "source": "metropol",
+    "ticketUrl": "https://metropol-berlin.de/event/2027-04-30-dave-hills-slade",
+    "spotifyUrl": "",
+    "addedAt": "2026-10-14"
+  },
+  {
     "id": 435767289,
     "title": "Felipe Baldomir",
     "date": "2027-04-30",
@@ -30268,31 +30247,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/3Fl31gc0mEUC2H0JWL1vic"
     }
-  },
-  {
-    "id": 437055342,
-    "title": "Dirk von Lowtzow",
-    "date": "2027-04-30",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://t.rausgegangen.de/tickets/dirk-von-lowtzow-detektive-lesung-konzert-1",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-20"
-  },
-  {
-    "id": 222948860,
-    "title": "DAVE HILL’S SLADE",
-    "date": "2027-04-30",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 30,
-    "source": "metropol",
-    "ticketUrl": "https://metropol-berlin.de/event/2027-04-30-dave-hills-slade",
-    "spotifyUrl": "",
-    "addedAt": "2026-10-14"
   },
   {
     "id": 1109027722,
@@ -31335,26 +31289,6 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 1910552420,
-    "title": "Jennifer Rostock",
-    "date": "2027-05-08",
-    "time": "20:00",
-    "locationId": 55,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.velodrom.de/events/event/jennifer-rostock-2027-velodrom-2027-05-08",
-    "spotifyUrl": "",
-    "source": "velodrom",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Rock · Indie · Punk",
-      "text": "Jennifer Rostock ist eine deutschsprachige Rockband.",
-      "wiki": "https://de.wikipedia.org/wiki/Jennifer_Rostock",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/6Sh3owUrsFjZ4qCjtpPV7G"
-    }
-  },
-  {
     "id": 969153379,
     "title": "Crystal F",
     "date": "2027-05-08",
@@ -31385,6 +31319,26 @@
     "spotifyUrl": "",
     "source": "taeubchenthal",
     "addedAt": "2026-11-30"
+  },
+  {
+    "id": 1910552420,
+    "title": "Jennifer Rostock",
+    "date": "2027-05-08",
+    "time": "20:00",
+    "locationId": 55,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.velodrom.de/events/event/jennifer-rostock-2027-velodrom-2027-05-08",
+    "spotifyUrl": "",
+    "source": "velodrom",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Rock · Indie · Punk",
+      "text": "Jennifer Rostock ist eine deutschsprachige Rockband.",
+      "wiki": "https://de.wikipedia.org/wiki/Jennifer_Rostock",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/6Sh3owUrsFjZ4qCjtpPV7G"
+    }
   },
   {
     "id": 1951191787,
@@ -31800,26 +31754,6 @@
     }
   },
   {
-    "id": 1600386665,
-    "title": "Hilary Duff",
-    "date": "2027-05-12",
-    "time": "20:00",
-    "locationId": 55,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.velodrom.de/events/event/hilary-duff-velodrom-2027-05-12",
-    "spotifyUrl": "",
-    "source": "velodrom",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Pop · Teen Pop",
-      "text": "Hilary Erhard Duff ist eine US-amerikanische Sängerin, Schauspielerin, Autorin und Unternehmerin.",
-      "wiki": "https://de.wikipedia.org/wiki/Hilary_Duff",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/2S9W9aSAd7e5mp8WqWxN2h"
-    }
-  },
-  {
     "id": 55262890,
     "title": "Gracie Abrams",
     "date": "2027-05-12",
@@ -31837,6 +31771,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Gracie_Abrams",
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5"
+    }
+  },
+  {
+    "id": 1600386665,
+    "title": "Hilary Duff",
+    "date": "2027-05-12",
+    "time": "20:00",
+    "locationId": 55,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.velodrom.de/events/event/hilary-duff-velodrom-2027-05-12",
+    "spotifyUrl": "",
+    "source": "velodrom",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Pop · Teen Pop",
+      "text": "Hilary Erhard Duff ist eine US-amerikanische Sängerin, Schauspielerin, Autorin und Unternehmerin.",
+      "wiki": "https://de.wikipedia.org/wiki/Hilary_Duff",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/2S9W9aSAd7e5mp8WqWxN2h"
     }
   },
   {
@@ -32776,19 +32730,6 @@
     }
   },
   {
-    "id": 1029389140,
-    "title": "Morad",
-    "date": "2027-05-21",
-    "time": "20:00",
-    "locationId": 55,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.velodrom.de/events/event/morad-velodrom-2027-05-21",
-    "spotifyUrl": "",
-    "source": "velodrom",
-    "addedAt": "2026-12-10"
-  },
-  {
     "id": 433720973,
     "title": "Greta Van Fleet",
     "date": "2027-05-21",
@@ -32827,6 +32768,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/4f5pBvQZzdOGpFF0pwtUZG"
     }
+  },
+  {
+    "id": 1029389140,
+    "title": "Morad",
+    "date": "2027-05-21",
+    "time": "20:00",
+    "locationId": 55,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.velodrom.de/events/event/morad-velodrom-2027-05-21",
+    "spotifyUrl": "",
+    "source": "velodrom",
+    "addedAt": "2026-12-10"
   },
   {
     "id": 774964148,
@@ -33803,6 +33757,25 @@
     }
   },
   {
+    "id": 768419197,
+    "title": "ALLAH-LAS",
+    "date": "2027-06-01",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 30,
+    "source": "metropol",
+    "ticketUrl": "https://metropol-berlin.de/event/2027-06-01-allah-las",
+    "spotifyUrl": "",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Garage Rock · Indie Surf · Psychedelic",
+      "text": "Band aus Los Angeles, gegründet 2008.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/2yDodJUwXfdHzg4crwslUp"
+    }
+  },
+  {
     "id": 1945817483,
     "title": "Rod Stewart",
     "date": "2027-06-01",
@@ -33820,25 +33793,6 @@
       "wiki": "https://de.wikipedia.org/wiki/Rod_Stewart",
       "land": "Großbritannien",
       "spotify": "https://open.spotify.com/artist/2y8Jo9CKhJvtfeKOsYzRdT"
-    }
-  },
-  {
-    "id": 768419197,
-    "title": "ALLAH-LAS",
-    "date": "2027-06-01",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 30,
-    "source": "metropol",
-    "ticketUrl": "https://metropol-berlin.de/event/2027-06-01-allah-las",
-    "spotifyUrl": "",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Garage Rock · Indie Surf · Psychedelic",
-      "text": "Band aus Los Angeles, gegründet 2008.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/2yDodJUwXfdHzg4crwslUp"
     }
   },
   {
@@ -37130,6 +37084,19 @@
     }
   },
   {
+    "id": 2040253311,
+    "title": "Gimme Gimme Party",
+    "date": "2027-10-08",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://gimmegimmeparty.com/n/npotsdam-08102027",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 1184615382,
     "title": "SIDO",
     "date": "2027-10-08",
@@ -37148,19 +37115,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
     }
-  },
-  {
-    "id": 2040253311,
-    "title": "Gimme Gimme Party",
-    "date": "2027-10-08",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://gimmegimmeparty.com/n/npotsdam-08102027",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 993484551,
@@ -37301,6 +37255,19 @@
     "addedAt": "2026-11-06"
   },
   {
+    "id": 896076118,
+    "title": "Schwarze Akte",
+    "date": "2027-10-12",
+    "time": "20:00",
+    "locationId": 41,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://landstreicher-konzerte.de/konzerte/schwarze-akte-b-27",
+    "spotifyUrl": "",
+    "source": "peter-edel",
+    "addedAt": "2026-11-01"
+  },
+  {
     "id": 1674066179,
     "title": "Foreigner",
     "date": "2027-10-12",
@@ -37319,19 +37286,6 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/6IRouO5mvvfcyxtPDKMYFN"
     }
-  },
-  {
-    "id": 896076118,
-    "title": "Schwarze Akte",
-    "date": "2027-10-12",
-    "time": "20:00",
-    "locationId": 41,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://landstreicher-konzerte.de/konzerte/schwarze-akte-b-27",
-    "spotifyUrl": "",
-    "source": "peter-edel",
-    "addedAt": "2026-11-01"
   },
   {
     "id": 595863460,
@@ -38306,19 +38260,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 1476916365,
-    "title": "Dream Theater",
-    "date": "2027-10-26",
-    "time": "20:00",
-    "locationId": 54,
-    "type": "sonstige",
-    "description": "",
-    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/dream-theater-max-schmeling-halle-2027-10-26",
-    "spotifyUrl": "",
-    "source": "max-schmeling-halle",
-    "addedAt": "2026-12-03"
-  },
-  {
     "id": 370359383,
     "title": "MATTERZ",
     "date": "2027-10-26",
@@ -38330,6 +38271,19 @@
     "spotifyUrl": "",
     "source": "taeubchenthal",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 1476916365,
+    "title": "Dream Theater",
+    "date": "2027-10-26",
+    "time": "20:00",
+    "locationId": 54,
+    "type": "sonstige",
+    "description": "",
+    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/dream-theater-max-schmeling-halle-2027-10-26",
+    "spotifyUrl": "",
+    "source": "max-schmeling-halle",
+    "addedAt": "2026-12-03"
   },
   {
     "id": 1908681312,
@@ -39841,19 +39795,6 @@
     }
   },
   {
-    "id": 859814175,
-    "title": "Souly",
-    "date": "2027-11-27",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/souly-ufo-2027-11-27",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1552471871,
     "title": "Wincent Weiss",
     "date": "2027-11-27",
@@ -39885,6 +39826,19 @@
     "spotifyUrl": "",
     "source": "taeubchenthal",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": 859814175,
+    "title": "Souly",
+    "date": "2027-11-27",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/souly-ufo-2027-11-27",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 1191439357,
@@ -40394,26 +40348,6 @@
     "addedAt": "2026-11-03"
   },
   {
-    "id": 1715847159,
-    "title": "makko",
-    "date": "2027-12-10",
-    "time": "20:00",
-    "locationId": 54,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/makko-max-schmeling-halle-2027-12-10",
-    "spotifyUrl": "",
-    "source": "max-schmeling-halle",
-    "addedAt": "2026-11-30",
-    "bandInfo": {
-      "genre": "Rap · Hip Hop",
-      "land": "Deutschland",
-      "text": "Makko ist ein deutscher Musiker aus Berlin.",
-      "wiki": "https://de.wikipedia.org/wiki/Makko",
-      "spotify": "https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt"
-    }
-  },
-  {
     "id": 1405853410,
     "title": "Ray Wilson",
     "date": "2027-12-10",
@@ -40431,6 +40365,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Ray_Wilson_(Musiker)",
       "land": "Großbritannien",
       "spotify": "https://open.spotify.com/artist/7dkRevTc1Sgu4UBC656n9a"
+    }
+  },
+  {
+    "id": 1715847159,
+    "title": "makko",
+    "date": "2027-12-10",
+    "time": "20:00",
+    "locationId": 54,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/makko-max-schmeling-halle-2027-12-10",
+    "spotifyUrl": "",
+    "source": "max-schmeling-halle",
+    "addedAt": "2026-11-30",
+    "bandInfo": {
+      "genre": "Rap · Hip Hop",
+      "land": "Deutschland",
+      "text": "Makko ist ein deutscher Musiker aus Berlin.",
+      "wiki": "https://de.wikipedia.org/wiki/Makko",
+      "spotify": "https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt"
     }
   },
   {
@@ -40649,6 +40603,18 @@
     "addedAt": "2026-12-03"
   },
   {
+    "id": 340256396,
+    "title": "ENKAY",
+    "date": "2027-12-18",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 30,
+    "source": "metropol",
+    "ticketUrl": "https://metropol-berlin.de/event/2027-12-18-enkay",
+    "spotifyUrl": "",
+    "addedAt": "2026-11-25"
+  },
+  {
     "id": 1087428197,
     "title": "Finch",
     "date": "2027-12-18",
@@ -40667,18 +40633,6 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/528t5c0zyuG9beehtth4Za"
     }
-  },
-  {
-    "id": 340256396,
-    "title": "ENKAY",
-    "date": "2027-12-18",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 30,
-    "source": "metropol",
-    "ticketUrl": "https://metropol-berlin.de/event/2027-12-18-enkay",
-    "spotifyUrl": "",
-    "addedAt": "2026-11-25"
   },
   {
     "id": 1744782228,
@@ -41082,6 +41036,19 @@
     "addedAt": "2026-12-09"
   },
   {
+    "id": 1182825563,
+    "title": "THE BASEBALLS",
+    "date": "2028-03-31",
+    "time": "20:00",
+    "locationId": 15,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.taeubchenthal.com/programm/the-baseballs-leipzig-2028",
+    "spotifyUrl": "",
+    "source": "taeubchenthal",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 1896654251,
     "title": "Kerstin Ott",
     "date": "2028-03-31",
@@ -41100,19 +41067,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/1F30RWETubxDmbyfxeVPg7"
     }
-  },
-  {
-    "id": 1182825563,
-    "title": "THE BASEBALLS",
-    "date": "2028-03-31",
-    "time": "20:00",
-    "locationId": 15,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.taeubchenthal.com/programm/the-baseballs-leipzig-2028",
-    "spotifyUrl": "",
-    "source": "taeubchenthal",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 1542688159,
