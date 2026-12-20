@@ -8308,26 +8308,6 @@
     }
   },
   {
-    "id": 1830715674,
-    "title": "aespa",
-    "date": "2027-01-26",
-    "time": "20:00",
-    "locationId": 57,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/aespa?showing=3688",
-    "spotifyUrl": "",
-    "source": "uberarena",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "K-Pop · Dance-Pop · Electropop",
-      "text": "Aespa ist eine südkoreanische Girlgroup der vierten K-Pop-Generation, die 2020 von SM Entertainment gegründet wurde.",
-      "wiki": "https://de.wikipedia.org/wiki/Aespa",
-      "land": "Südkorea",
-      "spotify": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
-    }
-  },
-  {
     "id": 1093707975,
     "title": "Michael Mittermeier",
     "date": "2027-01-26",
@@ -8345,6 +8325,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Michael_Mittermeier",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/6YaEUXcDvvadliynN6PVGN"
+    }
+  },
+  {
+    "id": 1830715674,
+    "title": "aespa",
+    "date": "2027-01-26",
+    "time": "20:00",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/aespa?showing=3688",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "K-Pop · Dance-Pop · Electropop",
+      "text": "Aespa ist eine südkoreanische Girlgroup der vierten K-Pop-Generation, die 2020 von SM Entertainment gegründet wurde.",
+      "wiki": "https://de.wikipedia.org/wiki/Aespa",
+      "land": "Südkorea",
+      "spotify": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
     }
   },
   {
@@ -12102,6 +12102,19 @@
     }
   },
   {
+    "id": 1803103784,
+    "title": "Lover - A Tribute to Taylor Swift",
+    "date": "2027-02-09",
+    "time": "20:00",
+    "locationId": 25,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.tempodrom.de/event/lover-a_tribute_to_taylor_swift_2027-02-09_20/",
+    "spotifyUrl": "",
+    "source": "tempodrom",
+    "addedAt": "2026-08-17"
+  },
+  {
     "id": 267142171,
     "title": "Leonard Cohen",
     "date": "2027-02-09",
@@ -12120,19 +12133,6 @@
       "land": "Kanada",
       "spotify": "https://open.spotify.com/artist/5l8VQNuIg0turYE1VtM9zV"
     }
-  },
-  {
-    "id": 1803103784,
-    "title": "Lover - A Tribute to Taylor Swift",
-    "date": "2027-02-09",
-    "time": "20:00",
-    "locationId": 25,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.tempodrom.de/event/lover-a_tribute_to_taylor_swift_2027-02-09_20/",
-    "spotifyUrl": "",
-    "source": "tempodrom",
-    "addedAt": "2026-08-17"
   },
   {
     "id": 1677571768,
@@ -17598,6 +17598,51 @@
     }
   },
   {
+    "id": 908896816,
+    "title": "Winterzirkus: OPA FASHION",
+    "date": "2027-02-27",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "sonstige",
+    "description": "",
+    "ticketUrl": "https://t-werk.reservix.de/p/reservix/event/2644868",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": 1075191465,
+    "title": "REPEAT +",
+    "date": "2027-02-27",
+    "time": "20:00",
+    "locationId": 48,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://mvb-leipzig.de/mc-events/repeat/",
+    "spotifyUrl": "",
+    "source": "mvbleipzig",
+    "addedAt": "2026-11-02"
+  },
+  {
+    "id": 245296673,
+    "title": "LEILA",
+    "date": "2027-02-27",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 39,
+    "source": "trinity",
+    "ticketUrl": "https://trinitymusic.de/event/2027-02-27-leila",
+    "spotifyUrl": "",
+    "addedAt": "2026-12-20",
+    "bandInfo": {
+      "genre": "Trip-Hop · Electronic · Ambient",
+      "text": "Musiker*in aus Tehran.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/77uSxZ20fMeBEI804UuGX8"
+    }
+  },
+  {
     "id": 764513275,
     "title": "The Rock’n’Roll Wrestling Bash",
     "date": "2027-02-27",
@@ -20658,26 +20703,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 617736245,
-    "title": "Teddy Swims",
-    "date": "2027-03-11",
-    "time": "20:00",
-    "locationId": 57,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/teddy-swims?showing=4055",
-    "spotifyUrl": "",
-    "source": "uberarena",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Soul · Pop · Pop Soul",
-      "text": "Teddy Swims ist ein US-amerikanischer Singer-Songwriter.",
-      "wiki": "https://de.wikipedia.org/wiki/Teddy_Swims",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
-    }
-  },
-  {
     "id": 1603476598,
     "title": "Schwarze Grütze",
     "date": "2027-03-11",
@@ -20695,6 +20720,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Schwarze_Gr%C3%BCtze",
       "land": "",
       "spotify": ""
+    }
+  },
+  {
+    "id": 617736245,
+    "title": "Teddy Swims",
+    "date": "2027-03-11",
+    "time": "20:00",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/teddy-swims?showing=4055",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Soul · Pop · Pop Soul",
+      "text": "Teddy Swims ist ein US-amerikanischer Singer-Songwriter.",
+      "wiki": "https://de.wikipedia.org/wiki/Teddy_Swims",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
     }
   },
   {
@@ -21034,6 +21079,19 @@
     "addedAt": "2026-12-20"
   },
   {
+    "id": 640049581,
+    "title": "Comedyflash",
+    "date": "2027-03-12",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "sonstige",
+    "description": "",
+    "ticketUrl": "https://standup-republic.de/events/comedyflash-potsdam_12523",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-16"
+  },
+  {
     "id": 1654236736,
     "title": "Xavier Naidoo",
     "date": "2027-03-12",
@@ -21052,19 +21110,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/47RPLpnGhBRTjQrRBOev9s"
     }
-  },
-  {
-    "id": 640049581,
-    "title": "Comedyflash",
-    "date": "2027-03-12",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "sonstige",
-    "description": "",
-    "ticketUrl": "https://standup-republic.de/events/comedyflash-potsdam_12523",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-16"
   },
   {
     "id": 1605496030,
@@ -22462,6 +22507,19 @@
     }
   },
   {
+    "id": 293050161,
+    "title": "Kirsten Fuchs",
+    "date": "2027-03-18",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://t.rausgegangen.de/tickets/kirsten-fuchs-2",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-11-06"
+  },
+  {
     "id": 38507416,
     "title": "Maite Kelly",
     "date": "2027-03-18",
@@ -22480,19 +22538,6 @@
       "land": "Irland",
       "spotify": "https://open.spotify.com/artist/67e4k4hUdeTb0UIm878liJ"
     }
-  },
-  {
-    "id": 293050161,
-    "title": "Kirsten Fuchs",
-    "date": "2027-03-18",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://t.rausgegangen.de/tickets/kirsten-fuchs-2",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06"
   },
   {
     "id": 539720315,
@@ -26243,26 +26288,6 @@
     }
   },
   {
-    "id": 167974458,
-    "title": "ATEEZ",
-    "date": "2027-04-08",
-    "time": "19:30",
-    "locationId": 57,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/ateez-2027?showing=4206",
-    "spotifyUrl": "",
-    "source": "uberarena",
-    "addedAt": "2026-12-20",
-    "bandInfo": {
-      "genre": "K-Pop",
-      "text": "Ateez ist eine südkoreanische K-Pop-Gruppe der vierten K-Pop-Generation unter dem Label KQ Entertainment und besteht aus den acht Mitgliedern Hongjoong, Seonghwa, Yunho, Yeosang, San, Mingi, Wooyoung …",
-      "wiki": "https://de.wikipedia.org/wiki/Ateez",
-      "land": "Südkorea",
-      "spotify": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
-    }
-  },
-  {
     "id": 401277128,
     "title": "Wladimir Kaminer",
     "date": "2027-04-08",
@@ -26280,6 +26305,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Wladimir_Kaminer",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/48ADPqKo4qL5XHXcWJiV0V"
+    }
+  },
+  {
+    "id": 167974458,
+    "title": "ATEEZ",
+    "date": "2027-04-08",
+    "time": "19:30",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/ateez-2027?showing=4206",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-12-20",
+    "bandInfo": {
+      "genre": "K-Pop",
+      "text": "Ateez ist eine südkoreanische K-Pop-Gruppe der vierten K-Pop-Generation unter dem Label KQ Entertainment und besteht aus den acht Mitgliedern Hongjoong, Seonghwa, Yunho, Yeosang, San, Mingi, Wooyoung …",
+      "wiki": "https://de.wikipedia.org/wiki/Ateez",
+      "land": "Südkorea",
+      "spotify": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
     }
   },
   {
@@ -29136,26 +29181,6 @@
     }
   },
   {
-    "id": 42230374,
-    "title": "Thomas Bergersen",
-    "date": "2027-04-19",
-    "time": "20:00",
-    "locationId": 57,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/thomas-bergersen?showing=4206",
-    "spotifyUrl": "",
-    "source": "uberarena",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Orchestral",
-      "text": "Thomas Jacob Bergersen ist ein norwegischer Komponist.",
-      "wiki": "https://de.wikipedia.org/wiki/Thomas_Bergersen",
-      "land": "Norwegen",
-      "spotify": "https://open.spotify.com/artist/6BF0bXbsdujMSMeFZBGcBq"
-    }
-  },
-  {
     "id": 1725683968,
     "title": "VON WEGEN LISBETH - Zusatzshow",
     "date": "2027-04-19",
@@ -29173,6 +29198,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Von_Wegen_Lisbeth",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/0uNoScPvcAL4krqNZfeJBq"
+    }
+  },
+  {
+    "id": 42230374,
+    "title": "Thomas Bergersen",
+    "date": "2027-04-19",
+    "time": "20:00",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/thomas-bergersen?showing=4206",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Orchestral",
+      "text": "Thomas Jacob Bergersen ist ein norwegischer Komponist.",
+      "wiki": "https://de.wikipedia.org/wiki/Thomas_Bergersen",
+      "land": "Norwegen",
+      "spotify": "https://open.spotify.com/artist/6BF0bXbsdujMSMeFZBGcBq"
     }
   },
   {
@@ -38435,6 +38480,19 @@
     "addedAt": "2026-12-09"
   },
   {
+    "id": 867162961,
+    "title": "Hundreds",
+    "date": "2027-10-16",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://loveyourartist.com/de/profiles/waschhaus-potsdam-HDSUW1/events/hundreds-we-become-tour-potsdam-E0CVL7X",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-03"
+  },
+  {
     "id": 966037178,
     "title": "Andreas Gabalier",
     "date": "2027-10-16",
@@ -38453,19 +38511,6 @@
       "land": "Österreich",
       "spotify": "https://open.spotify.com/artist/4rp8rIXbwp93MnStnqDGQD"
     }
-  },
-  {
-    "id": 867162961,
-    "title": "Hundreds",
-    "date": "2027-10-16",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://loveyourartist.com/de/profiles/waschhaus-potsdam-HDSUW1/events/hundreds-we-become-tour-potsdam-E0CVL7X",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-03"
   },
   {
     "id": 2069692133,
