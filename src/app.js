@@ -334,6 +334,13 @@ function isConcertOver(date) {
   const today = localToday()
   return date < today || (date === today && new Date().getHours() >= CONCERT_OVER_HOUR)
 }
+// Nur vorgemerkte (nicht "dabei") Events bleiben am Tag selbst bis 22 Uhr in der Merkliste
+const BOOKMARK_OVER_HOUR = 22
+function isMarkOver(date, isGoing) {
+  if (isGoing) return isConcertOver(date)
+  const today = localToday()
+  return date < today || (date === today && new Date().getHours() >= BOOKMARK_OVER_HOUR)
+}
 
 // Per Hand nachgetragene Konzerte (ohne event_id) sind per Definition besucht und gelten schon am Tag
 // selbst; aus "Bin dabei" angelegte Snapshots erscheinen erst, wenn das Konzert vorbei ist
@@ -678,7 +685,7 @@ const SETTINGS_GUIDE = [
     ['Monatsübersicht', 'Tage mit Events sind hervorgehoben, die Punkte darunter zeigen, wie viel los ist (1 Punkt: 1 bis 2 Events, 2 Punkte: 3 bis 5, 3 Punkte: mehr). Heute hat einen hellen Ring. Tippe auf einen Tag, um alle Events an diesem Tag zu sehen, mehrere Tage lassen sich gleichzeitig auswählen.']
   ]],
   ['Gemerkt', [
-    ['Meine Merkliste', 'Deine vorgemerkten Events und die, bei denen Du dabei bist. Unter jeder Karte steht, wer das Event ebenfalls {herz} vorgemerkt hat oder {haken} dabei ist: „Du“, Lords mit Namen und alle übrigen als „weitere Lords“ (nur Lords mit freigegebener Merkliste).'],
+    ['Meine Merkliste', 'Deine vorgemerkten Events und die, bei denen Du dabei bist. Unter jeder Karte steht, wer das Event ebenfalls {herz} vorgemerkt hat oder {haken} dabei ist: „Du“, Lords mit Namen und alle übrigen als „weitere Lords“ (nur Lords mit freigegebener Merkliste). Nur vorgemerkte Events verschwinden am Eventtag um 22 Uhr, „dabei“-Events wandern um 20 Uhr in die History.'],
     ['Merklisten anderer Lords', 'Wische oben über die Überschrift oder tippe auf die Pfeile {pfeile} bzw. die Punkte, um „Merkliste von Lord …“ zu sehen. Gezeigt werden die kommenden Events des Lords. Unter jeder Karte steht wie in Deiner Merkliste, wer {haken} dabei ist oder {herz} vorgemerkt hat. Die Karten funktionieren wie in den Events: Nach links wischen und {herz} „Vormerken“ oder {haken} „Bin dabei“ übernimmt das Event in Deine eigene Merkliste. Die fremde Liste änderst Du nie.'],
     ['Doppeltipp', 'Doppeltipp auf den Reiter „Gemerkt“ springt zurück zu „Meine Merkliste“.']
   ]],
@@ -971,7 +978,8 @@ function attachSettingsEvents() {
 function renderBottomNav() {
   // Nur noch anstehende Events zählen (wie die Karten der Merkliste), keine bereits besuchten
   const markedIds = new Set([...bookmarked, ...going].filter(Boolean).map(String))
-  const bmCount = events.filter(e => markedIds.has(String(e.id)) && !isConcertOver(e.date)).length
+  const goingIds = new Set(going.filter(Boolean).map(String))
+  const bmCount = events.filter(e => markedIds.has(String(e.id)) && !isMarkOver(e.date, goingIds.has(String(e.id)))).length
   const tabs = [
     { id: 'liste', label: 'Events', icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="9" y1="6" x2="20" y2="6"/><line x1="9" y1="12" x2="20" y2="12"/><line x1="9" y1="18" x2="20" y2="18"/><circle cx="4" cy="6" r="1.5" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.5" fill="currentColor" stroke="none"/></svg>` },
     { id: 'kalender', label: 'Kalender', icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>` },
@@ -1349,7 +1357,7 @@ function renderBookmarkedOwnHtml() {
   // Besuchte Konzerte gehören in die History und nicht mehr in die Merkliste. Das darf nicht davon
   // abhängen, dass der Scraper das Event aus events.json entfernt hat (läuft nur wöchentlich, bis
   // dahin standen vergangene "dabei"-Events weiter in der Liste - siehe isConcertOver)
-  const bookmarkedEvents = events.filter(e => !isConcertOver(e.date) && bookmarked.some(b => b == e.id) && !going.some(g => g == e.id))
+  const bookmarkedEvents = events.filter(e => !isMarkOver(e.date, false) && bookmarked.some(b => b == e.id) && !going.some(g => g == e.id))
   const goingEvents = events.filter(e => !isConcertOver(e.date) && going.some(g => g == e.id))
   const allEvents = [
     ...goingEvents.map(e => ({ ...e, _status: 'dabei' })),
@@ -1378,7 +1386,7 @@ function renderBookmarkedOwnHtml() {
 function renderBookmarkPeerHtml(p) {
   const status = new Map()
   for (const m of p.marks) if (m.status === 'going' || !status.has(m.eventId)) status.set(m.eventId, m.status)
-  const list = events.filter(e => !isConcertOver(e.date) && status.has(String(e.id)))
+  const list = events.filter(e => status.has(String(e.id)) && !isMarkOver(e.date, status.get(String(e.id)) === 'going'))
     .sort((a, b) => (Number(status.get(String(b.id)) === 'going') - Number(status.get(String(a.id)) === 'going')) || byDateTime(a, b))
   if (!list.length) return `<p class="text-sm pt-2" style="color:rgba(255,255,255,0.6);">Keine anstehenden Events vorgemerkt.</p>`
   return `<div class="space-y-3 pt-2">${list.map(e => renderEventCard(e, { showMarks: true })).join('')}</div>`

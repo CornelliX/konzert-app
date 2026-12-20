@@ -965,11 +965,21 @@ async function scrapeUrbanSpree() {
   }
   const baseUrl = 'https://www.urbanspree.com/program/concerts/'
 
+  // Mehrere Versuche: in CI scheiterte Seite 2 einmal mit "fetch failed", dann fehlten alle
+  // Termine vor März (Seite 1 = die fernsten Termine, absteigend sortiert)
   async function fetchPage(url) {
-    const res = await fetch(url, {
-      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' }
-    })
-    return res.text()
+    for (let attempt = 1; ; attempt++) {
+      try {
+        const res = await fetch(url, {
+          headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' }
+        })
+        if (!res.ok) throw new Error(`HTTP ${res.status}`)
+        return await res.text()
+      } catch (e) {
+        if (attempt === 4) throw e
+        await new Promise(r => setTimeout(r, 3000 * attempt))
+      }
+    }
   }
 
   function parsePage($) {
@@ -1012,7 +1022,7 @@ async function scrapeUrbanSpree() {
     // Events sind absteigend sortiert – Seiten durchgehen bis alle Events in der Vergangenheit
     let page = 1
     let done = false
-    while (!done) {
+    while (!done && page <= 30) {
       const url = page === 1 ? baseUrl : `${baseUrl}?page=${page}`
       const html = await fetchPage(url)
       const $ = cheerio.load(html)
