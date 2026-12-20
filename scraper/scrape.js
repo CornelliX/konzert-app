@@ -2947,77 +2947,6 @@ async function scrapeZitadelleSpandau() {
   return events
 }
 
-async function scrapeMVBLeipzig() {
-  console.log('📡 MVB Leipzig (ICS)...')
-  const events = []
-  const seen = new Set()
-  try {
-    const headers = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' }
-
-    // My-Calendar-WordPress-Plugin: HTML-Seite liefert per Query-Param nur einzelne Monate
-    // und deren "nächster Monat"-Link führt inzwischen ins Leere (404). Der ICS-Export
-    // desselben Plugins liefert dieselben Monatsausschnitte zuverlässig als iCal.
-    const now = new Date()
-    const urls = []
-    for (let i = 0; i <= 4; i++) {
-      const cur = new Date(now.getFullYear(), now.getMonth() + i, 1)
-      const nxt = new Date(now.getFullYear(), now.getMonth() + i + 1, 1)
-      urls.push(`https://mvb-leipzig.de/feed/my-calendar-ics/?dy=1&month=${cur.getMonth() + 1}&nmonth=${nxt.getMonth() + 1}&nyr=${nxt.getFullYear()}&time=month&yr=${cur.getFullYear()}`)
-    }
-
-    const feeds = await Promise.all(urls.map(url => fetch(url, { headers }).then(r => r.ok ? r.text() : null)))
-    for (const text of feeds) {
-      if (!text) continue
-      let vevents
-      try {
-        const comp = new ICAL.Component(ICAL.parse(text))
-        vevents = comp.getAllSubcomponents('vevent')
-      } catch { continue }
-
-      for (const ve of vevents) {
-        let ev
-        try { ev = new ICAL.Event(ve) } catch { continue }
-        const title = (ev.summary || '').trim()
-        if (!title || !ev.startDate) continue
-
-        // Ganztägige Termine (VALUE=DATE) sind "floating" - über toJSDate() liefe die
-        // lokale Zeitzone des Runners mit rein und würde das Datum verschieben.
-        // Direkt die iCal-Datumsfelder nehmen statt über ein JS-Date zu gehen.
-        // Auch bei Terminen mit Uhrzeit die Rohfelder nehmen: der Feed beschriftet seine Ortszeit
-        // mit TZID=Etc/GMT+0 (Wandzeit 20:00 steht als 20:00 drin) - über toJSDate()/UTC hing das
-        // Ergebnis davon ab, wie das Plugin die Zone deklariert
-        const d = ev.startDate
-        const date = `${d.year}-${String(d.month).padStart(2, '0')}-${String(d.day).padStart(2, '0')}`
-        const time = d.isDate ? '20:00' : `${String(d.hour).padStart(2, '0')}:${String(d.minute).padStart(2, '0')}`
-        if (date < today()) continue
-
-        const key = date + title
-        if (seen.has(key)) continue
-        seen.add(key)
-
-        const ticketUrl = ve.getFirstPropertyValue('url') || 'https://mvb-leipzig.de/events/'
-
-        events.push({
-          title, date, time,
-          locationId: 48,
-          // "categories" ist bei diesem Feed nur ein fixes Serien-Label ("Dark-Party") für
-          // alle Events, keine echte Pro-Event-Kategorie - daher nicht für die Typ-Erkennung nutzen
-          type: detectType(title),
-          description: '',
-          ticketUrl,
-          spotifyUrl: '',
-          source: 'mvbleipzig'
-        })
-      }
-    }
-
-    console.log(`  ✓ ${events.length} Events`)
-  } catch(e) {
-    console.log(`  ✗ MVB Leipzig: ${e.message}`)
-  }
-  return events
-}
-
 async function scrapeNaTo() {
   console.log('📡 naTo Leipzig...')
   const events = []
@@ -3649,7 +3578,6 @@ async function main() {
     scrapePrachtwerk(),
     scrapeTheaterDesWestens(),
     scrapeZitadelleSpandau(),
-    scrapeMVBLeipzig(),
     scrapeNaTo(),
     scrapeNochBesserLeben(),
     scrapeNeuesSchauspiel(),
