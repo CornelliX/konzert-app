@@ -605,26 +605,6 @@
     "addedAt": "2026-11-01"
   },
   {
-    "id": 372020866,
-    "title": "mitte - elektronisches zur nacht - die reihe",
-    "date": "2026-12-23",
-    "time": "21:00",
-    "locationId": 20,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-8.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-11-07",
-    "bandInfo": {
-      "genre": "Dance",
-      "text": "",
-      "wiki": "",
-      "land": "Südkorea",
-      "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
-    }
-  },
-  {
     "id": 506813876,
     "title": "Seksendört - Live 2026",
     "date": "2026-12-23",
@@ -649,6 +629,26 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 372020866,
+    "title": "mitte - elektronisches zur nacht - die reihe",
+    "date": "2026-12-23",
+    "time": "21:00",
+    "locationId": 20,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-8.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-11-07",
+    "bandInfo": {
+      "genre": "Dance",
+      "text": "",
+      "wiki": "",
+      "land": "Südkorea",
+      "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
+    }
   },
   {
     "id": 1018905440,
@@ -1679,19 +1679,6 @@
     }
   },
   {
-    "id": 291041555,
-    "title": "GELEE (GER) & LYNT (GER) live @ Ilses Erika + A DISCO (80s vs. Italo Disco)",
-    "date": "2026-12-29",
-    "time": "20:30",
-    "locationId": 20,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/gelee-ger-lynt-ger-live-ilses-erika-a-disco-80s-vs-italo-disco.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-11-07"
-  },
-  {
     "id": 1248891027,
     "title": "17 Hippies",
     "date": "2026-12-29",
@@ -1703,6 +1690,19 @@
     "spotifyUrl": "",
     "source": "kesselhaus",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": 291041555,
+    "title": "GELEE (GER) & LYNT (GER) live @ Ilses Erika + A DISCO (80s vs. Italo Disco)",
+    "date": "2026-12-29",
+    "time": "20:30",
+    "locationId": 20,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/gelee-ger-lynt-ger-live-ilses-erika-a-disco-80s-vs-italo-disco.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-11-07"
   },
   {
     "id": 1760531462,
@@ -2246,19 +2246,6 @@
     "addedAt": "2026-11-15"
   },
   {
-    "id": 366892765,
-    "title": "SILVESTER IM ILSES ERIKA – Vorprogramm mit THE GOLDEN STALLONES (live) und Party mit dem Ilses Erika DJ-Team!",
-    "date": "2026-12-31",
-    "time": "21:00",
-    "locationId": 20,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/silvester-im-ilses-erika-vorprogramm-mit-the-golden-stallones-live-und-party-mit-dem-ilses-erika-dj-team.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-11-07"
-  },
-  {
     "id": 149727039,
     "title": "Quasimodo Silvester Party 26/27",
     "date": "2026-12-31",
@@ -2315,6 +2302,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 366892765,
+    "title": "SILVESTER IM ILSES ERIKA – Vorprogramm mit THE GOLDEN STALLONES (live) und Party mit dem Ilses Erika DJ-Team!",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "locationId": 20,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/silvester-im-ilses-erika-vorprogramm-mit-the-golden-stallones-live-und-party-mit-dem-ilses-erika-dj-team.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-11-07"
   },
   {
     "id": 1008455102,
@@ -3000,6 +3000,19 @@
     "addedAt": "2026-11-20"
   },
   {
+    "id": 1998185581,
+    "title": "Eden Cami",
+    "date": "2027-01-06",
+    "time": "21:00",
+    "locationId": 9,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.wildatheartberlin.de/concerts.php",
+    "spotifyUrl": "",
+    "source": "wildatheart",
+    "addedAt": "2026-10-21"
+  },
+  {
     "id": 875981028,
     "title": "mitte - elektronisches zur nacht - die reihe",
     "date": "2027-01-06",
@@ -3018,19 +3031,6 @@
       "land": "Südkorea",
       "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
     }
-  },
-  {
-    "id": 1998185581,
-    "title": "Eden Cami",
-    "date": "2027-01-06",
-    "time": "21:00",
-    "locationId": 9,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.wildatheartberlin.de/concerts.php",
-    "spotifyUrl": "",
-    "source": "wildatheart",
-    "addedAt": "2026-10-21"
   },
   {
     "id": 1790077791,
@@ -3560,19 +3560,6 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 1062295004,
-    "title": "CREATURES OF THE NIGHT",
-    "date": "2027-01-08",
-    "time": "23:00",
-    "locationId": 20,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/creatures-of-the-night-2.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 805747498,
     "title": "INDIE CLUB BERLIN",
     "date": "2027-01-08",
@@ -3584,6 +3571,19 @@
     "spotifyUrl": "",
     "source": "cassiopeia",
     "addedAt": "2026-12-20"
+  },
+  {
+    "id": 1062295004,
+    "title": "CREATURES OF THE NIGHT",
+    "date": "2027-01-08",
+    "time": "23:00",
+    "locationId": 20,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/creatures-of-the-night-2.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 565886558,
@@ -4456,19 +4456,6 @@
     "addedAt": "2026-12-10"
   },
   {
-    "id": 2139943982,
-    "title": "DAS ILSES ERIKA CLUB QUIZ",
-    "date": "2027-01-12",
-    "time": "19:00",
-    "locationId": 20,
-    "type": "sonstige",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/das-ilses-erika-club-quiz-3.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 925112401,
     "title": "Orden Ogan",
     "date": "2027-01-12",
@@ -4487,6 +4474,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/3t5X2CVDf5mrlIx1SdvWYM"
     }
+  },
+  {
+    "id": 2139943982,
+    "title": "DAS ILSES ERIKA CLUB QUIZ",
+    "date": "2027-01-12",
+    "time": "19:00",
+    "locationId": 20,
+    "type": "sonstige",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/das-ilses-erika-club-quiz-3.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 2113738104,
@@ -4769,39 +4769,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 1058307223,
-    "title": "Frohes Altes Neues oder Hangover Party",
-    "date": "2027-01-13",
-    "time": "20:30",
-    "locationId": 29,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://www.kesselhaus.net/de/calendar/-P6-WWHvsXmiyjJURqQK",
-    "spotifyUrl": "",
-    "source": "kesselhaus",
-    "addedAt": "2026-12-20"
-  },
-  {
-    "id": 1892857984,
-    "title": "mitte - elektronisches zur nacht - die reihe",
-    "date": "2027-01-13",
-    "time": "21:00",
-    "locationId": 20,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-10.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-09",
-    "bandInfo": {
-      "genre": "Dance",
-      "text": "",
-      "wiki": "",
-      "land": "Südkorea",
-      "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
-    }
-  },
-  {
     "id": 689143497,
     "title": "Shahak Shapira | CROWDSOURCED – 100% improvisiert | LEIPZIG | DEUTSCH",
     "date": "2027-01-13",
@@ -4845,6 +4812,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Diego_Pi%C3%B1era",
       "land": "Uruguay",
       "spotify": ""
+    }
+  },
+  {
+    "id": 1892857984,
+    "title": "mitte - elektronisches zur nacht - die reihe",
+    "date": "2027-01-13",
+    "time": "21:00",
+    "locationId": 20,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-10.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-12-09",
+    "bandInfo": {
+      "genre": "Dance",
+      "text": "",
+      "wiki": "",
+      "land": "Südkorea",
+      "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
     }
   },
   {
@@ -5340,19 +5327,6 @@
     "addedAt": "2026-11-18"
   },
   {
-    "id": 774663881,
-    "title": "Boris Grebenshchikov und die Band Aquarium",
-    "date": "2027-01-15",
-    "time": "20:00",
-    "locationId": 29,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://www.kesselhaus.net/de/calendar/-P8UuoPRNENqDXhL8CMn",
-    "spotifyUrl": "",
-    "source": "kesselhaus",
-    "addedAt": "2026-12-20"
-  },
-  {
     "id": 817811970,
     "title": "Arcadius Didavi Quartet",
     "date": "2027-01-15",
@@ -5451,19 +5425,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 531978597,
-    "title": "RETURN OF THE PROPELLAS: CARAMBRELLAS RECORDS NIGHT x ILSES ERIKA",
-    "date": "2027-01-15",
-    "time": "21:00",
-    "locationId": 20,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/return-of-the-propellas-carambrellas-records-night-x-ilses-erika.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1219922202,
     "title": "Eight Piece Box + Pornscars",
     "date": "2027-01-15",
@@ -5495,6 +5456,19 @@
       "land": "Deutschland",
       "spotify": ""
     }
+  },
+  {
+    "id": 531978597,
+    "title": "RETURN OF THE PROPELLAS: CARAMBRELLAS RECORDS NIGHT x ILSES ERIKA",
+    "date": "2027-01-15",
+    "time": "21:00",
+    "locationId": 20,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/return-of-the-propellas-carambrellas-records-night-x-ilses-erika.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 1179073187,
@@ -6079,6 +6053,18 @@
     }
   },
   {
+    "id": 917412695,
+    "title": "ZSONGO x CLOSE FRIENDS",
+    "date": "2027-01-16",
+    "time": "23:00",
+    "type": "party",
+    "locationId": 30,
+    "source": "metropol",
+    "ticketUrl": "https://metropol-berlin.de/event/2027-01-16-zsongo-x-close-friends/",
+    "spotifyUrl": "",
+    "addedAt": "2026-12-20"
+  },
+  {
     "id": 489722296,
     "title": "TIME WARP 2006 - die Hits von vor 20 Jahren",
     "date": "2027-01-16",
@@ -6090,18 +6076,6 @@
     "spotifyUrl": "",
     "source": "ilseserika",
     "addedAt": "2026-11-07"
-  },
-  {
-    "id": 917412695,
-    "title": "ZSONGO x CLOSE FRIENDS",
-    "date": "2027-01-16",
-    "time": "23:00",
-    "type": "party",
-    "locationId": 30,
-    "source": "metropol",
-    "ticketUrl": "https://metropol-berlin.de/event/2027-01-16-zsongo-x-close-friends/",
-    "spotifyUrl": "",
-    "addedAt": "2026-12-20"
   },
   {
     "id": 1234655320,
@@ -6424,19 +6398,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 2008174408,
-    "title": "SHE KNEW SHE WAS NOBODY’S MEAT -  Feministische Lesereihe im Ilses Erika",
-    "date": "2027-01-19",
-    "time": "19:00",
-    "locationId": 20,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/she-knew-she-was-nobody-s-meat-feministische-lesereihe-im-ilses-erika.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 965611260,
     "title": "ZAQ Medienquiz",
     "date": "2027-01-19",
@@ -6448,6 +6409,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": 2008174408,
+    "title": "SHE KNEW SHE WAS NOBODY’S MEAT -  Feministische Lesereihe im Ilses Erika",
+    "date": "2027-01-19",
+    "time": "19:00",
+    "locationId": 20,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/she-knew-she-was-nobody-s-meat-feministische-lesereihe-im-ilses-erika.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 1169709524,
@@ -6720,6 +6694,19 @@
     "addedAt": "2026-12-16"
   },
   {
+    "id": 1640476213,
+    "title": "Undead Abuelas",
+    "date": "2027-01-20",
+    "time": "21:00",
+    "locationId": 9,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.wildatheartberlin.de/concerts.php",
+    "spotifyUrl": "",
+    "source": "wildatheart",
+    "addedAt": "2026-09-22"
+  },
+  {
     "id": 366729700,
     "title": "mitte - elektronisches zur nacht - die reihe",
     "date": "2027-01-20",
@@ -6738,19 +6725,6 @@
       "land": "Südkorea",
       "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
     }
-  },
-  {
-    "id": 1640476213,
-    "title": "Undead Abuelas",
-    "date": "2027-01-20",
-    "time": "21:00",
-    "locationId": 9,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.wildatheartberlin.de/concerts.php",
-    "spotifyUrl": "",
-    "source": "wildatheart",
-    "addedAt": "2026-09-22"
   },
   {
     "id": 1770275707,
@@ -7270,19 +7244,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 615039308,
-    "title": "IN THE HOUSE W/ ELBA & PHOEBE",
-    "date": "2027-01-22",
-    "time": "23:00",
-    "locationId": 20,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/in-the-house.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-10"
-  },
-  {
     "id": 612643948,
     "title": "Forever Young Party",
     "date": "2027-01-22",
@@ -7294,6 +7255,19 @@
     "spotifyUrl": "",
     "source": "cassiopeia",
     "addedAt": "2026-12-20"
+  },
+  {
+    "id": 615039308,
+    "title": "IN THE HOUSE W/ ELBA & PHOEBE",
+    "date": "2027-01-22",
+    "time": "23:00",
+    "locationId": 20,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/in-the-house.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-12-10"
   },
   {
     "id": 1432930639,
@@ -8347,26 +8321,6 @@
     }
   },
   {
-    "id": 1093707975,
-    "title": "Michael Mittermeier",
-    "date": "2027-01-26",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/en/event/michael-mittermeier-oldboy-sind-wir-bald-da-waschhaus-potsdam-21472721/",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06",
-    "bandInfo": {
-      "genre": "Comedy",
-      "text": "Michael Fritz Mittermeier ist ein deutscher Komiker und Autor aus Oberbayern.",
-      "wiki": "https://de.wikipedia.org/wiki/Michael_Mittermeier",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/6YaEUXcDvvadliynN6PVGN"
-    }
-  },
-  {
     "id": 1830715674,
     "title": "aespa",
     "date": "2027-01-26",
@@ -8384,6 +8338,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Aespa",
       "land": "Südkorea",
       "spotify": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+    }
+  },
+  {
+    "id": 1093707975,
+    "title": "Michael Mittermeier",
+    "date": "2027-01-26",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/en/event/michael-mittermeier-oldboy-sind-wir-bald-da-waschhaus-potsdam-21472721/",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Comedy",
+      "text": "Michael Fritz Mittermeier ist ein deutscher Komiker und Autor aus Oberbayern.",
+      "wiki": "https://de.wikipedia.org/wiki/Michael_Mittermeier",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/6YaEUXcDvvadliynN6PVGN"
     }
   },
   {
@@ -8470,19 +8444,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 1385451248,
-    "title": "Chris Conde",
-    "date": "2027-01-27",
-    "time": "19:30",
-    "locationId": 50,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#chris-conde",
-    "spotifyUrl": "",
-    "source": "nbl",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 1884360819,
     "title": "André Rieu",
     "date": "2027-01-27",
@@ -8501,6 +8462,19 @@
       "land": "Niederlande",
       "spotify": "https://open.spotify.com/artist/3hJv5p2HwekJysNB2NDnEC"
     }
+  },
+  {
+    "id": 1385451248,
+    "title": "Chris Conde",
+    "date": "2027-01-27",
+    "time": "19:30",
+    "locationId": 50,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#chris-conde",
+    "spotifyUrl": "",
+    "source": "nbl",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 568272910,
@@ -8602,26 +8576,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 1088544195,
-    "title": "mitte - elektronisches zur nacht - die reihe",
-    "date": "2027-01-27",
-    "time": "21:00",
-    "locationId": 20,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-11.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-09",
-    "bandInfo": {
-      "genre": "Dance",
-      "text": "",
-      "wiki": "",
-      "land": "Südkorea",
-      "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
-    }
-  },
-  {
     "id": 1498343900,
     "title": "Lowmind",
     "date": "2027-01-27",
@@ -8655,6 +8609,26 @@
     "addedAt": "2026-11-20"
   },
   {
+    "id": 1088544195,
+    "title": "mitte - elektronisches zur nacht - die reihe",
+    "date": "2027-01-27",
+    "time": "21:00",
+    "locationId": 20,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/mitte-elektronisches-zur-nacht-die-reihe-11.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-12-09",
+    "bandInfo": {
+      "genre": "Dance",
+      "text": "",
+      "wiki": "",
+      "land": "Südkorea",
+      "spotify": "https://open.spotify.com/artist/6fCyMC1lggj922bchujEF8"
+    }
+  },
+  {
     "id": 1277857242,
     "title": "EMERGENZA BERLIN",
     "date": "2027-01-28",
@@ -8681,19 +8655,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 513136070,
-    "title": "NERD QUIZ",
-    "date": "2027-01-28",
-    "time": "19:00",
-    "locationId": 20,
-    "type": "sonstige",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/nerd-quiz.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1838151942,
     "title": "Off the Rails #9: Av Freya & Vega Vi",
     "date": "2027-01-28",
@@ -8704,6 +8665,19 @@
     "ticketUrl": "https://badehaus-berlin.com/events/off-the-rails-9-av-freya-vega-vi/",
     "spotifyUrl": "",
     "source": "badehaus",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": 513136070,
+    "title": "NERD QUIZ",
+    "date": "2027-01-28",
+    "time": "19:00",
+    "locationId": 20,
+    "type": "sonstige",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/nerd-quiz.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
     "addedAt": "2026-12-09"
   },
   {
@@ -8727,19 +8701,6 @@
     }
   },
   {
-    "id": 1058331213,
-    "title": "Matching Drapes + BUBBY & BUBBY",
-    "date": "2027-01-28",
-    "time": "19:30",
-    "locationId": 50,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#matching-drapes",
-    "spotifyUrl": "",
-    "source": "nbl",
-    "addedAt": "2026-12-20"
-  },
-  {
     "id": 564402070,
     "title": "HORST EVERS",
     "date": "2027-01-28",
@@ -8758,6 +8719,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/30vCuQxn5qM98oPF5dYnUi"
     }
+  },
+  {
+    "id": 1058331213,
+    "title": "Matching Drapes + BUBBY & BUBBY",
+    "date": "2027-01-28",
+    "time": "19:30",
+    "locationId": 50,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#matching-drapes",
+    "spotifyUrl": "",
+    "source": "nbl",
+    "addedAt": "2026-12-20"
   },
   {
     "id": 1739848827,
@@ -9280,19 +9254,6 @@
     "addedAt": "2026-11-01"
   },
   {
-    "id": 1037805102,
-    "title": "Soziale Wärme",
-    "date": "2027-01-29",
-    "time": "21:00",
-    "locationId": 50,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#soziale-waerme",
-    "spotifyUrl": "",
-    "source": "nbl",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 1696162145,
     "title": "Humboldt Night",
     "date": "2027-01-29",
@@ -9317,6 +9278,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1037805102,
+    "title": "Soziale Wärme",
+    "date": "2027-01-29",
+    "time": "21:00",
+    "locationId": 50,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#soziale-waerme",
+    "spotifyUrl": "",
+    "source": "nbl",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 1237797949,
@@ -11044,19 +11018,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 1117271180,
-    "title": "BLUSH ALWAYS (GER) live @ Ilses Erika + Party w/ Ms Lightning (female fronted Indie/Pop)",
-    "date": "2027-02-05",
-    "time": "21:00",
-    "locationId": 20,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://www.ilseserika.de/termine-65/blush-always-ger-live-ilses-erika-party-w-mrs-lightning-female-fronted-indie-pop.html",
-    "spotifyUrl": "",
-    "source": "ilseserika",
-    "addedAt": "2026-11-01"
-  },
-  {
     "id": 154517093,
     "title": "Vicious Victorious + Not Your Mother",
     "date": "2027-02-05",
@@ -11088,6 +11049,19 @@
       "land": "Deutschland",
       "spotify": ""
     }
+  },
+  {
+    "id": 1117271180,
+    "title": "BLUSH ALWAYS (GER) live @ Ilses Erika + Party w/ Ms Lightning (female fronted Indie/Pop)",
+    "date": "2027-02-05",
+    "time": "21:00",
+    "locationId": 20,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://www.ilseserika.de/termine-65/blush-always-ger-live-ilses-erika-party-w-mrs-lightning-female-fronted-indie-pop.html",
+    "spotifyUrl": "",
+    "source": "ilseserika",
+    "addedAt": "2026-11-01"
   },
   {
     "id": 1434381855,
@@ -12141,19 +12115,6 @@
     }
   },
   {
-    "id": 1803103784,
-    "title": "Lover - A Tribute to Taylor Swift",
-    "date": "2027-02-09",
-    "time": "20:00",
-    "locationId": 25,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.tempodrom.de/event/lover-a_tribute_to_taylor_swift_2027-02-09_20/",
-    "spotifyUrl": "",
-    "source": "tempodrom",
-    "addedAt": "2026-08-17"
-  },
-  {
     "id": 267142171,
     "title": "Leonard Cohen",
     "date": "2027-02-09",
@@ -12172,6 +12133,19 @@
       "land": "Kanada",
       "spotify": "https://open.spotify.com/artist/5l8VQNuIg0turYE1VtM9zV"
     }
+  },
+  {
+    "id": 1803103784,
+    "title": "Lover - A Tribute to Taylor Swift",
+    "date": "2027-02-09",
+    "time": "20:00",
+    "locationId": 25,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.tempodrom.de/event/lover-a_tribute_to_taylor_swift_2027-02-09_20/",
+    "spotifyUrl": "",
+    "source": "tempodrom",
+    "addedAt": "2026-08-17"
   },
   {
     "id": 1677571768,
@@ -14657,26 +14631,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 274988741,
-    "title": "John Summit",
-    "date": "2027-02-18",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/john-summit-ufo-2027-02-18",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Dance · EDM · House",
-      "text": "John Summit ist ein US-amerikanischer DJ und Musikproduzent im Bereich Tech House.",
-      "wiki": "https://de.wikipedia.org/wiki/John_Summit",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205"
-    }
-  },
-  {
     "id": 668534519,
     "title": "Betti Kruse",
     "date": "2027-02-18",
@@ -14694,6 +14648,26 @@
       "wiki": "",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/5vC8iRhh9UyoIBc72VaPe5"
+    }
+  },
+  {
+    "id": 274988741,
+    "title": "John Summit",
+    "date": "2027-02-18",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/john-summit-ufo-2027-02-18",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Dance · EDM · House",
+      "text": "John Summit ist ein US-amerikanischer DJ und Musikproduzent im Bereich Tech House.",
+      "wiki": "https://de.wikipedia.org/wiki/John_Summit",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205"
     }
   },
   {
@@ -15569,6 +15543,19 @@
     }
   },
   {
+    "id": 696952858,
+    "title": "Winterzirkus: Cirquemétrage",
+    "date": "2027-02-20",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "sonstige",
+    "description": "",
+    "ticketUrl": "https://t-werk.reservix.de/p/reservix/event/2644861",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 1313603170,
     "title": "Chase & Status",
     "date": "2027-02-20",
@@ -15587,19 +15574,6 @@
       "land": "Großbritannien",
       "spotify": "https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq"
     }
-  },
-  {
-    "id": 696952858,
-    "title": "Winterzirkus: Cirquemétrage",
-    "date": "2027-02-20",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "sonstige",
-    "description": "",
-    "ticketUrl": "https://t-werk.reservix.de/p/reservix/event/2644861",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 1285711879,
@@ -19378,26 +19352,6 @@
     "addedAt": "2026-11-01"
   },
   {
-    "id": 1950040374,
-    "title": "Kool & The Gang",
-    "date": "2027-03-06",
-    "time": "20:00",
-    "locationId": 54,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/kool-the-gang-max-schmeling-halle-2027-03-06",
-    "spotifyUrl": "",
-    "source": "max-schmeling-halle",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Funk · Disco · Jazz",
-      "text": "Kool & the Gang ist eine US-amerikanische Soul-, Funk und Disco-Band, die weltweit mehr als 80 Millionen Alben verkauft hat.",
-      "wiki": "https://de.wikipedia.org/wiki/Kool_%26_the_Gang",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/3VNITwohbvU5Wuy5PC6dsI"
-    }
-  },
-  {
     "id": 755675933,
     "title": "Carlito",
     "date": "2027-03-06",
@@ -19428,6 +19382,26 @@
       "wiki": "https://de.wikipedia.org/wiki/M._I._A.",
       "land": "Sri Lanka",
       "spotify": "https://open.spotify.com/artist/0QJIPDAEDILuo8AIq3pMuU"
+    }
+  },
+  {
+    "id": 1950040374,
+    "title": "Kool & The Gang",
+    "date": "2027-03-06",
+    "time": "20:00",
+    "locationId": 54,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/kool-the-gang-max-schmeling-halle-2027-03-06",
+    "spotifyUrl": "",
+    "source": "max-schmeling-halle",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Funk · Disco · Jazz",
+      "text": "Kool & the Gang ist eine US-amerikanische Soul-, Funk und Disco-Band, die weltweit mehr als 80 Millionen Alben verkauft hat.",
+      "wiki": "https://de.wikipedia.org/wiki/Kool_%26_the_Gang",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/3VNITwohbvU5Wuy5PC6dsI"
     }
   },
   {
@@ -20729,26 +20703,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 1603476598,
-    "title": "Schwarze Grütze",
-    "date": "2027-03-11",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://loveyourartist.com/de/profiles/waschhaus-potsdam-HDSUW1/events/schwarze-grutze-elegant-potsdam-PAPLD7",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06",
-    "bandInfo": {
-      "genre": "",
-      "text": "Schwarze Grütze ist ein deutsches Musikkabarettduo aus Potsdam, bestehend aus Dirk Pursche und Stefan Klucke.",
-      "wiki": "https://de.wikipedia.org/wiki/Schwarze_Gr%C3%BCtze",
-      "land": "",
-      "spotify": ""
-    }
-  },
-  {
     "id": 617736245,
     "title": "Teddy Swims",
     "date": "2027-03-11",
@@ -20766,6 +20720,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Teddy_Swims",
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
+    }
+  },
+  {
+    "id": 1603476598,
+    "title": "Schwarze Grütze",
+    "date": "2027-03-11",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://loveyourartist.com/de/profiles/waschhaus-potsdam-HDSUW1/events/schwarze-grutze-elegant-potsdam-PAPLD7",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "",
+      "text": "Schwarze Grütze ist ein deutsches Musikkabarettduo aus Potsdam, bestehend aus Dirk Pursche und Stefan Klucke.",
+      "wiki": "https://de.wikipedia.org/wiki/Schwarze_Gr%C3%BCtze",
+      "land": "",
+      "spotify": ""
     }
   },
   {
@@ -21105,19 +21079,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 640049581,
-    "title": "Comedyflash",
-    "date": "2027-03-12",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "sonstige",
-    "description": "",
-    "ticketUrl": "https://standup-republic.de/events/comedyflash-potsdam_12523",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 1654236736,
     "title": "Xavier Naidoo",
     "date": "2027-03-12",
@@ -21136,6 +21097,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/47RPLpnGhBRTjQrRBOev9s"
     }
+  },
+  {
+    "id": 640049581,
+    "title": "Comedyflash",
+    "date": "2027-03-12",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "sonstige",
+    "description": "",
+    "ticketUrl": "https://standup-republic.de/events/comedyflash-potsdam_12523",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 1605496030,
@@ -22533,19 +22507,6 @@
     }
   },
   {
-    "id": 293050161,
-    "title": "Kirsten Fuchs",
-    "date": "2027-03-18",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://t.rausgegangen.de/tickets/kirsten-fuchs-2",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06"
-  },
-  {
     "id": 38507416,
     "title": "Maite Kelly",
     "date": "2027-03-18",
@@ -22564,6 +22525,19 @@
       "land": "Irland",
       "spotify": "https://open.spotify.com/artist/67e4k4hUdeTb0UIm878liJ"
     }
+  },
+  {
+    "id": 293050161,
+    "title": "Kirsten Fuchs",
+    "date": "2027-03-18",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://t.rausgegangen.de/tickets/kirsten-fuchs-2",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-11-06"
   },
   {
     "id": 539720315,
@@ -25081,6 +25055,19 @@
     "addedAt": "2026-11-02"
   },
   {
+    "id": 1273221715,
+    "title": "CLAIR OBSCUR: EXPEDITION 33 - A PAINTED SYMPHONY",
+    "date": "2027-04-01",
+    "time": "20:00",
+    "locationId": 57,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.uber-arena.de/en/events/detail/clair-obscur",
+    "spotifyUrl": "",
+    "source": "uberarena",
+    "addedAt": "2026-11-02"
+  },
+  {
     "id": 1480200304,
     "title": "Megadeth",
     "date": "2027-04-01",
@@ -25099,19 +25086,6 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf"
     }
-  },
-  {
-    "id": 1273221715,
-    "title": "CLAIR OBSCUR: EXPEDITION 33 - A PAINTED SYMPHONY",
-    "date": "2027-04-01",
-    "time": "20:00",
-    "locationId": 57,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-arena.de/en/events/detail/clair-obscur",
-    "spotifyUrl": "",
-    "source": "uberarena",
-    "addedAt": "2026-11-02"
   },
   {
     "id": 96586695,
@@ -25389,26 +25363,6 @@
     "addedAt": "2026-11-08"
   },
   {
-    "id": 1354475027,
-    "title": "Samra & Capital Bra",
-    "date": "2027-04-02",
-    "time": "20:00",
-    "locationId": 54,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/samra-capital-bra-max-schmeling-halle-2027-04-02",
-    "spotifyUrl": "",
-    "source": "max-schmeling-halle",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Hip Hop · Pop Rap · Trap",
-      "land": "Deutschland",
-      "text": "Samra ist ein deutscher Rapper und Unternehmer, dessen Werke größtenteils dem Deutschrap zuzuordnen sind.",
-      "wiki": "https://de.wikipedia.org/wiki/Samra",
-      "spotify": "https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0"
-    }
-  },
-  {
     "id": 1524239872,
     "title": "Kontrollverlust",
     "date": "2027-04-02",
@@ -25426,6 +25380,26 @@
       "wiki": "",
       "land": "",
       "spotify": "https://open.spotify.com/artist/4xPelDZ8JrhLr5ji8YrhHT"
+    }
+  },
+  {
+    "id": 1354475027,
+    "title": "Samra & Capital Bra",
+    "date": "2027-04-02",
+    "time": "20:00",
+    "locationId": 54,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/samra-capital-bra-max-schmeling-halle-2027-04-02",
+    "spotifyUrl": "",
+    "source": "max-schmeling-halle",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Hip Hop · Pop Rap · Trap",
+      "land": "Deutschland",
+      "text": "Samra ist ein deutscher Rapper und Unternehmer, dessen Werke größtenteils dem Deutschrap zuzuordnen sind.",
+      "wiki": "https://de.wikipedia.org/wiki/Samra",
+      "spotify": "https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0"
     }
   },
   {
@@ -25664,26 +25638,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 1723912918,
-    "title": "AK Ausserkontrolle",
-    "date": "2027-04-03",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/ak-ausserkontrolle-ufo-2027-04-03",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Hip Hop · Gangsta Rap",
-      "text": "AK Ausserkontrolle, auch stilisiert AK AU65ERKONTROLLE, ist ein Deutschrapper kurdischer Herkunft aus Berlin-Wedding.",
-      "wiki": "https://de.wikipedia.org/wiki/AK_Ausserkontrolle",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/07SFzTMeYf5P8Rd32a9Zzw"
-    }
-  },
-  {
     "id": 978745001,
     "title": "ASP",
     "date": "2027-04-03",
@@ -25701,6 +25655,26 @@
       "wiki": "https://de.wikipedia.org/wiki/ASP_(Band)",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/7cWnPCnFKYKg5W0JKaf118"
+    }
+  },
+  {
+    "id": 1723912918,
+    "title": "AK Ausserkontrolle",
+    "date": "2027-04-03",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/ak-ausserkontrolle-ufo-2027-04-03",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Hip Hop · Gangsta Rap",
+      "text": "AK Ausserkontrolle, auch stilisiert AK AU65ERKONTROLLE, ist ein Deutschrapper kurdischer Herkunft aus Berlin-Wedding.",
+      "wiki": "https://de.wikipedia.org/wiki/AK_Ausserkontrolle",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/07SFzTMeYf5P8Rd32a9Zzw"
     }
   },
   {
@@ -25875,6 +25849,19 @@
     }
   },
   {
+    "id": 2003033559,
+    "title": "Schöne Töne Live",
+    "date": "2027-04-04",
+    "time": "20:00",
+    "locationId": 59,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.rbb-online.de/unternehmen/service/veranstaltungen/2026/schoene-toene-live.html",
+    "spotifyUrl": "",
+    "source": "rbb-sendesaal",
+    "addedAt": "2026-12-20"
+  },
+  {
     "id": 902277711,
     "title": "Trettmann",
     "date": "2027-04-04",
@@ -25893,19 +25880,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/6QzzeKV0VcnT2vJMYDPuL4"
     }
-  },
-  {
-    "id": 2003033559,
-    "title": "Schöne Töne Live",
-    "date": "2027-04-04",
-    "time": "20:00",
-    "locationId": 59,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.rbb-online.de/unternehmen/service/veranstaltungen/2026/schoene-toene-live.html",
-    "spotifyUrl": "",
-    "source": "rbb-sendesaal",
-    "addedAt": "2026-12-20"
   },
   {
     "id": 1346301370,
@@ -26314,26 +26288,6 @@
     }
   },
   {
-    "id": 401277128,
-    "title": "Wladimir Kaminer",
-    "date": "2027-04-08",
-    "time": "19:30",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://t.rausgegangen.de/tickets/muttertage-geschichten-von-den-heldinnen-des-alltags-von-wla",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06",
-    "bandInfo": {
-      "genre": "Belletristik und Literatur",
-      "text": "Wladimir Wiktorowitsch Kaminer ist ein russisch-deutscher Schriftsteller und Kolumnist.",
-      "wiki": "https://de.wikipedia.org/wiki/Wladimir_Kaminer",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/48ADPqKo4qL5XHXcWJiV0V"
-    }
-  },
-  {
     "id": 167974458,
     "title": "ATEEZ",
     "date": "2027-04-08",
@@ -26351,6 +26305,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Ateez",
       "land": "Südkorea",
       "spotify": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
+    }
+  },
+  {
+    "id": 401277128,
+    "title": "Wladimir Kaminer",
+    "date": "2027-04-08",
+    "time": "19:30",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://t.rausgegangen.de/tickets/muttertage-geschichten-von-den-heldinnen-des-alltags-von-wla",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Belletristik und Literatur",
+      "text": "Wladimir Wiktorowitsch Kaminer ist ein russisch-deutscher Schriftsteller und Kolumnist.",
+      "wiki": "https://de.wikipedia.org/wiki/Wladimir_Kaminer",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/48ADPqKo4qL5XHXcWJiV0V"
     }
   },
   {
@@ -26763,6 +26737,19 @@
     "addedAt": "2026-11-11"
   },
   {
+    "id": 803466855,
+    "title": "Gimme Gimme Party",
+    "date": "2027-04-09",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://gimmegimmeparty.com/n/npotsdam-09042027",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 431188216,
     "title": "die ärzte",
     "date": "2027-04-09",
@@ -26781,19 +26768,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/0cbL6CYnRqpAxf1evwUVQD"
     }
-  },
-  {
-    "id": 803466855,
-    "title": "Gimme Gimme Party",
-    "date": "2027-04-09",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://gimmegimmeparty.com/n/npotsdam-09042027",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 263658985,
@@ -27152,6 +27126,19 @@
     }
   },
   {
+    "id": 1261599022,
+    "title": "KAMERUN QRELLA GROUP",
+    "date": "2027-04-10",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://t.rausgegangen.de/tickets/kamerun-qrella-group",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-11-06"
+  },
+  {
     "id": 784934854,
     "title": "PA69",
     "date": "2027-04-10",
@@ -27170,19 +27157,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/1f3unG8ouGKD4s3iscIA5h"
     }
-  },
-  {
-    "id": 1261599022,
-    "title": "KAMERUN QRELLA GROUP",
-    "date": "2027-04-10",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://t.rausgegangen.de/tickets/kamerun-qrella-group",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-11-06"
   },
   {
     "id": 862637095,
@@ -28478,6 +28452,19 @@
     }
   },
   {
+    "id": 1901277675,
+    "title": "Massendefekt",
+    "date": "2027-04-16",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://loveyourartist.com/de/profiles/waschhaus-potsdam-HDSUW1/events/massendefekt-15-jahre-potsdam-EL519YH",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-16"
+  },
+  {
     "id": 1192051608,
     "title": "2HOLLIS",
     "date": "2027-04-16",
@@ -28496,19 +28483,6 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/72NhFAGG5Pt91VbheJeEPG"
     }
-  },
-  {
-    "id": 1901277675,
-    "title": "Massendefekt",
-    "date": "2027-04-16",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://loveyourartist.com/de/profiles/waschhaus-potsdam-HDSUW1/events/massendefekt-15-jahre-potsdam-EL519YH",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-16"
   },
   {
     "id": 768767105,
@@ -28990,26 +28964,6 @@
     }
   },
   {
-    "id": 404841951,
-    "title": "Thirty Seconds To Mars",
-    "date": "2027-04-18",
-    "time": "20:00",
-    "locationId": 55,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.velodrom.de/events/event/thirty-seconds-to-mars-velodrom-2027-04-18",
-    "spotifyUrl": "",
-    "source": "velodrom",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Alternative Rock · Rock · Alternative Pop",
-      "text": "Thirty Seconds to Mars ist eine aus Los Angeles stammende Alternative-Rock-Band, die vom Schauspieler Jared Leto und seinem Bruder Shannon Leto gegründet wurde.",
-      "wiki": "https://de.wikipedia.org/wiki/Thirty_Seconds_to_Mars",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/0RqtSIYZmd4fiBKVFqyIqD"
-    }
-  },
-  {
     "id": 1710285563,
     "title": "Nichtseattle",
     "date": "2027-04-18",
@@ -29027,6 +28981,26 @@
       "wiki": "",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/5zUhb5Aml8PD4UJqlPwVKW"
+    }
+  },
+  {
+    "id": 404841951,
+    "title": "Thirty Seconds To Mars",
+    "date": "2027-04-18",
+    "time": "20:00",
+    "locationId": 55,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.velodrom.de/events/event/thirty-seconds-to-mars-velodrom-2027-04-18",
+    "spotifyUrl": "",
+    "source": "velodrom",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Alternative Rock · Rock · Alternative Pop",
+      "text": "Thirty Seconds to Mars ist eine aus Los Angeles stammende Alternative-Rock-Band, die vom Schauspieler Jared Leto und seinem Bruder Shannon Leto gegründet wurde.",
+      "wiki": "https://de.wikipedia.org/wiki/Thirty_Seconds_to_Mars",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/0RqtSIYZmd4fiBKVFqyIqD"
     }
   },
   {
@@ -29207,26 +29181,6 @@
     }
   },
   {
-    "id": 1725683968,
-    "title": "VON WEGEN LISBETH - Zusatzshow",
-    "date": "2027-04-19",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://landstreicher-konzerte.de/konzerte/von-wegen-lisbeth-p-27-2",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-03",
-    "bandInfo": {
-      "genre": "Indie Pop · Indie Rock",
-      "text": "Von Wegen Lisbeth ist eine deutsche Indie-Pop-Band aus Berlin, die 2006 unter dem Namen Fluchtweg gegründet wurde und später unter anderem den Namen Harry Hurtig trug.",
-      "wiki": "https://de.wikipedia.org/wiki/Von_Wegen_Lisbeth",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/0uNoScPvcAL4krqNZfeJBq"
-    }
-  },
-  {
     "id": 42230374,
     "title": "Thomas Bergersen",
     "date": "2027-04-19",
@@ -29244,6 +29198,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Thomas_Bergersen",
       "land": "Norwegen",
       "spotify": "https://open.spotify.com/artist/6BF0bXbsdujMSMeFZBGcBq"
+    }
+  },
+  {
+    "id": 1725683968,
+    "title": "VON WEGEN LISBETH - Zusatzshow",
+    "date": "2027-04-19",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://landstreicher-konzerte.de/konzerte/von-wegen-lisbeth-p-27-2",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-03",
+    "bandInfo": {
+      "genre": "Indie Pop · Indie Rock",
+      "text": "Von Wegen Lisbeth ist eine deutsche Indie-Pop-Band aus Berlin, die 2006 unter dem Namen Fluchtweg gegründet wurde und später unter anderem den Namen Harry Hurtig trug.",
+      "wiki": "https://de.wikipedia.org/wiki/Von_Wegen_Lisbeth",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/0uNoScPvcAL4krqNZfeJBq"
     }
   },
   {
@@ -31138,6 +31112,19 @@
     "addedAt": "2026-11-20"
   },
   {
+    "id": 437055342,
+    "title": "Dirk von Lowtzow",
+    "date": "2027-04-30",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://t.rausgegangen.de/tickets/dirk-von-lowtzow-detektive-lesung-konzert-1",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-20"
+  },
+  {
     "id": 1047003357,
     "title": "Paula Hartmann",
     "date": "2027-04-30",
@@ -31156,19 +31143,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/3Fl31gc0mEUC2H0JWL1vic"
     }
-  },
-  {
-    "id": 437055342,
-    "title": "Dirk von Lowtzow",
-    "date": "2027-04-30",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://t.rausgegangen.de/tickets/dirk-von-lowtzow-detektive-lesung-konzert-1",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-20"
   },
   {
     "id": 1109027722,
@@ -32676,26 +32650,6 @@
     }
   },
   {
-    "id": 1600386665,
-    "title": "Hilary Duff",
-    "date": "2027-05-12",
-    "time": "20:00",
-    "locationId": 55,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.velodrom.de/events/event/hilary-duff-velodrom-2027-05-12",
-    "spotifyUrl": "",
-    "source": "velodrom",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Pop · Teen Pop",
-      "text": "Hilary Erhard Duff ist eine US-amerikanische Sängerin, Schauspielerin, Autorin und Unternehmerin.",
-      "wiki": "https://de.wikipedia.org/wiki/Hilary_Duff",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/2S9W9aSAd7e5mp8WqWxN2h"
-    }
-  },
-  {
     "id": 55262890,
     "title": "Gracie Abrams",
     "date": "2027-05-12",
@@ -32713,6 +32667,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Gracie_Abrams",
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5"
+    }
+  },
+  {
+    "id": 1600386665,
+    "title": "Hilary Duff",
+    "date": "2027-05-12",
+    "time": "20:00",
+    "locationId": 55,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.velodrom.de/events/event/hilary-duff-velodrom-2027-05-12",
+    "spotifyUrl": "",
+    "source": "velodrom",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Pop · Teen Pop",
+      "text": "Hilary Erhard Duff ist eine US-amerikanische Sängerin, Schauspielerin, Autorin und Unternehmerin.",
+      "wiki": "https://de.wikipedia.org/wiki/Hilary_Duff",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/2S9W9aSAd7e5mp8WqWxN2h"
     }
   },
   {
@@ -33672,19 +33646,6 @@
     }
   },
   {
-    "id": 1029389140,
-    "title": "Morad",
-    "date": "2027-05-21",
-    "time": "20:00",
-    "locationId": 55,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.velodrom.de/events/event/morad-velodrom-2027-05-21",
-    "spotifyUrl": "",
-    "source": "velodrom",
-    "addedAt": "2026-12-10"
-  },
-  {
     "id": 433720973,
     "title": "Greta Van Fleet",
     "date": "2027-05-21",
@@ -33703,6 +33664,19 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/4NpFxQe2UvRCAjto3JqlSl"
     }
+  },
+  {
+    "id": 1029389140,
+    "title": "Morad",
+    "date": "2027-05-21",
+    "time": "20:00",
+    "locationId": 55,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.velodrom.de/events/event/morad-velodrom-2027-05-21",
+    "spotifyUrl": "",
+    "source": "velodrom",
+    "addedAt": "2026-12-10"
   },
   {
     "id": 774964148,
@@ -38072,6 +38046,19 @@
     }
   },
   {
+    "id": 2040253311,
+    "title": "Gimme Gimme Party",
+    "date": "2027-10-08",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://gimmegimmeparty.com/n/npotsdam-08102027",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 1184615382,
     "title": "SIDO",
     "date": "2027-10-08",
@@ -38090,19 +38077,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
     }
-  },
-  {
-    "id": 2040253311,
-    "title": "Gimme Gimme Party",
-    "date": "2027-10-08",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://gimmegimmeparty.com/n/npotsdam-08102027",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 993484551,
@@ -38506,19 +38480,6 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 867162961,
-    "title": "Hundreds",
-    "date": "2027-10-16",
-    "time": "20:00",
-    "locationId": 58,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://loveyourartist.com/de/profiles/waschhaus-potsdam-HDSUW1/events/hundreds-we-become-tour-potsdam-E0CVL7X",
-    "spotifyUrl": "",
-    "source": "waschhaus",
-    "addedAt": "2026-12-03"
-  },
-  {
     "id": 966037178,
     "title": "Andreas Gabalier",
     "date": "2027-10-16",
@@ -38537,6 +38498,19 @@
       "land": "Österreich",
       "spotify": "https://open.spotify.com/artist/4rp8rIXbwp93MnStnqDGQD"
     }
+  },
+  {
+    "id": 867162961,
+    "title": "Hundreds",
+    "date": "2027-10-16",
+    "time": "20:00",
+    "locationId": 58,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://loveyourartist.com/de/profiles/waschhaus-potsdam-HDSUW1/events/hundreds-we-become-tour-potsdam-E0CVL7X",
+    "spotifyUrl": "",
+    "source": "waschhaus",
+    "addedAt": "2026-12-03"
   },
   {
     "id": 2069692133,
@@ -40808,19 +40782,6 @@
     }
   },
   {
-    "id": 859814175,
-    "title": "Souly",
-    "date": "2027-11-27",
-    "time": "20:00",
-    "locationId": 56,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.ufo-velodrom.de/events/event/souly-ufo-2027-11-27",
-    "spotifyUrl": "",
-    "source": "ufo",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1552471871,
     "title": "Wincent Weiss",
     "date": "2027-11-27",
@@ -40839,6 +40800,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/12xme1fwd3iGEW7rF9b6tp"
     }
+  },
+  {
+    "id": 859814175,
+    "title": "Souly",
+    "date": "2027-11-27",
+    "time": "20:00",
+    "locationId": 56,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.ufo-velodrom.de/events/event/souly-ufo-2027-11-27",
+    "spotifyUrl": "",
+    "source": "ufo",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 1191439357,
@@ -41295,26 +41269,6 @@
     "addedAt": "2026-11-03"
   },
   {
-    "id": 1715847159,
-    "title": "makko",
-    "date": "2027-12-10",
-    "time": "20:00",
-    "locationId": 54,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/makko-max-schmeling-halle-2027-12-10",
-    "spotifyUrl": "",
-    "source": "max-schmeling-halle",
-    "addedAt": "2026-11-30",
-    "bandInfo": {
-      "genre": "Rap · Hip Hop",
-      "land": "Deutschland",
-      "text": "Makko ist ein deutscher Musiker aus Berlin.",
-      "wiki": "https://de.wikipedia.org/wiki/Makko",
-      "spotify": "https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt"
-    }
-  },
-  {
     "id": 1405853410,
     "title": "Ray Wilson",
     "date": "2027-12-10",
@@ -41332,6 +41286,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Ray_Wilson_(Musiker)",
       "land": "Großbritannien",
       "spotify": "https://open.spotify.com/artist/7dkRevTc1Sgu4UBC656n9a"
+    }
+  },
+  {
+    "id": 1715847159,
+    "title": "makko",
+    "date": "2027-12-10",
+    "time": "20:00",
+    "locationId": 54,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.max-schmeling-halle.de/events/event/makko-max-schmeling-halle-2027-12-10",
+    "spotifyUrl": "",
+    "source": "max-schmeling-halle",
+    "addedAt": "2026-11-30",
+    "bandInfo": {
+      "genre": "Rap · Hip Hop",
+      "land": "Deutschland",
+      "text": "Makko ist ein deutscher Musiker aus Berlin.",
+      "wiki": "https://de.wikipedia.org/wiki/Makko",
+      "spotify": "https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt"
     }
   },
   {
