@@ -325,11 +325,11 @@ async function checkRadarMatches(loaded = null) {
   if (matches.length) showRadarBanner(matches)
 }
 
-// Ein Konzert gilt als besucht, sobald sein Tag vorbei ist - oder am Konzerttag selbst ab 20 Uhr
+// Ein Konzert gilt als besucht, sobald sein Tag vorbei ist - oder am Konzerttag selbst ab 21 Uhr
 // Ortszeit: wer den "dabei"-Status bis dahin nicht geändert hat, ist mit Sicherheit dort, und kann
 // direkt nach dem Konzert Sterne vergeben. Einheitliche Regel für History-Sichtbarkeit, "letztes
 // Konzert" (Radar-Automatik), Snapshot-Löschen beim Entmarkieren und die Radar-Termin-Prüfung.
-const CONCERT_OVER_HOUR = 20
+const CONCERT_OVER_HOUR = 21
 function isConcertOver(date) {
   const today = localToday()
   return date < today || (date === today && new Date().getHours() >= CONCERT_OVER_HOUR)
@@ -685,12 +685,12 @@ const SETTINGS_GUIDE = [
     ['Monatsübersicht', 'Tage mit Events sind hervorgehoben, die Punkte darunter zeigen, wie viel los ist (1 Punkt: 1 bis 2 Events, 2 Punkte: 3 bis 5, 3 Punkte: mehr). Heute hat einen hellen Ring. Tippe auf einen Tag, um alle Events an diesem Tag zu sehen, mehrere Tage lassen sich gleichzeitig auswählen.']
   ]],
   ['Gemerkt', [
-    ['Meine Merkliste', 'Deine vorgemerkten Events und die, bei denen Du dabei bist. Unter jeder Karte steht, wer das Event ebenfalls {herz} vorgemerkt hat oder {haken} dabei ist: „Du“, Lords mit Namen und alle übrigen als „weitere Lords“ (nur Lords mit freigegebener Merkliste). Nur vorgemerkte Events verschwinden am Eventtag um 22 Uhr, „dabei“-Events wandern um 20 Uhr in die History.'],
+    ['Meine Merkliste', 'Deine vorgemerkten Events und die, bei denen Du dabei bist. Unter jeder Karte steht, wer das Event ebenfalls {herz} vorgemerkt hat oder {haken} dabei ist: „Du“, Lords mit Namen und alle übrigen als „weitere Lords“ (nur Lords mit freigegebener Merkliste). Nur vorgemerkte Events verschwinden am Eventtag um 22 Uhr, „dabei“-Events wandern um 21 Uhr in die History.'],
     ['Merklisten anderer Lords', 'Wische oben über die Überschrift oder tippe auf die Pfeile {pfeile} bzw. die Punkte, um „Merkliste von Lord …“ zu sehen. Gezeigt werden die kommenden Events des Lords. Unter jeder Karte steht wie in Deiner Merkliste, wer {haken} dabei ist oder {herz} vorgemerkt hat. Die Karten funktionieren wie in den Events: Nach links wischen und {herz} „Vormerken“ oder {haken} „Bin dabei“ übernimmt das Event in Deine eigene Merkliste. Die fremde Liste änderst Du nie.'],
     ['Doppeltipp', 'Doppeltipp auf den Reiter „Gemerkt“ springt zurück zu „Meine Merkliste“.']
   ]],
   ['History', [
-    ['Meine History', 'Deine besuchten Konzerte. Ein Event mit „Bin dabei“ erscheint hier am Konzerttag ab 20 Uhr automatisch. Vergib bis zu 5 Sterne {stern}, mit {plus} trägst Du ein früheres Konzert nach.'],
+    ['Meine History', 'Deine besuchten Konzerte. Ein Event mit „Bin dabei“ erscheint hier am Konzerttag ab 21 Uhr automatisch. Vergib bis zu 5 Sterne {stern}, mit {plus} trägst Du ein früheres Konzert nach.'],
     ['Icons bei jedem Konzert', '{spotify} Spotify, {radar} zum Radar (nochmal tippen: wieder entfernen, mit Rückfrage; hat der Künstler schon ein anstehendes Konzert, springt die App stattdessen zu diesem Event) und {edit} Bearbeiten. Beim Bearbeiten änderst Du Name, Location und Datum, markierst den Act mit „Support“ (steht dann grau als „(Support)“ hinter dem Namen) oder löschst den Eintrag (roter Knopf).'],
     ['Fotos', 'Beim Nachtragen mit {plus} und beim Bearbeiten {edit} fügst Du bis zu 3 Erinnerungsfotos hinzu („+ Foto“, Mediathek oder Kamera) oder entfernst sie mit ×. Sie werden erst mit „Speichern“ übernommen. Unter dem Konzert erscheinen die Fotos als Galerie: bei mehreren wischst Du seitwärts oder tippst auf die Pfeile {pfeile}. Die Fotos sind nur für Dich sichtbar, solange Du sie nicht in den Einstellungen freigibst.'],
     ['Statistik', 'Tippe in der Kopfzeile auf {statistik} (unter {plus}). Es öffnet sich die Statistik aus Deiner History: „Dieses Jahr“, „Vorherige Jahre“ (aufklappbar, jedes Jahr mit Einträgen einzeln) und „Insgesamt“ (Konzerte, Sterne, Locations, Künstler, Monat mit meisten Konzerten, hochgeladene Fotos; bei anderen Lords nur, wenn sie ihre Fotos freigegeben haben). Hat kein anderer Lord einen höheren Wert, steht dahinter eine Krone 👑 (LORD-REKORD), bei Gleichstand bei allen. Mehrere Konzerte an einem Abend in derselben Location (z. B. Support und Hauptact) zählen für die Top 5 der Locations als ein Besuch. Verglichen wird mit allen Lords, die ihre History freigegeben haben.'],
@@ -1652,7 +1652,7 @@ function renderHistoryDatePicker(prefix = 'history') {
 function renderHistoryListHtml(historyEntries, readOnly = false) {
   if (!historyEntries.length) return readOnly
     ? `<p class="text-sm" style="color:rgba(255,255,255,0.6);">Noch keine besuchten Konzerte sichtbar.</p>`
-    : `<div style="color:rgba(255,255,255,0.6);"><p class="text-sm">Noch keine besuchten Konzerte eingetragen.</p><p class="text-xs" style="margin:6px 0 14px; line-height:1.5;">Mit „Bin dabei“ markierte Konzerte erscheinen hier am Konzerttag ab 20 Uhr von selbst. Frühere Konzerte trägst Du nach.</p><button data-history-add-toggle class="btn-glass rounded-xl syne text-sm font-semibold" style="height:44px; padding:0 22px; color:white;">Konzert nachtragen</button></div>`
+    : `<div style="color:rgba(255,255,255,0.6);"><p class="text-sm">Noch keine besuchten Konzerte eingetragen.</p><p class="text-xs" style="margin:6px 0 14px; line-height:1.5;">Mit „Bin dabei“ markierte Konzerte erscheinen hier am Konzerttag ab 21 Uhr von selbst. Frühere Konzerte trägst Du nach.</p><button data-history-add-toggle class="btn-glass rounded-xl syne text-sm font-semibold" style="height:44px; padding:0 22px; color:white;">Konzert nachtragen</button></div>`
   let html = ''
   let lastYear = null
   for (const h of historyEntries) {
