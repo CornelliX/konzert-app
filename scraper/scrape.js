@@ -110,6 +110,19 @@ function decodeEntities(str) {
   return cheerio.load(str, null, false).text()
 }
 
+// Netzwerkfehler ("fetch failed", Verbindungsabbruch) einmalig kurz wiederholen: einzelne Aussetzer im CI
+// ließen sonst ganze Venues (Säälchen, Ritter Butzke, Urban Spree ...) für einen Lauf auf 0 Events fallen.
+// HTTP-Fehlercodes (403, 404 ...) werden nicht wiederholt; das entscheidet weiter jeder Scraper selbst.
+const _fetch = globalThis.fetch
+globalThis.fetch = async (...args) => {
+  for (let attempt = 1; ; attempt++) {
+    try { return await _fetch(...args) } catch (e) {
+      if (attempt >= 3) throw e
+      await new Promise(r => setTimeout(r, 1500 * attempt))
+    }
+  }
+}
+
 function parseTime(str) {
   if (!str) return '20:00'
   const m = str.match(/(\d{1,2}):(\d{2})/)
@@ -1791,30 +1804,23 @@ async function scrapeMetropol() {
     })
     const html = await res.text()
     const $ = cheerio.load(html)
-    const months = { Januar:1, Februar:2, März:3, April:4, Apr:4, Mai:5, Juni:6, Juli:7, August:8, Sep:9, September:9, Oktober:10, Okt:10, Nov:11, November:11, Dez:12, Dezember:12 }
     const seen = new Set()
 
-    $('li').each((_, el) => {
-      const text = $(el).text().trim()
-      // Format: "18/ März 2026 20:00"
-      // \p{L} statt \w: \w trifft keine Umlaute, "März" fiel sonst komplett heraus
-      const dateMatch = text.match(/(\d{1,2})\s*\/\s*(\p{L}+\.?)\s+(\d{4})\s+(\d{1,2}):(\d{2})/u)
-      if (!dateMatch) return
-      const monthKey = dateMatch[2].replace('.','')
-      const month = months[monthKey]
-      if (!month) return
-      const date = `${dateMatch[3]}-${String(month).padStart(2,'0')}-${String(dateMatch[1]).padStart(2,'0')}`
+    // Seit 12/2026: <li class="ev" data-cats="party"> mit time[datetime], a.ev__link (Titel) und span.ev__cat.
+    // Kategorie von der Seite hat Vorrang vor Titel-Raten (detectType)
+    $('li.ev').each((_, el) => {
+      const a = $(el).find('a.ev__link').first()
+      if ($(el).hasClass('is-cancelled')) return
+      const m = ($(el).find('time[datetime]').attr('datetime') || '').match(/^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})/)
+      if (!m) return
+      const [, date, time] = m
       if (date < today()) return
-      const time = `${String(dateMatch[4]).padStart(2,'0')}:${dateMatch[5]}`
-      const title = $(el).find('h2').first().text().trim()
+      const title = a.text().replace(/\s+/g, ' ').trim()
       if (!title || seen.has(date + title)) return
       seen.add(date + title)
-      const href = $(el).find('a[href*="/event/"]').first().attr('href') || ''
-      // Kategorie von der Seite hat Vorrang vor Titel-Raten (detectType) - vorher hier ein
-      // doppelter "type"-Objektschlüssel, wodurch die Kategorie-Auswertung nie ankam
-      const cat = $(el).find('a[href*="/categories/"]').first().text().trim().toLowerCase()
+      const cat = ($(el).attr('data-cats') || $(el).find('.ev__cat').text()).trim().toLowerCase()
       const type = cat === 'party' ? 'party' : cat === 'ceremony' ? 'sonstige' : detectType(title)
-      events.push({ title, date, time, type, locationId: 30, source: 'metropol', ticketUrl: href, spotifyUrl: '', relocatedTo: relocationTarget(text) })
+      events.push({ title, date, time, type, locationId: 30, source: 'metropol', ticketUrl: a.attr('href') || '', spotifyUrl: '', relocatedTo: relocationTarget($(el).text().trim()) })
     })
     console.log(`  ✓ ${events.length} Events`)
   } catch(e) { console.log(`  ✗ Metropol: ${e.message}`) }
@@ -1975,16 +1981,16 @@ async function scrapeTrinity() {
     const months = { Januar:1, Februar:2, März:3, April:4, Mai:5, Juni:6, Juli:7, August:8, September:9, Oktober:10, November:11, Dezember:12 }
     const seen = new Set()
     $('a[href*="/event/"]').each((_, el) => {
-      const lines = $(el).text().trim().split('\n').map(l => l.trim()).filter(Boolean)
-      if (lines.length < 4) return
-      const day = parseInt(lines[0])
-      const month = months[lines[1]]
-      const year = parseInt(lines[2])
+      // Seit 12/2026 ohne Zeilenumbrüche im Text: Felder über die Klassen lesen
+      const day = parseInt($(el).find('.day-event').first().text())
+      const month = months[$(el).find('.month-event').first().text().trim()]
+      const year = parseInt($(el).find('.year-event').first().text())
       if (!day || !month || !year) return
       const date = `${year}-${String(month).padStart(2,'0')}-${String(day).padStart(2,'0')}`
       if (date < today()) return
-      const title = lines[3]
-      const locationName = lines[4] || ''
+      const title = $(el).find('.event-name').first().text().replace(/\s+/g, ' ').trim()
+      const locationName = $(el).find('.city-name').first().text().replace(/\s+/g, ' ').trim()
+      if (!title) return
       // Nur bekannte Locations
       const locationId = Object.entries(locationMap).find(([k]) => locationName.includes(k))?.[1]
       if (!locationId) return
@@ -2106,10 +2112,11 @@ async function scrapeCassiopeia() {
         const timeMatch = text.match(/Beginn\s*(\d{1,2}):(\d{2})/)
         const time = timeMatch ? `${String(timeMatch[1]).padStart(2,'0')}:${timeMatch[2]}` : '20:00'
 
-        // Titel steht im Text direkt nach "Monat YYYY" und vor "Weekday + Datum"
-        // Wochentag-Kürzel gefolgt von Tageszahl (DD.MM.) verhindert false-matches in Titeln
-        const titleMatch = text.match(/(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\s+\d{4}\s*([\s\S]+?)\s*(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\d{1,2}\./)
-        let title = titleMatch ? titleMatch[1].trim() : null
+        // Titel steht in h2.subheading.event (Wochentage im Fließtext sind deutsch, daher nicht mehr per Regex);
+        // sichtbares "Cancelled"-Flag = abgesagt (versteckte Flags tragen w-condition-invisible)
+        const title = $(el).find('h2.subheading.event').first().text().trim()
+        const cancelled = $(el).find('.sold-out:not(.w-condition-invisible)').text().toLowerCase().includes('cancelled')
+        if (cancelled) return
         if (!title || seen.has(date + title)) return
         seen.add(date + title)
 
@@ -2293,85 +2300,33 @@ async function scrapePeterEdel() {
     const res = await fetch('https://www.peteredel.de/events/', {
       headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' }
     })
-    const html = await res.text()
-    const $ = cheerio.load(html)
-    const months = {
-      JANUAR:1,FEBRUAR:2,'MÄRZ':3,APRIL:4,MAI:5,JUNI:6,
-      JULI:7,AUGUST:8,SEPTEMBER:9,OKTOBER:10,NOVEMBER:11,DEZEMBER:12
-    }
-    let currentMonth = 0
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    const $ = cheerio.load(await res.text())
     const seen = new Set()
 
-    // Unbrauchbare Titel-Muster
-    const isBadTitle = (t) =>
-      !t ||
-      t.length < 3 ||
-      /^Tickets/i.test(t) ||
-      /^Abgesagt/i.test(t) ||
-      /^Ausverkauft/i.test(t) ||
-      /^Details/i.test(t) ||
-      /^Abendkasse/i.test(t) ||
-      /^\d+[,.]/.test(t) ||       // fängt mit Preis an
-      /^zzgl\./i.test(t)
-
-    // Monatsüberschriften aus h1 extrahieren
-    $('h1').each((_, el) => {
-      const m = $(el).text().trim().match(/^(\S+)\s+(\d{4})$/)
-      if (m) {
-        currentMonth = months[m[1].toUpperCase()] || currentMonth
-      }
-    })
-
-    // Alle h3 in Dokumentreihenfolge – Datum-h3 dann Titel-h3 sequenziell
-    const allH3 = $('h3').toArray()
-    for (let i = 0; i < allH3.length; i++) {
-      const text = $(allH3[i]).text().trim()
-
-      // Datum-h3: "SA | 14.03." oder "DO | 02.04."
-      const dateMatch = text.match(/\|\s*(\d{1,2})\.(\d{2})\./)
-      if (!dateMatch) continue
-
-      const day   = parseInt(dateMatch[1])
-      const month = parseInt(dateMatch[2])
-      const nowDate = new Date()
-      const year  = month < nowDate.getMonth() + 1 ? nowDate.getFullYear() + 1 : nowDate.getFullYear()
-      const date  = `${year}-${String(month).padStart(2,'0')}-${String(day).padStart(2,'0')}`
-      if (date < today()) continue
-
-      // Nachfolgende h3s bis zum nächsten Datum-h3 durchsuchen
-      let title = ''
-      let titleEl = null
-      for (let j = i + 1; j < allH3.length; j++) {
-        const candidate = $(allH3[j]).text().trim()
-        if (/\|\s*\d{1,2}\.\d{2}\./.test(candidate)) break  // nächstes Datum-h3
-        if (!isBadTitle(candidate)) {
-          title = candidate
-          titleEl = $(allH3[j])
-          break
-        }
-      }
-      if (!title || isBadTitle(title)) continue
-      if (/ausverkauft|abgesagt/i.test(title)) continue
-
-      const rawHref = titleEl?.find('a').first().attr('href') || ''
-      const ticketUrl = rawHref
-        ? (rawHref.startsWith('http') ? rawHref : 'https://www.peteredel.de' + rawHref)
-        : 'https://www.peteredel.de/events/'
-
+    // Seit 12/2026: <li class="card-event" data-status data-start-date> mit Uhrzeit-Badge und Titel-Link
+    $('li.card-event').each((_, el) => {
+      const date = $(el).attr('data-start-date') || ''
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date < today()) return
+      // abgesagte Termine auslassen, ausverkaufte bleiben (Karte bleibt nützlich, Zweitmarkt/Warteliste)
+      if (/abgesagt/i.test($(el).attr('data-status') || '')) return
+      const link = $(el).find('a.card-event__title-link').first()
+      const title = link.text().replace(/\s+/g, ' ').trim()
+      if (!title || /^(abgesagt|ausverkauft)/i.test(title)) return
       const key = date + title
-      if (seen.has(key)) continue
+      if (seen.has(key)) return
       seen.add(key)
-
+      const href = link.attr('href') || ''
       events.push({
-        title, date, time: '20:00',
+        title, date, time: parseTime($(el).find('.card-event__badge-time').text().trim()),
         locationId: 41,
         type: detectType(title),
         description: '',
-        ticketUrl,
+        ticketUrl: href ? (href.startsWith('http') ? href : 'https://www.peteredel.de' + href) : 'https://www.peteredel.de/events/',
         spotifyUrl: '',
         source: 'peter-edel'
       })
-    }
+    })
 
     console.log(`  ✓ ${events.length} Events`)
   } catch(e) {
@@ -3072,22 +3027,17 @@ async function scrapeNaTo() {
     })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     const $ = cheerio.load(await res.text())
-    $('div.event').each((_, el) => {
-      const link = $(el).find('a.link')
-      const href = link.attr('href') || ''
-      // Datum steckt am Ende der URL: /programm/event-name-2026-04-05/
-      const dateMatch = href.match(/(\d{4}-\d{2}-\d{2})\/?$/)
-      if (!dateMatch) return
-      const date = dateMatch[1]
-      if (date < today()) return
-      const time = parseTime($(el).find('span.time').text().trim())
-      const title = $(el).find('span.name').text().trim()
-      if (!title) return
-      const ticketEl = $(el).find('a.ticket')
-      const ticketHref = ticketEl.attr('href') || ''
-      const ticketUrl = ticketHref && ticketHref !== 'n.a.' ? ticketHref : `https://nato-leipzig.de${href}`
-      const typ = $(el).attr('data-typ') || ''
-      const type = typ.toLowerCase() === 'konzert' ? 'konzert' : detectType(title)
+    // Seit 12/2026: <article class="pk-event" data-day data-category data-title data-time>
+    $('article.pk-event').each((_, el) => {
+      const date = $(el).attr('data-day') || ''
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date < today()) return
+      const title = ($(el).attr('data-title') || '').trim()
+      if (!title || /fällt aus|abgesagt/i.test(title)) return
+      const time = parseTime($(el).attr('data-time') || '')
+      const href = $(el).find('a.pk-event-title').attr('href') || ''
+      const ticketHref = $(el).find('.pk-event-actions a[aria-label^="Tickets"]').attr('href') || ''
+      const ticketUrl = ticketHref || (href ? `https://nato-leipzig.de${href}` : 'https://nato-leipzig.de/programm/')
+      const type = ($(el).attr('data-category') || '').toLowerCase() === 'konzert' ? 'konzert' : detectType(title)
       events.push({ title, date, time, locationId: 49, type, description: '', ticketUrl, spotifyUrl: '', source: 'nato' })
     })
     console.log(`  ✓ ${events.length} Events`)
@@ -3390,37 +3340,52 @@ async function scrapeUberArena() {
   console.log('📡 Uber Arena Berlin...')
   const events = []
   try {
-    const res = await fetch('https://www.uber-arena.de/en/events-tickets', {
-      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' }
-    })
-    if (!res.ok) throw new Error(`HTTP ${res.status}`)
-    const $ = cheerio.load(await res.text())
+    const headers = {
+      'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+      'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'en,de;q=0.8'
+    }
+    const get = async (url) => {
+      for (let attempt = 1; ; attempt++) {
+        try {
+          const res = await fetch(url, { headers })
+          if (!res.ok) throw new Error(`HTTP ${res.status}`)
+          return await res.text()
+        } catch (e) {
+          if (attempt === 3) throw e
+          await new Promise(r => setTimeout(r, 2000 * attempt))
+        }
+      }
+    }
+    // Seit 12/2026 zeigt events-tickets nur die nächsten Termine; die Monatsnavigation (data-month)
+    // führt zu /events/month/YYYY-MM/konzert mit allen Konzerten des Monats
+    const $first = cheerio.load(await get('https://www.uber-arena.de/en/events-tickets'))
+    const months = [...new Set($first('[data-month]').map((_, e) => $first(e).attr('data-month')).get().filter(m => /^\d{4}-\d{2}$/.test(m)))].slice(0, 18)
     const seen = new Set()
+    for (const month of months) {
+      const $ = cheerio.load(await get(`https://www.uber-arena.de/en/events/month/${month}/konzert`))
+      $('div.eventItem').each((_, el) => {
+        const titleEl = $(el).find('h3.title a').first()
+        const title = titleEl.text().trim()
+        if (!title) return
 
-    // Alle Kategorien (Concert, Basketball, Ice Hockey, ...) stehen schon im initial gelieferten
-    // HTML, per data-categoryname clientseitig gefiltert - wir picken uns "concert" direkt raus
-    $('div[data-categoryname="concert"]').each((_, el) => {
-      const titleEl = $(el).find('h3.event-title a').first()
-      const title = titleEl.text().trim()
-      if (!title) return
+        const day = $(el).find('.m-date__day').first().text().replace(/\D/g, '')
+        const mon = $(el).find('.m-date__month').first().text().replace(/\D/g, '')
+        const year = $(el).find('.m-date__year').first().text().replace(/\D/g, '').slice(0, 4)
+        if (!day || !mon || !year) return
+        const date = `${year}-${mon.padStart(2, '0')}-${day.padStart(2, '0')}`
+        if (date < today()) return
 
-      const day = $(el).find('.m-date__day').first().text().replace(/\D/g, '')
-      const month = $(el).find('.m-date__month').first().text().replace(/\D/g, '')
-      const year = $(el).find('.m-date__year').first().text().replace(/\D/g, '').slice(0, 4)
-      if (!day || !month || !year) return
-      const date = `${year}-${month.padStart(2, '0')}-${day.padStart(2, '0')}`
-      if (date < today()) return
+        const timeMatch = $(el).find('.m-date__hour').first().text().match(/(\d{1,2}):(\d{2})/)
+        const time = timeMatch ? `${timeMatch[1].padStart(2, '0')}:${timeMatch[2]}` : '20:00'
 
-      const timeMatch = $(el).find('.m-date__hour').first().text().match(/(\d{1,2}):(\d{2})/)
-      const time = timeMatch ? `${timeMatch[1].padStart(2, '0')}:${timeMatch[2]}` : '20:00'
+        const key = date + title
+        if (seen.has(key)) return
+        seen.add(key)
 
-      const key = date + title
-      if (seen.has(key)) return
-      seen.add(key)
-
-      const ticketUrl = titleEl.attr('href') || 'https://www.uber-arena.de/en/events-tickets'
-      events.push({ title, date, time, locationId: 57, type: detectType(title), description: '', ticketUrl, spotifyUrl: '', source: 'uberarena' })
-    })
+        const ticketUrl = titleEl.attr('href') || 'https://www.uber-arena.de/en/events-tickets'
+        events.push({ title, date, time, locationId: 57, type: detectType(title), description: '', ticketUrl, spotifyUrl: '', source: 'uberarena' })
+      })
+    }
 
     console.log(`  ✓ ${events.length} Events`)
   } catch(e) {
