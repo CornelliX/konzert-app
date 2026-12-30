@@ -3620,6 +3620,27 @@ async function main() {
   // Nachteil: ein Venue, das wirklich nichts mehr anbietet, behält seine alten künftigen Events bis
   // zum nächsten erfolgreichen Lauf - sie laufen mit ihrem Datum von selbst ab.
   const fallbackLocationIds = [...new Set(snapshotEvents.map(e => e.locationId).filter(id => id != null))]
+  // Scraper-Check (`node scrape.js check`, alle 14 Tage per GitHub Action): Venues, die gegenüber dem
+  // letzten Snapshot leer oder stark eingebrochen sind, oder gar keine Events haben, landen in health.md
+  if (process.argv[2] === 'check') {
+    const count = list => list.filter(e => e.source !== 'trinity').reduce((m, e) => (m[e.locationId] = (m[e.locationId] || 0) + 1, m), {})
+    const now = count(allEvents), before = count(snapshotEvents.filter(e => e.date >= todayStr2))
+    const dataJs = fs.readFileSync(join(__dirname2, '..', 'src', 'data.js'), 'utf-8')
+    const venues = Object.fromEntries([...dataJs.matchAll(/\{ id: (\d+), name: '([^']*)'/g)].map(m => [m[1], m[2]]))
+    const lines = []
+    for (const id of Object.keys(venues)) {
+      const n = now[id] || 0, b = before[id] || 0
+      if (n === 0) lines.push(`- **${venues[id]}** (id ${id}): 0 Events${b ? `, im letzten Snapshot ${b}` : ''}`)
+      else if (b >= 8 && n < b * 0.5) lines.push(`- **${venues[id]}** (id ${id}): nur ${n} Events, im letzten Snapshot ${b}`)
+    }
+    const rejected = results.filter(r => r.status === 'rejected').length
+    if (rejected) lines.push(`- ${rejected} Scraper sind mit einem Fehler abgebrochen (siehe Log)`)
+    const out = join(__dirname2, 'health.md')
+    if (lines.length) fs.writeFileSync(out, lines.join('\n') + '\n', 'utf-8')
+    else fs.rmSync(out, { force: true })
+    console.log(lines.length ? `\n⚠️ Scraper-Check:\n${lines.join('\n')}` : '\n✅ Scraper-Check: alle Venues liefern Events')
+    return
+  }
   for (const locId of fallbackLocationIds) {
     if (!scrapedLocationIds.has(locId)) {
       const cached = snapshotEvents.filter(e => e.locationId === locId && e.date >= todayStr2)

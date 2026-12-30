@@ -1,0 +1,47 @@
+name: Scraper-Check
+
+# Alle 14 Tage alle Scraper laufen lassen (ohne Deploy, ohne Commit) und bei leeren oder
+# eingebrochenen Venues ein Issue öffnen. Cron kennt kein "alle 14 Tage": läuft jeden Montag,
+# überspringt aber jede zweite Woche.
+on:
+  schedule:
+    - cron: '0 5 * * 1'
+  workflow_dispatch:
+
+# Nie parallel zu Deploy & Scrape (parallele Abrufe lassen Venues leer ausgehen)
+concurrency:
+  group: deploy-and-scrape
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Jede zweite Woche
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ $(( $(date +%s) / 604800 % 2 )) -eq 0 ]; then echo "run=1" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.run
+        with:
+          node-version: '22'
+
+      - name: Scraper prüfen
+        if: steps.gate.outputs.run
+        run: cd scraper && npm install && node scrape.js check
+
+      - name: Issue öffnen bei Auffälligkeiten
+        if: steps.gate.outputs.run
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          [ -f scraper/health.md ] || exit 0
+          gh label create scraper-check --color d93f0b --description "Automatischer Scraper-Check" 2>/dev/null || true
+          { echo "Der Scraper-Check vom $(date +%F) hat Auffälligkeiten gefunden:"; echo; cat scraper/health.md; echo; echo "Log: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; } > body.md
+          gh issue create --title "Scraper-Check $(date +%F): Auffälligkeiten" --label scraper-check --body-file body.md

@@ -24,3 +24,4 @@ dist-ssr
 *.sw?
 scraper/.env
 scraper/lastfm.key
+scraper/health.md
