@@ -2243,6 +2243,15 @@ async function scrapeLark() {
       })
     })
 
+    // Uhrzeit steht nur auf der Detailseite ("Doors 19:00"); Listenseite hat nur das Datum
+    await Promise.all(events.map(async ev => {
+      try {
+        const r = await fetch(ev.ticketUrl, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' } })
+        const m = (await r.text()).match(/Doors\s*(\d{1,2}):(\d{2})/i)
+        if (m) ev.time = `${m[1].padStart(2, '0')}:${m[2]}`
+      } catch (e) {}
+    }))
+
     console.log(`  ✓ ${events.length} Events`)
   } catch(e) {
     console.log(`  ✗ LARK: ${e.message}`)
