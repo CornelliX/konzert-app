@@ -443,19 +443,6 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 215770003,
-    "title": "Die Schöne Silvesterparty 2026 – Sing it back! -ausverkauft-",
-    "date": "2026-12-31",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-30"
-  },
-  {
     "id": 258286149,
     "title": "Silvester in der Kulturbrauerei",
     "date": "2026-12-31",
@@ -480,6 +467,32 @@
     "spotifyUrl": "",
     "source": "zigzag",
     "addedAt": "2026-11-15"
+  },
+  {
+    "id": 215770003,
+    "title": "Die Schöne Silvesterparty 2026 – Sing it back! -ausverkauft-",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-30"
+  },
+  {
+    "id": 1140548690,
+    "title": "SWINGING HORNS – Silvester 2026",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/swinging-horns-silvester-2026/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 366892765,
@@ -884,19 +897,6 @@
     "addedAt": "2026-11-20"
   },
   {
-    "id": 683561701,
-    "title": "Die Schöne Party",
-    "date": "2027-01-02",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 1556397868,
     "title": "Knattertones + Pes De Barro",
     "date": "2027-01-02",
@@ -915,6 +915,19 @@
       "land": "Deutschland",
       "spotify": ""
     }
+  },
+  {
+    "id": 683561701,
+    "title": "Die Schöne Party",
+    "date": "2027-01-02",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 1275233375,
@@ -1301,6 +1314,19 @@
     "addedAt": "2026-12-23"
   },
   {
+    "id": 1931593892,
+    "title": "Patrice L.  Juli Z. // Das Patriarchat spricht Gaslighting, wir sprechen Dissoziation // – konzertante Experimentallesung, Text-Sound-Performance",
+    "date": "2027-01-06",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/patrice-l-juli-z-das-patriarchat-spricht-gaslighting-wir-sprechen-dissoziation-konzertante-experimentallesung-text-sound-performance/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": 676333585,
     "title": "Music Quiz",
     "date": "2027-01-06",
@@ -1417,6 +1443,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/6f1kv0aUPG9I0Rp3dmLCPi"
     }
+  },
+  {
+    "id": 1707439092,
+    "title": "Horns[dʒæz]Session – Eintritt frei",
+    "date": "2027-01-07",
+    "time": "19:30",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/hornsd%ca%92aezsession-eintritt-frei-50/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 204505914,
@@ -1587,6 +1626,19 @@
     "addedAt": "2026-12-20"
   },
   {
+    "id": 1327944660,
+    "title": "Sip&Smash X Deck 2 Deck Kollektiv",
+    "date": "2027-01-08",
+    "time": "19:00",
+    "locationId": 41,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.peteredel.de/events/sip-and-smash-x-deck-2-deck-kollektiv-101252/",
+    "spotifyUrl": "",
+    "source": "peter-edel",
+    "addedAt": "2026-12-20"
+  },
+  {
     "id": 858686246,
     "title": "Nino Katamadze",
     "date": "2027-01-08",
@@ -1605,19 +1657,6 @@
       "land": "Georgien",
       "spotify": ""
     }
-  },
-  {
-    "id": 1327944660,
-    "title": "Sip&Smash X Deck 2 Deck Kollektiv",
-    "date": "2027-01-08",
-    "time": "19:00",
-    "locationId": 41,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.peteredel.de/events/sip-and-smash-x-deck-2-deck-kollektiv-101252/",
-    "spotifyUrl": "",
-    "source": "peter-edel",
-    "addedAt": "2026-12-20"
   },
   {
     "id": 1052465395,
@@ -1703,6 +1742,19 @@
       "wiki": "",
       "spotify": ""
     }
+  },
+  {
+    "id": 734454189,
+    "title": "Minoa – Indie Folk",
+    "date": "2027-01-08",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/minoa-indie-folk/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 693683279,
@@ -1849,19 +1901,6 @@
     "addedAt": "2026-12-23"
   },
   {
-    "id": 1153908220,
-    "title": "Rebel Yell Love the 80s! -auf 3 Floors-",
-    "date": "2027-01-08",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/815eb3a6-0f72-480b-a312-2ae897d432bd",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17"
-  },
-  {
     "id": 2014873985,
     "title": "Veto + Barking Spiders",
     "date": "2027-01-08",
@@ -1880,6 +1919,19 @@
       "land": "Dänemark",
       "spotify": ""
     }
+  },
+  {
+    "id": 1153908220,
+    "title": "Rebel Yell Love the 80s! -auf 3 Floors-",
+    "date": "2027-01-08",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/815eb3a6-0f72-480b-a312-2ae897d432bd",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17"
   },
   {
     "id": 31026668,
@@ -2193,6 +2245,19 @@
     "addedAt": "2026-12-30"
   },
   {
+    "id": 895673112,
+    "title": "Searching for Home – Jazz-Pop, Funk, Indie",
+    "date": "2027-01-09",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/searching-for-home-jazz-pop-funk-indie/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": 2132850111,
     "title": "LINEAR MOVEMENT + DER KÜNFTIGE MUSIKANT +…",
     "date": "2027-01-09",
@@ -2211,19 +2276,6 @@
       "land": "",
       "spotify": "https://open.spotify.com/artist/7KltORSuLEml1oONhXI3Uz"
     }
-  },
-  {
-    "id": 990844083,
-    "title": "SingAlong -Das große Mitsing-Event",
-    "date": "2027-01-09",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-18"
   },
   {
     "id": 872583343,
@@ -2304,17 +2356,17 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 633143312,
-    "title": "Millennial Mixtape",
+    "id": 990844083,
+    "title": "SingAlong -Das große Mitsing-Event",
     "date": "2027-01-09",
-    "time": "21:00",
+    "time": "20:00",
     "locationId": 6,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/e3636ebc-152d-41ce-bc43-009031c7c381",
+    "ticketUrl": "https://frannz.eu/",
     "spotifyUrl": "",
     "source": "frannz",
-    "addedAt": "2026-12-16"
+    "addedAt": "2026-11-18"
   },
   {
     "id": 94143549,
@@ -2341,6 +2393,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 633143312,
+    "title": "Millennial Mixtape",
+    "date": "2027-01-09",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/e3636ebc-152d-41ce-bc43-009031c7c381",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 1421252590,
@@ -3005,6 +3070,19 @@
     "addedAt": "2026-12-30"
   },
   {
+    "id": 2133247376,
+    "title": "Anne-Kathrin Peitz & Steffen Schleiermacher – Film und Musik",
+    "date": "2027-01-12",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "sonstige",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/anne-kathrin-peitz-steffen-schleiermacher-film-und-musik/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": 392831844,
     "title": "THE ZIG ZAG JAZZED UP JAM SESSION",
     "date": "2027-01-12",
@@ -3166,6 +3244,19 @@
     "spotifyUrl": "",
     "source": "nbl",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": 589361028,
+    "title": "Elias Stert & Friends – Jazz",
+    "date": "2027-01-13",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/elias-stert-jazz/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 4317579,
@@ -3390,6 +3481,19 @@
     "addedAt": "2026-12-30"
   },
   {
+    "id": 360549872,
+    "title": "Horns[dʒæz]Session – Eintritt frei",
+    "date": "2027-01-14",
+    "time": "19:30",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/hornsd%ca%92aezsession-eintritt-frei-51/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": 751569569,
     "title": "G SESSIONS - 360 ° (Live) Show ft. NOVINE & ASTAN KA & TUNDE ALIBABA",
     "date": "2027-01-14",
@@ -3567,19 +3671,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 1078638515,
-    "title": "Red RHYTHM – Swing Dance Night",
-    "date": "2027-01-14",
-    "time": "20:30",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 433950800,
     "title": "KONZERT: FUSION ENSEMBLE HMT",
     "date": "2027-01-14",
@@ -3591,6 +3682,19 @@
     "spotifyUrl": "",
     "source": "ilseserika",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 1078638515,
+    "title": "Red RHYTHM – Swing Dance Night",
+    "date": "2027-01-14",
+    "time": "20:30",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 1556269900,
@@ -3782,6 +3886,19 @@
     }
   },
   {
+    "id": 1760406499,
+    "title": "Susa Berivan Duo – Planet Melancholia / New Folk / Jazz Love",
+    "date": "2027-01-15",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/susa-berivan-duo-planet-melancholia-new-folk-jazz-love/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": 20130302,
     "title": "Lust for Youth",
     "date": "2027-01-15",
@@ -3820,19 +3937,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/3k3iGvuQOBZPZCwuoidT6B"
     }
-  },
-  {
-    "id": 685308654,
-    "title": "Singalong – Das große Mitsing-Event",
-    "date": "2027-01-15",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-18"
   },
   {
     "id": 774663881,
@@ -3918,6 +4022,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/7biB33wdoy2Kz0sKoGfj53"
     }
+  },
+  {
+    "id": 685308654,
+    "title": "Singalong – Das große Mitsing-Event",
+    "date": "2027-01-15",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-18"
   },
   {
     "id": 1909581860,
@@ -4018,19 +4135,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 406489566,
-    "title": "Friday I’m in Love – A Tribute to Post-Punk · Dark 80s",
-    "date": "2027-01-15",
-    "time": "22:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/fb57d989-4edf-4654-870e-3dd49808f200",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-20"
-  },
-  {
     "id": 598347745,
     "title": "I'm Still Standing Party",
     "date": "2027-01-15",
@@ -4055,6 +4159,19 @@
     "spotifyUrl": "",
     "source": "ritterbutzke",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 406489566,
+    "title": "Friday I’m in Love – A Tribute to Post-Punk · Dark 80s",
+    "date": "2027-01-15",
+    "time": "22:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/fb57d989-4edf-4654-870e-3dd49808f200",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-20"
   },
   {
     "id": 1981369283,
@@ -4226,26 +4343,6 @@
     }
   },
   {
-    "id": 1549787948,
-    "title": "Wishbone Ash",
-    "date": "2027-01-16",
-    "time": "19:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/wishbone-ash-road-warriors-tour-frannz-club-21950220",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-11",
-    "bandInfo": {
-      "genre": "Hard Rock · Progressive Rock · Blues Rock",
-      "text": "Wishbone Ash ist eine britische Rockband.",
-      "wiki": "https://de.wikipedia.org/wiki/Wishbone_Ash",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/77zwstbi3x1IxnbDFg6uns"
-    }
-  },
-  {
     "id": 1328414623,
     "title": "GADOGADO #1 - ĀNJÍ + BAERK. + Leng Seong",
     "date": "2027-01-16",
@@ -4270,6 +4367,26 @@
     "spotifyUrl": "",
     "source": "neue-zukunft",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 1549787948,
+    "title": "Wishbone Ash",
+    "date": "2027-01-16",
+    "time": "19:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/wishbone-ash-road-warriors-tour-frannz-club-21950220",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-11",
+    "bandInfo": {
+      "genre": "Hard Rock · Progressive Rock · Blues Rock",
+      "text": "Wishbone Ash ist eine britische Rockband.",
+      "wiki": "https://de.wikipedia.org/wiki/Wishbone_Ash",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/77zwstbi3x1IxnbDFg6uns"
+    }
   },
   {
     "id": 1497477340,
@@ -4381,6 +4498,19 @@
     "spotifyUrl": "",
     "source": "columbiatheater",
     "addedAt": "2026-11-02"
+  },
+  {
+    "id": 776628533,
+    "title": "Clara de Farias & Band – Modern Jazz/Pop",
+    "date": "2027-01-16",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/clara-de-farias-band-modern-jazz-pop/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 2145169374,
@@ -4508,19 +4638,6 @@
     "addedAt": "2026-11-11"
   },
   {
-    "id": 1908267464,
-    "title": "Die Schöne Party",
-    "date": "2027-01-16",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 603547899,
     "title": "The Zipheads + The Infamous Rob Raw Combo",
     "date": "2027-01-16",
@@ -4552,6 +4669,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1908267464,
+    "title": "Die Schöne Party",
+    "date": "2027-01-16",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 1143022420,
@@ -5311,6 +5441,19 @@
     "addedAt": "2026-11-02"
   },
   {
+    "id": 1725971928,
+    "title": "Songwerkstatt 28 – Pop/Jazz",
+    "date": "2027-01-20",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/songwerkstatt-28-pop-jazz/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": 684968743,
     "title": "Music Quiz",
     "date": "2027-01-20",
@@ -5494,6 +5637,19 @@
     "addedAt": "2026-11-15"
   },
   {
+    "id": 284150832,
+    "title": "Hammond[dʒæz]Session – Eintritt frei",
+    "date": "2027-01-21",
+    "time": "19:30",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/hammondd%ca%92aezsession-eintritt-frei-6/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": 871825522,
     "title": "Pubquiz with Simply Quiz",
     "date": "2027-01-21",
@@ -5605,19 +5761,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 1947193111,
-    "title": "Red RHYTHM – Swing Dance Night",
-    "date": "2027-01-21",
-    "time": "20:30",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 1650958142,
     "title": "HELEN OF TROY (GER) live @ Ilses Erika",
     "date": "2027-01-21",
@@ -5629,6 +5772,19 @@
     "spotifyUrl": "",
     "source": "ilseserika",
     "addedAt": "2026-11-07"
+  },
+  {
+    "id": 1947193111,
+    "title": "Red RHYTHM – Swing Dance Night",
+    "date": "2027-01-21",
+    "time": "20:30",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 1656319220,
@@ -5847,24 +6003,17 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 1187609390,
-    "title": "Clan Of Xymox",
+    "id": 1276696234,
+    "title": "The Black Atlantic – Folk",
     "date": "2027-01-22",
     "time": "20:00",
-    "locationId": 6,
+    "locationId": 19,
     "type": "konzert",
     "description": "",
-    "ticketUrl": "https://www.eventim.de/event/clan-of-xymox-frannz-club-21446686/",
+    "ticketUrl": "https://horns-erben.de/event/the-black-atlantic-folk/",
     "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Gothic Rock · Dark Wave · Synth-Pop",
-      "text": "Clan of Xymox ist eine niederländische Dark-Wave- und Gothic-Rock-Band, die 1984 in Nijmegen gegründet wurde.",
-      "wiki": "https://de.wikipedia.org/wiki/Clan_of_Xymox",
-      "land": "Niederlande",
-      "spotify": "https://open.spotify.com/artist/1wHmR7I0UlF58WFQexCPha"
-    }
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 342422698,
@@ -5919,6 +6068,26 @@
     "addedAt": "2026-12-09"
   },
   {
+    "id": 1187609390,
+    "title": "Clan Of Xymox",
+    "date": "2027-01-22",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/clan-of-xymox-frannz-club-21446686/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Gothic Rock · Dark Wave · Synth-Pop",
+      "text": "Clan of Xymox ist eine niederländische Dark-Wave- und Gothic-Rock-Band, die 1984 in Nijmegen gegründet wurde.",
+      "wiki": "https://de.wikipedia.org/wiki/Clan_of_Xymox",
+      "land": "Niederlande",
+      "spotify": "https://open.spotify.com/artist/1wHmR7I0UlF58WFQexCPha"
+    }
+  },
+  {
     "id": 252747496,
     "title": "The Drug",
     "date": "2027-01-22",
@@ -5929,19 +6098,6 @@
     "ticketUrl": "https://www.nochbesserleben.com/veranstaltungen/#the-drug",
     "spotifyUrl": "",
     "source": "nbl",
-    "addedAt": "2026-12-16"
-  },
-  {
-    "id": 1510173208,
-    "title": "Tannz im Frannz – mit Disco to Goth Special",
-    "date": "2027-01-22",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/a593bcf6-056a-4616-9919-80c66d1fe84c",
-    "spotifyUrl": "",
-    "source": "frannz",
     "addedAt": "2026-12-16"
   },
   {
@@ -5983,6 +6139,19 @@
       "wiki": "",
       "spotify": ""
     }
+  },
+  {
+    "id": 1510173208,
+    "title": "Tannz im Frannz – mit Disco to Goth Special",
+    "date": "2027-01-22",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/a593bcf6-056a-4616-9919-80c66d1fe84c",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 488336318,
@@ -6147,26 +6316,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 858093951,
-    "title": "Dave Hause & The Mermaid",
-    "date": "2027-01-23",
-    "time": "19:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/dave-hause-the-mermaid-cellmates-european-tour-2027-frannz-club-21573231/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Folk Punk · Folk · Heartland Rock",
-      "land": "USA",
-      "text": "Dave Hause ist ein amerikanischer Sänger und Songwriter.",
-      "wiki": "https://de.wikipedia.org/wiki/Dave_Hause",
-      "spotify": "https://open.spotify.com/artist/6b58ZzXRHPakxMhPx7xHAx"
-    }
-  },
-  {
     "id": 960438625,
     "title": "Transsylvanians",
     "date": "2027-01-23",
@@ -6218,6 +6367,26 @@
     "spotifyUrl": "",
     "source": "neue-zukunft",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 858093951,
+    "title": "Dave Hause & The Mermaid",
+    "date": "2027-01-23",
+    "time": "19:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/dave-hause-the-mermaid-cellmates-european-tour-2027-frannz-club-21573231/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Folk Punk · Folk · Heartland Rock",
+      "land": "USA",
+      "text": "Dave Hause ist ein amerikanischer Sänger und Songwriter.",
+      "wiki": "https://de.wikipedia.org/wiki/Dave_Hause",
+      "spotify": "https://open.spotify.com/artist/6b58ZzXRHPakxMhPx7xHAx"
+    }
   },
   {
     "id": 68923606,
@@ -6356,6 +6525,19 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/2fqPOGxG12nEERj8YG7p22"
     }
+  },
+  {
+    "id": 1955915193,
+    "title": "Valentin Kuhn – Abschlusskonzert – Jazz-/Pop",
+    "date": "2027-01-23",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/valentin-kuhn-aschlusskonzert-jazz-pop/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 1501953219,
@@ -6534,19 +6716,6 @@
     "addedAt": "2026-12-10"
   },
   {
-    "id": 72017270,
-    "title": "Flashbacks mit Liebe   NEUJAHRSTANZ EDITION 2027",
-    "date": "2027-01-23",
-    "time": "22:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-20"
-  },
-  {
     "id": 604160572,
     "title": "Old but Gold",
     "date": "2027-01-23",
@@ -6570,6 +6739,19 @@
     "spotifyUrl": "",
     "source": "ritterbutzke",
     "addedAt": "2026-11-30"
+  },
+  {
+    "id": 72017270,
+    "title": "Flashbacks mit Liebe   NEUJAHRSTANZ EDITION 2027",
+    "date": "2027-01-23",
+    "time": "22:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-20"
   },
   {
     "id": 1852597898,
@@ -7342,6 +7524,19 @@
     "addedAt": "2026-11-02"
   },
   {
+    "id": 434376802,
+    "title": "Tobias Rank – Piano Neo Klassik / Chanson",
+    "date": "2027-01-27",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/tobias-rank-piano-neo-klassik-chanson-2/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": 891323053,
     "title": "Baba Stiltz",
     "date": "2027-01-27",
@@ -7366,26 +7561,6 @@
     "spotifyUrl": "",
     "source": "mikropol",
     "addedAt": "2026-12-23"
-  },
-  {
-    "id": 1031222029,
-    "title": "Friendly Fires",
-    "date": "2027-01-27",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-16",
-    "bandInfo": {
-      "genre": "Indie Rock · Indietronica",
-      "text": "Friendly Fires ist eine dreiköpfige britische Popband.",
-      "wiki": "https://de.wikipedia.org/wiki/Friendly_Fires",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/3mZqziCJj4pq3P2VBpmK6p"
-    }
   },
   {
     "id": 755541472,
@@ -7419,6 +7594,26 @@
     "spotifyUrl": "",
     "source": "moritzbastei",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": 1031222029,
+    "title": "Friendly Fires",
+    "date": "2027-01-27",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-16",
+    "bandInfo": {
+      "genre": "Indie Rock · Indietronica",
+      "text": "Friendly Fires ist eine dreiköpfige britische Popband.",
+      "wiki": "https://de.wikipedia.org/wiki/Friendly_Fires",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/3mZqziCJj4pq3P2VBpmK6p"
+    }
   },
   {
     "id": 1088544195,
@@ -7536,6 +7731,19 @@
     "ticketUrl": "https://nato-leipzig.de/programm/holofiction-2027-01-28/",
     "spotifyUrl": "",
     "source": "nato",
+    "addedAt": "2026-12-30"
+  },
+  {
+    "id": 1871794253,
+    "title": "Horns[dʒæz]Session – Eintritt frei",
+    "date": "2027-01-28",
+    "time": "19:30",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/hornsd%ca%92aezsession-eintritt-frei-52/",
+    "spotifyUrl": "",
+    "source": "hornserben",
     "addedAt": "2026-12-30"
   },
   {
@@ -7841,26 +8049,6 @@
     }
   },
   {
-    "id": 1537668825,
-    "title": "Transmission",
-    "date": "2027-01-29",
-    "time": "19:30",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/transmission-the-sound-of-joy-divison-love-will-tear-us-apart-tour-2027-frannz-club-22136003/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-21",
-    "bandInfo": {
-      "genre": "Post-Rock · Metal · Progressive Metal",
-      "text": "Band aus London, gegründet 2005.",
-      "wiki": "",
-      "land": "",
-      "spotify": ""
-    }
-  },
-  {
     "id": 2097263165,
     "title": "IMMINENCE +AUGUST BURNS RED",
     "date": "2027-01-29",
@@ -7878,6 +8066,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Imminence",
       "land": "Schweden",
       "spotify": "https://open.spotify.com/artist/7rqJQQxuUOCk052MK5kLsH"
+    }
+  },
+  {
+    "id": 1537668825,
+    "title": "Transmission",
+    "date": "2027-01-29",
+    "time": "19:30",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/transmission-the-sound-of-joy-divison-love-will-tear-us-apart-tour-2027-frannz-club-22136003/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-21",
+    "bandInfo": {
+      "genre": "Post-Rock · Metal · Progressive Metal",
+      "text": "Band aus London, gegründet 2005.",
+      "wiki": "",
+      "land": "",
+      "spotify": ""
     }
   },
   {
@@ -7952,6 +8160,19 @@
     "spotifyUrl": "",
     "source": "utconnewitz",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 1855280250,
+    "title": "Piano Legacy ll – Jazz",
+    "date": "2027-01-29",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/piano-legacy-ll-jazz/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 930741842,
@@ -8100,19 +8321,6 @@
     "addedAt": "2026-11-06"
   },
   {
-    "id": 700139717,
-    "title": "Rock@Frannz meets Friday I’m in Love",
-    "date": "2027-01-29",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/99b97aff-85e7-4bdd-9ea0-b39cb270be45",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-30"
-  },
-  {
     "id": 1662310717,
     "title": "ABOMINATION",
     "date": "2027-01-29",
@@ -8175,6 +8383,19 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 700139717,
+    "title": "Rock@Frannz meets Friday I’m in Love",
+    "date": "2027-01-29",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/99b97aff-85e7-4bdd-9ea0-b39cb270be45",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 1237797949,
@@ -8459,6 +8680,19 @@
     }
   },
   {
+    "id": 1992655424,
+    "title": "Das Konvolut – Jazz, Funk, Afrobeat",
+    "date": "2027-01-30",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/tobias-rank-piano-neo-klassik-chanson/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": 707277709,
     "title": "GRIN",
     "date": "2027-01-30",
@@ -8590,19 +8824,6 @@
     }
   },
   {
-    "id": 431822848,
-    "title": "Die Schöne Party",
-    "date": "2027-01-30",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 2043795077,
     "title": "Factory",
     "date": "2027-01-30",
@@ -8654,6 +8875,19 @@
       "land": "Deutschland",
       "spotify": ""
     }
+  },
+  {
+    "id": 431822848,
+    "title": "Die Schöne Party",
+    "date": "2027-01-30",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 669838828,
@@ -8974,26 +9208,6 @@
     "addedAt": "2026-12-03"
   },
   {
-    "id": 1411605510,
-    "title": "A Life Divided",
-    "date": "2027-01-31",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/a-life-divided-the-closing-tour-2027-frannz-club-21045974",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Industrial Rock · Nu Metal",
-      "text": "A Life Divided ist eine Dark- und Synth-Rock-Band aus Geretsried im Landkreis Bad Tölz-Wolfratshausen.",
-      "wiki": "https://de.wikipedia.org/wiki/A_Life_Divided",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/4wHdIaTVUorMdBaQlaVI9C"
-    }
-  },
-  {
     "id": 755330715,
     "title": "Get Well Soon",
     "date": "2027-01-31",
@@ -9038,6 +9252,26 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": 1411605510,
+    "title": "A Life Divided",
+    "date": "2027-01-31",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/a-life-divided-the-closing-tour-2027-frannz-club-21045974",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Industrial Rock · Nu Metal",
+      "text": "A Life Divided ist eine Dark- und Synth-Rock-Band aus Geretsried im Landkreis Bad Tölz-Wolfratshausen.",
+      "wiki": "https://de.wikipedia.org/wiki/A_Life_Divided",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/4wHdIaTVUorMdBaQlaVI9C"
+    }
   },
   {
     "id": 557169081,
@@ -9593,26 +9827,6 @@
     }
   },
   {
-    "id": 462414687,
-    "title": "Show Me The Body",
-    "date": "2027-02-04",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/show-me-the-body-frannz-club-22338352",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-06",
-    "bandInfo": {
-      "genre": "Hardcore Punk · Art Punk · Noise Rock",
-      "text": "Band aus New York, gegründet 2012.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/5jh7sgXW2njALiIh0aPXjB"
-    }
-  },
-  {
     "id": 124446709,
     "title": "SiM",
     "date": "2027-02-04",
@@ -9689,6 +9903,26 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 462414687,
+    "title": "Show Me The Body",
+    "date": "2027-02-04",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/show-me-the-body-frannz-club-22338352",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Hardcore Punk · Art Punk · Noise Rock",
+      "text": "Band aus New York, gegründet 2012.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/5jh7sgXW2njALiIh0aPXjB"
+    }
   },
   {
     "id": 672994120,
@@ -10085,19 +10319,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 2082168518,
-    "title": "Rebel Yell Love the 80s! -auf 3 Floors-",
-    "date": "2027-02-05",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/62c56354-ac88-40be-943b-56a58c465daf",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-30"
-  },
-  {
     "id": 1117271180,
     "title": "BLUSH ALWAYS (GER) live @ Ilses Erika + Party w/ Ms Lightning (female fronted Indie/Pop)",
     "date": "2027-02-05",
@@ -10142,6 +10363,19 @@
       "land": "Deutschland",
       "spotify": ""
     }
+  },
+  {
+    "id": 2082168518,
+    "title": "Rebel Yell Love the 80s! -auf 3 Floors-",
+    "date": "2027-02-05",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/62c56354-ac88-40be-943b-56a58c465daf",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 1434381855,
@@ -11206,19 +11440,6 @@
     }
   },
   {
-    "id": 1006745703,
-    "title": "Madra Salach -ausverkauft-",
-    "date": "2027-02-08",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/artist/madra-salach",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-25"
-  },
-  {
     "id": 1504169246,
     "title": "André Kubiczek „Luxus“",
     "date": "2027-02-08",
@@ -11243,6 +11464,19 @@
     "spotifyUrl": "",
     "source": "nato",
     "addedAt": "2026-12-23"
+  },
+  {
+    "id": 1006745703,
+    "title": "Madra Salach -ausverkauft-",
+    "date": "2027-02-08",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/artist/madra-salach",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-25"
   },
   {
     "id": 765485336,
@@ -11897,19 +12131,6 @@
     }
   },
   {
-    "id": 672308880,
-    "title": "NAFT",
-    "date": "2027-02-11",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-22"
-  },
-  {
     "id": 935248753,
     "title": "Henge",
     "date": "2027-02-11",
@@ -12014,6 +12235,19 @@
     "addedAt": "2026-11-25"
   },
   {
+    "id": 672308880,
+    "title": "NAFT",
+    "date": "2027-02-11",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-22"
+  },
+  {
     "id": 1980526635,
     "title": "VON WELT + Milo030",
     "date": "2027-02-12",
@@ -12100,26 +12334,6 @@
     "addedAt": "2026-11-06"
   },
   {
-    "id": 1129946456,
-    "title": "Enemy Inside",
-    "date": "2027-02-12",
-    "time": "19:30",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/enemy-inside-european-tour-2027-frannz-club-22040737/?affiliate=UNE&utm_campaign=Undercover&utm_source=UNE&utm_medium=dp",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-28",
-    "bandInfo": {
-      "genre": "Alternative Metal · Heavy Metal",
-      "text": "Enemy Inside ist eine deutsche Dark-Rock-, Symphonic- und Alternative-Metal-Band aus Aschaffenburg.",
-      "wiki": "https://de.wikipedia.org/wiki/Enemy_Inside",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/4DX0ctdZRMWec9KCiigIXy"
-    }
-  },
-  {
     "id": 2132771366,
     "title": "Dirk Zöllner & Manuel Schmid",
     "date": "2027-02-12",
@@ -12137,6 +12351,26 @@
       "text": "Dirk Zöllner ist ein deutscher Sänger, Liedtexter, Komponist und Musicaldarsteller.",
       "wiki": "https://de.wikipedia.org/wiki/Dirk_Z%C3%B6llner",
       "spotify": "https://open.spotify.com/artist/5meb4QhPMeRmqXwyPEdmeB"
+    }
+  },
+  {
+    "id": 1129946456,
+    "title": "Enemy Inside",
+    "date": "2027-02-12",
+    "time": "19:30",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/enemy-inside-european-tour-2027-frannz-club-22040737/?affiliate=UNE&utm_campaign=Undercover&utm_source=UNE&utm_medium=dp",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-28",
+    "bandInfo": {
+      "genre": "Alternative Metal · Heavy Metal",
+      "text": "Enemy Inside ist eine deutsche Dark-Rock-, Symphonic- und Alternative-Metal-Band aus Aschaffenburg.",
+      "wiki": "https://de.wikipedia.org/wiki/Enemy_Inside",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/4DX0ctdZRMWec9KCiigIXy"
     }
   },
   {
@@ -12325,19 +12559,6 @@
     }
   },
   {
-    "id": 1469806492,
-    "title": "Friday I’m in Love – A Tribute to Post-Punk · Dark 80s",
-    "date": "2027-02-12",
-    "time": "22:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-30"
-  },
-  {
     "id": 1168017088,
     "title": "DURCH DIE NACHT – TEENAGE MUTANTS ALL NIGHT LONG",
     "date": "2027-02-12",
@@ -12349,6 +12570,19 @@
     "spotifyUrl": "",
     "source": "ritterbutzke",
     "addedAt": "2026-12-10"
+  },
+  {
+    "id": 1469806492,
+    "title": "Friday I’m in Love – A Tribute to Post-Punk · Dark 80s",
+    "date": "2027-02-12",
+    "time": "22:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 143941215,
@@ -12639,19 +12873,6 @@
     }
   },
   {
-    "id": 647341721,
-    "title": "Die Bolschewistische Kurkapelle Schwarz-Rot",
-    "date": "2027-02-13",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/43f45a29-2351-47ef-bb47-05710af707df",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17"
-  },
-  {
     "id": 1787785383,
     "title": "Bez Obmezhen",
     "date": "2027-02-13",
@@ -12711,6 +12932,19 @@
     "addedAt": "2026-12-23"
   },
   {
+    "id": 647341721,
+    "title": "Die Bolschewistische Kurkapelle Schwarz-Rot",
+    "date": "2027-02-13",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/43f45a29-2351-47ef-bb47-05710af707df",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17"
+  },
+  {
     "id": 2030742665,
     "title": "HOOCHIE KOO",
     "date": "2027-02-13",
@@ -12724,19 +12958,6 @@
     "addedAt": "2026-12-30"
   },
   {
-    "id": 1840946171,
-    "title": "Date Night ♥️ Valentins-Special 2027",
-    "date": "2027-02-13",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-23"
-  },
-  {
     "id": 516103525,
     "title": "WHAT + The Resets + Sprung Ins Leere",
     "date": "2027-02-13",
@@ -12748,6 +12969,19 @@
     "spotifyUrl": "",
     "source": "wildatheart",
     "addedAt": "2026-11-01"
+  },
+  {
+    "id": 1840946171,
+    "title": "Date Night ♥️ Valentins-Special 2027",
+    "date": "2027-02-13",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-23"
   },
   {
     "id": 824385985,
@@ -13532,6 +13766,19 @@
     }
   },
   {
+    "id": 1885725281,
+    "title": "June Cocó – indie / piano pop",
+    "date": "2027-02-17",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/june-coco-indie-piano-pop/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": 699701755,
     "title": "Aloboi",
     "date": "2027-02-17",
@@ -13598,39 +13845,6 @@
     }
   },
   {
-    "id": 471443795,
-    "title": "Ryan Sheridan",
-    "date": "2027-02-17",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-22",
-    "bandInfo": {
-      "genre": "Pop",
-      "text": "Ryan Sheridan ist ein aus dem County Monaghan stammender irischer Sänger, Songwriter und Gitarrist.",
-      "wiki": "https://de.wikipedia.org/wiki/Ryan_Sheridan",
-      "land": "Irland",
-      "spotify": "https://open.spotify.com/artist/2kIKzdNBjtzSRxXrfkWi1R"
-    }
-  },
-  {
-    "id": 1106213292,
-    "title": "Henrik Freischlader",
-    "date": "2027-02-17",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/e1217557-99d3-414c-a864-a5cee61ad7b5",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1181175126,
     "title": "Die Improvisionäre",
     "date": "2027-02-17",
@@ -13682,6 +13896,39 @@
       "land": "Deutschland",
       "spotify": ""
     }
+  },
+  {
+    "id": 471443795,
+    "title": "Ryan Sheridan",
+    "date": "2027-02-17",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-22",
+    "bandInfo": {
+      "genre": "Pop",
+      "text": "Ryan Sheridan ist ein aus dem County Monaghan stammender irischer Sänger, Songwriter und Gitarrist.",
+      "wiki": "https://de.wikipedia.org/wiki/Ryan_Sheridan",
+      "land": "Irland",
+      "spotify": "https://open.spotify.com/artist/2kIKzdNBjtzSRxXrfkWi1R"
+    }
+  },
+  {
+    "id": 1106213292,
+    "title": "Henrik Freischlader",
+    "date": "2027-02-17",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/e1217557-99d3-414c-a864-a5cee61ad7b5",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 1966142560,
@@ -13958,26 +14205,6 @@
     }
   },
   {
-    "id": 1842362079,
-    "title": "Yendry",
-    "date": "2027-02-18",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/yendry-como-agua-tour-frannz-club-22288069",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-10-25",
-    "bandInfo": {
-      "genre": "Latin",
-      "text": "Yendry Cony Fiorentino known mononymously as Yendry is a Dominican-Italian singer and songwriter.",
-      "wiki": "https://en.wikipedia.org/wiki/Yendry",
-      "land": "Italien",
-      "spotify": "https://open.spotify.com/artist/3Lk9AWrpD4bminO5LwmBOw"
-    }
-  },
-  {
     "id": 99801750,
     "title": "Forced To Mode",
     "date": "2027-02-18",
@@ -14099,6 +14326,26 @@
       "wiki": "",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/5vC8iRhh9UyoIBc72VaPe5"
+    }
+  },
+  {
+    "id": 1842362079,
+    "title": "Yendry",
+    "date": "2027-02-18",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/yendry-como-agua-tour-frannz-club-22288069",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "Latin",
+      "text": "Yendry Cony Fiorentino known mononymously as Yendry is a Dominican-Italian singer and songwriter.",
+      "wiki": "https://en.wikipedia.org/wiki/Yendry",
+      "land": "Italien",
+      "spotify": "https://open.spotify.com/artist/3Lk9AWrpD4bminO5LwmBOw"
     }
   },
   {
@@ -14424,26 +14671,6 @@
     }
   },
   {
-    "id": 1341634246,
-    "title": "BRUNKE",
-    "date": "2027-02-19",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/brunke-tour-2027-frannz-club-21626756",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Pop",
-      "text": "",
-      "wiki": "",
-      "land": "Deutschland",
-      "spotify": ""
-    }
-  },
-  {
     "id": 791706193,
     "title": "Les Yeux dla tête",
     "date": "2027-02-19",
@@ -14506,6 +14733,26 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 1341634246,
+    "title": "BRUNKE",
+    "date": "2027-02-19",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/brunke-tour-2027-frannz-club-21626756",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Pop",
+      "text": "",
+      "wiki": "",
+      "land": "Deutschland",
+      "spotify": ""
+    }
   },
   {
     "id": 1713548485,
@@ -14872,6 +15119,19 @@
     "spotifyUrl": "",
     "source": "felsenkeller",
     "addedAt": "2026-08-17"
+  },
+  {
+    "id": 829060974,
+    "title": "der Katze & die Hund – Powerpolka, Disco-Folk und glitzernde Anarchie",
+    "date": "2027-02-20",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/der-katze-die-hund-powerpolka-disco-folk-und-glitzernde-anarchie/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 1474819702,
@@ -15430,26 +15690,6 @@
     }
   },
   {
-    "id": 657643681,
-    "title": "Beth Orton",
-    "date": "2027-02-21",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/beth-orton-live-2027-frannz-club-22228784",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-10-07",
-    "bandInfo": {
-      "genre": "Folktronica · Folk Rock · Trip Hop",
-      "text": "Beth Orton ist eine britische Musikerin und Sängerin.",
-      "wiki": "https://de.wikipedia.org/wiki/Beth_Orton",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/6cLEWhEKQl6nAvgr60M7zC"
-    }
-  },
-  {
     "id": 1667606247,
     "title": "Keïta / Brönnimann / Niggli",
     "date": "2027-02-21",
@@ -15493,6 +15733,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Rush",
       "land": "Kanada",
       "spotify": "https://open.spotify.com/artist/2Hkut4rAAyrQxRdof7FVJq"
+    }
+  },
+  {
+    "id": 657643681,
+    "title": "Beth Orton",
+    "date": "2027-02-21",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/beth-orton-live-2027-frannz-club-22228784",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-10-07",
+    "bandInfo": {
+      "genre": "Folktronica · Folk Rock · Trip Hop",
+      "text": "Beth Orton ist eine britische Musikerin und Sängerin.",
+      "wiki": "https://de.wikipedia.org/wiki/Beth_Orton",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/6cLEWhEKQl6nAvgr60M7zC"
     }
   },
   {
@@ -15648,6 +15908,19 @@
     }
   },
   {
+    "id": 57290401,
+    "title": "Alles wird gut",
+    "date": "2027-02-22",
+    "time": "20:00",
+    "locationId": 29,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.kesselhaus.net/de/calendar/-P9S-3Bq40-zC5Bop14-",
+    "spotifyUrl": "",
+    "source": "kesselhaus",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": 475941720,
     "title": "Ugly Kid Joe",
     "date": "2027-02-22",
@@ -15666,19 +15939,6 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/3XsgWn63EnA4wYZBjVyxjf"
     }
-  },
-  {
-    "id": 57290401,
-    "title": "Alles wird gut",
-    "date": "2027-02-22",
-    "time": "20:00",
-    "locationId": 29,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.kesselhaus.net/de/calendar/-P9S-3Bq40-zC5Bop14-",
-    "spotifyUrl": "",
-    "source": "kesselhaus",
-    "addedAt": "2026-12-30"
   },
   {
     "id": 1253569967,
@@ -15867,26 +16127,6 @@
     }
   },
   {
-    "id": 1587278877,
-    "title": "Bernth",
-    "date": "2027-02-23",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/bernth-escape-the-internet-tour-ii-2027-frannz-club-22466801",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-28",
-    "bandInfo": {
-      "genre": "Metal · Progressive Metal",
-      "text": "Musiker*in aus Wien.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/0Ca8QNi2jA2pemnFC6Rydj"
-    }
-  },
-  {
     "id": 210800325,
     "title": "Jacob Banks",
     "date": "2027-02-23",
@@ -15923,6 +16163,26 @@
     "spotifyUrl": "",
     "source": "kunstfabrik-schlot",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 1587278877,
+    "title": "Bernth",
+    "date": "2027-02-23",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/bernth-escape-the-internet-tour-ii-2027-frannz-club-22466801",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-28",
+    "bandInfo": {
+      "genre": "Metal · Progressive Metal",
+      "text": "Musiker*in aus Wien.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/0Ca8QNi2jA2pemnFC6Rydj"
+    }
   },
   {
     "id": 1649641569,
@@ -16425,26 +16685,6 @@
     }
   },
   {
-    "id": 55746832,
-    "title": "Luca Vasta",
-    "date": "2027-02-25",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/luca-vasta-disco-mare-tour-2027-frannz-club-21590949/?affiliate=SZ3&utm_campaign=SzeneTickets+GmbH&utm_source=SZ3&utm_medium=dp",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Indie Pop",
-      "text": "Luca Vasta ist der Künstlername von Nadine Vasta.",
-      "wiki": "https://de.wikipedia.org/wiki/Luca_Vasta",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/1JVjSV4iG3WPqLLkKA9bCU"
-    }
-  },
-  {
     "id": 823395615,
     "title": "Matze Rossi & Band",
     "date": "2027-02-25",
@@ -16535,6 +16775,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Kapa_Tult",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/2wto2E5zWPkws9yYwk81XM"
+    }
+  },
+  {
+    "id": 55746832,
+    "title": "Luca Vasta",
+    "date": "2027-02-25",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/luca-vasta-disco-mare-tour-2027-frannz-club-21590949/?affiliate=SZ3&utm_campaign=SzeneTickets+GmbH&utm_source=SZ3&utm_medium=dp",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Indie Pop",
+      "text": "Luca Vasta ist der Künstlername von Nadine Vasta.",
+      "wiki": "https://de.wikipedia.org/wiki/Luca_Vasta",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/1JVjSV4iG3WPqLLkKA9bCU"
     }
   },
   {
@@ -16767,6 +17027,19 @@
       "land": "Großbritannien",
       "spotify": "https://open.spotify.com/artist/37uLId6Z5ZXCx19vuruvv5"
     }
+  },
+  {
+    "id": 2056439055,
+    "title": "manhattan.radio.trio feat. Hedwig Janko und Jan Roth – Jazz",
+    "date": "2027-02-26",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/manhattan-radio-trio-feat-hedwig-janko-und-jan-roth-jazz/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 1847156046,
@@ -17240,6 +17513,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/388Jc5WX2TxTOgGwXidDM7"
     }
+  },
+  {
+    "id": 898433056,
+    "title": "Doc Horn & The Hornbabes – Rock’n’Roll",
+    "date": "2027-02-27",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/doc-horn-the-hornbabes-rocknroll/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 1096223388,
@@ -17780,26 +18066,6 @@
     }
   },
   {
-    "id": 1963634833,
-    "title": "WizTheMc",
-    "date": "2027-03-02",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-25",
-    "bandInfo": {
-      "genre": "Pop Rap",
-      "text": "",
-      "wiki": "",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5"
-    }
-  },
-  {
     "id": 245489933,
     "title": "Emeli Sande",
     "date": "2027-03-02",
@@ -17856,6 +18122,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Piss",
       "land": "Kanada",
       "spotify": ""
+    }
+  },
+  {
+    "id": 1963634833,
+    "title": "WizTheMc",
+    "date": "2027-03-02",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-25",
+    "bandInfo": {
+      "genre": "Pop Rap",
+      "text": "",
+      "wiki": "",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5"
     }
   },
   {
@@ -18666,6 +18952,19 @@
       "land": "Großbritannien",
       "spotify": "https://open.spotify.com/artist/3vEL65ycUboLH76pgdtqlF"
     }
+  },
+  {
+    "id": 66399420,
+    "title": "Michelle David & the true Tones – Soul/Jazz",
+    "date": "2027-03-05",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/michelle-david-the-true-tones-soul-jazz/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 318448215,
@@ -19881,26 +20180,6 @@
     }
   },
   {
-    "id": 979603632,
-    "title": "Jayler",
-    "date": "2027-03-09",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/jayler-voices-unheard-europe-tour-2027-frannz-club-22325405",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-10-25",
-    "bandInfo": {
-      "genre": "Hard Rock · Rock",
-      "text": "Band, gegründet 2022.",
-      "wiki": "",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/2cqlQm5f8HXjQ7LCMVsZ7f"
-    }
-  },
-  {
     "id": 2125108425,
     "title": "Kula Shaker",
     "date": "2027-03-09",
@@ -19937,6 +20216,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Delta_Goodrem",
       "land": "Australien",
       "spotify": "https://open.spotify.com/artist/2g6fa86fL6oLcoDqanBbuR"
+    }
+  },
+  {
+    "id": 979603632,
+    "title": "Jayler",
+    "date": "2027-03-09",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/jayler-voices-unheard-europe-tour-2027-frannz-club-22325405",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "Hard Rock · Rock",
+      "text": "Band, gegründet 2022.",
+      "wiki": "",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/2cqlQm5f8HXjQ7LCMVsZ7f"
     }
   },
   {
@@ -20186,26 +20485,6 @@
     }
   },
   {
-    "id": 1496151779,
-    "title": "Paula Cole",
-    "date": "2027-03-10",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-10-07",
-    "bandInfo": {
-      "genre": "Pop Rock · Art Pop · Pop",
-      "text": "Paula Dorothy Cole ist eine US-amerikanische Singer-Songwriterin und Grammy-Preisträgerin.",
-      "wiki": "https://de.wikipedia.org/wiki/Paula_Cole",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/08DLZqQd6XDAVteF9nSEJ1"
-    }
-  },
-  {
     "id": 1462097733,
     "title": "bôa",
     "date": "2027-03-10",
@@ -20255,6 +20534,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Manja_Pr%C3%A4kels",
       "land": "Deutschland",
       "spotify": ""
+    }
+  },
+  {
+    "id": 1496151779,
+    "title": "Paula Cole",
+    "date": "2027-03-10",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-10-07",
+    "bandInfo": {
+      "genre": "Pop Rock · Art Pop · Pop",
+      "text": "Paula Dorothy Cole ist eine US-amerikanische Singer-Songwriterin und Grammy-Preisträgerin.",
+      "wiki": "https://de.wikipedia.org/wiki/Paula_Cole",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/08DLZqQd6XDAVteF9nSEJ1"
     }
   },
   {
@@ -21627,26 +21926,6 @@
     }
   },
   {
-    "id": 780197059,
-    "title": "Kalandra",
-    "date": "2027-03-14",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-28",
-    "bandInfo": {
-      "genre": "Folk Rock · Rock · Folk",
-      "text": "Kalandra ist eine Band aus Norwegen sowie Schweden.",
-      "wiki": "https://de.wikipedia.org/wiki/Kalandra_(Band)",
-      "land": "Norwegen",
-      "spotify": "https://open.spotify.com/artist/2N0vFuOoMtAQfBmhsRo24e"
-    }
-  },
-  {
     "id": 529572805,
     "title": "Anna Grey",
     "date": "2027-03-14",
@@ -21690,6 +21969,26 @@
     "spotifyUrl": "",
     "source": "zigzag",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 780197059,
+    "title": "Kalandra",
+    "date": "2027-03-14",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-28",
+    "bandInfo": {
+      "genre": "Folk Rock · Rock · Folk",
+      "text": "Kalandra ist eine Band aus Norwegen sowie Schweden.",
+      "wiki": "https://de.wikipedia.org/wiki/Kalandra_(Band)",
+      "land": "Norwegen",
+      "spotify": "https://open.spotify.com/artist/2N0vFuOoMtAQfBmhsRo24e"
+    }
   },
   {
     "id": 930931243,
@@ -21778,26 +22077,6 @@
     }
   },
   {
-    "id": 1151086375,
-    "title": "Medium Build",
-    "date": "2027-03-15",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/medium-build-frannz-club-22078929",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-16",
-    "bandInfo": {
-      "genre": "Indie Pop · Singer-Songwriter · Folk",
-      "text": "Musiker*in aus Anchorage.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/3C6wmSgnZuqxVQyBWujBsn"
-    }
-  },
-  {
     "id": 1664577166,
     "title": "Hex Girlfriend",
     "date": "2027-03-15",
@@ -21815,6 +22094,26 @@
       "wiki": "",
       "land": "",
       "spotify": "https://open.spotify.com/artist/5a4wwtDgBVk5RKDQzWxYbE"
+    }
+  },
+  {
+    "id": 1151086375,
+    "title": "Medium Build",
+    "date": "2027-03-15",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/medium-build-frannz-club-22078929",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-16",
+    "bandInfo": {
+      "genre": "Indie Pop · Singer-Songwriter · Folk",
+      "text": "Musiker*in aus Anchorage.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/3C6wmSgnZuqxVQyBWujBsn"
     }
   },
   {
@@ -21910,19 +22209,6 @@
     "addedAt": "2026-11-18"
   },
   {
-    "id": 286186985,
-    "title": "THE DEVON ALLMAN BLUES SUMMIT",
-    "date": "2027-03-16",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-15"
-  },
-  {
     "id": 1749365980,
     "title": "Thulcandra",
     "date": "2027-03-16",
@@ -21972,6 +22258,19 @@
     "spotifyUrl": "",
     "source": "nsl",
     "addedAt": "2026-10-21"
+  },
+  {
+    "id": 286186985,
+    "title": "THE DEVON ALLMAN BLUES SUMMIT",
+    "date": "2027-03-16",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-15"
   },
   {
     "id": 1822273492,
@@ -22166,19 +22465,6 @@
     }
   },
   {
-    "id": 93631957,
-    "title": "Edelle",
-    "date": "2027-03-17",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/edelle-a-night-about-adele-frannz-club-22006706/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-02"
-  },
-  {
     "id": 558060186,
     "title": "PaulWetz",
     "date": "2027-03-17",
@@ -22256,6 +22542,19 @@
       "land": "Deutschland",
       "spotify": ""
     }
+  },
+  {
+    "id": 93631957,
+    "title": "Edelle",
+    "date": "2027-03-17",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/edelle-a-night-about-adele-frannz-club-22006706/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-02"
   },
   {
     "id": 1627234629,
@@ -22508,19 +22807,6 @@
     }
   },
   {
-    "id": 1968936250,
-    "title": "Silica Gel",
-    "date": "2027-03-18",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/silica-gel-syn-the-size-ballad-of-you-frannz-club-22482048",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-16"
-  },
-  {
     "id": 1472548869,
     "title": "Palaye Royale",
     "date": "2027-03-18",
@@ -22585,6 +22871,19 @@
       "land": "Irland",
       "spotify": "https://open.spotify.com/artist/67e4k4hUdeTb0UIm878liJ"
     }
+  },
+  {
+    "id": 1968936250,
+    "title": "Silica Gel",
+    "date": "2027-03-18",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/silica-gel-syn-the-size-ballad-of-you-frannz-club-22482048",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-16"
   },
   {
     "id": 539720315,
@@ -22824,26 +23123,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 1721470684,
-    "title": "Ruby Haunt",
-    "date": "2027-03-19",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/ruby-haunt-north-america-europe-tour-frannz-club-21917281",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-27",
-    "bandInfo": {
-      "genre": "Alternative Rock · Dream Pop · Indie Rock",
-      "text": "Band aus Los Angeles.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/7LpofGzdLlzTnTLOFUhDD5"
-    }
-  },
-  {
     "id": 1433371141,
     "title": "Kakkmaddafakka",
     "date": "2027-03-19",
@@ -22920,6 +23199,26 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-12-10"
+  },
+  {
+    "id": 1721470684,
+    "title": "Ruby Haunt",
+    "date": "2027-03-19",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/ruby-haunt-north-america-europe-tour-frannz-club-21917281",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-27",
+    "bandInfo": {
+      "genre": "Alternative Rock · Dream Pop · Indie Rock",
+      "text": "Band aus Los Angeles.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/7LpofGzdLlzTnTLOFUhDD5"
+    }
   },
   {
     "id": 681822746,
@@ -23815,6 +24114,19 @@
     "spotifyUrl": "",
     "source": "werk2",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 383889210,
+    "title": "Rita Braga – Cosmic Pop",
+    "date": "2027-03-24",
+    "time": "20:00",
+    "locationId": 19,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://horns-erben.de/event/rita-braga-cosmic-pop/",
+    "spotifyUrl": "",
+    "source": "hornserben",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 1701539634,
@@ -24944,26 +25256,6 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 1557359796,
-    "title": "Night Club",
-    "date": "2027-03-31",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-20",
-    "bandInfo": {
-      "genre": "Electronic · Electropop · Synth-Pop",
-      "text": "Band aus Los Angeles, gegründet 2011.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/3OUOnyTJNDDf8UreCAqJpM"
-    }
-  },
-  {
     "id": 1518842454,
     "title": "JORDAN RAKEI",
     "date": "2027-03-31",
@@ -24995,6 +25287,26 @@
     "spotifyUrl": "",
     "source": "zigzag",
     "addedAt": "2026-12-30"
+  },
+  {
+    "id": 1557359796,
+    "title": "Night Club",
+    "date": "2027-03-31",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-20",
+    "bandInfo": {
+      "genre": "Electronic · Electropop · Synth-Pop",
+      "text": "Band aus Los Angeles, gegründet 2011.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/3OUOnyTJNDDf8UreCAqJpM"
+    }
   },
   {
     "id": 836084000,
@@ -26816,26 +27128,6 @@
     }
   },
   {
-    "id": 36717021,
-    "title": "Die Art",
-    "date": "2027-04-09",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/508c4a76-ee73-40f7-bedd-c7299e93cddb",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Post-Punk · Indie",
-      "text": "Die Art ist eine Band, die 1985 in Leipzig aus der Vorgängerband Die Zucht entstand und zu den Anderen Bands zählt, die die Wende in der DDR in musikalischer Hinsicht prägten.",
-      "wiki": "https://de.wikipedia.org/wiki/Die_Art",
-      "land": "Deutsche Demokratische Republik",
-      "spotify": "https://open.spotify.com/artist/0l2OJbph0vAW79xKBngfiO"
-    }
-  },
-  {
     "id": 1140445112,
     "title": "Nouvelle Vague",
     "date": "2027-04-09",
@@ -26900,6 +27192,26 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 36717021,
+    "title": "Die Art",
+    "date": "2027-04-09",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/508c4a76-ee73-40f7-bedd-c7299e93cddb",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Post-Punk · Indie",
+      "text": "Die Art ist eine Band, die 1985 in Leipzig aus der Vorgängerband Die Zucht entstand und zu den Anderen Bands zählt, die die Wende in der DDR in musikalischer Hinsicht prägten.",
+      "wiki": "https://de.wikipedia.org/wiki/Die_Art",
+      "land": "Deutsche Demokratische Republik",
+      "spotify": "https://open.spotify.com/artist/0l2OJbph0vAW79xKBngfiO"
+    }
   },
   {
     "id": 263658985,
@@ -27199,26 +27511,6 @@
     }
   },
   {
-    "id": 1461702926,
-    "title": "Jack Pott",
-    "date": "2027-04-10",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/jack-pott-in-bewegung-tour-2027-frannz-club-22054789/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-15",
-    "bandInfo": {
-      "genre": "Pop-Punk · Deutschpunk",
-      "text": "Jack Pott ist eine im Dezember 2018 in Bad Schwartau gegründete Punkband.",
-      "wiki": "https://de.wikipedia.org/wiki/Jack_Pott",
-      "land": "Deutschland",
-      "spotify": ""
-    }
-  },
-  {
     "id": 1944389863,
     "title": "LEONY",
     "date": "2027-04-10",
@@ -27289,6 +27581,26 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 1461702926,
+    "title": "Jack Pott",
+    "date": "2027-04-10",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/jack-pott-in-bewegung-tour-2027-frannz-club-22054789/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-15",
+    "bandInfo": {
+      "genre": "Pop-Punk · Deutschpunk",
+      "text": "Jack Pott ist eine im Dezember 2018 in Bad Schwartau gegründete Punkband.",
+      "wiki": "https://de.wikipedia.org/wiki/Jack_Pott",
+      "land": "Deutschland",
+      "spotify": ""
+    }
   },
   {
     "id": 862637095,
@@ -27764,26 +28076,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 29062532,
-    "title": "Kellermensch",
-    "date": "2027-04-13",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/kellermensch-frannz-club-22087538",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-09",
-    "bandInfo": {
-      "genre": "Post-Metal · Rock · Experimental",
-      "text": "Kellermensch ist eine dänische Rockband, die 2006 in Esbjerg gegründet wurde.",
-      "wiki": "https://de.wikipedia.org/wiki/Kellermensch",
-      "land": "Dänemark",
-      "spotify": ""
-    }
-  },
-  {
     "id": 1720239728,
     "title": "MASTODON",
     "date": "2027-04-13",
@@ -27894,6 +28186,26 @@
     "spotifyUrl": "",
     "source": "prachtwerk",
     "addedAt": "2026-11-11"
+  },
+  {
+    "id": 29062532,
+    "title": "Kellermensch",
+    "date": "2027-04-13",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/kellermensch-frannz-club-22087538",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-09",
+    "bandInfo": {
+      "genre": "Post-Metal · Rock · Experimental",
+      "text": "Kellermensch ist eine dänische Rockband, die 2006 in Esbjerg gegründet wurde.",
+      "wiki": "https://de.wikipedia.org/wiki/Kellermensch",
+      "land": "Dänemark",
+      "spotify": ""
+    }
   },
   {
     "id": 1590477967,
@@ -28558,26 +28870,6 @@
     }
   },
   {
-    "id": 1742670392,
-    "title": "Les Bummms Boys",
-    "date": "2027-04-16",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/b3ea180a-b8cf-4733-bca9-143c7adae43a",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "",
-      "text": "",
-      "wiki": "",
-      "land": "Deutschland",
-      "spotify": ""
-    }
-  },
-  {
     "id": 1741883561,
     "title": "Daniel Norgren",
     "date": "2027-04-16",
@@ -28628,6 +28920,26 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": 1742670392,
+    "title": "Les Bummms Boys",
+    "date": "2027-04-16",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/b3ea180a-b8cf-4733-bca9-143c7adae43a",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "",
+      "text": "",
+      "wiki": "",
+      "land": "Deutschland",
+      "spotify": ""
+    }
   },
   {
     "id": 768767105,
@@ -29808,26 +30120,6 @@
     }
   },
   {
-    "id": 2030258619,
-    "title": "Rasha Nahas",
-    "date": "2027-04-22",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-29",
-    "bandInfo": {
-      "genre": "Rock",
-      "text": "Musiker*in aus Haifa.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/6kA597KeEKoghJHvQ92RYO"
-    }
-  },
-  {
     "id": 1903808432,
     "title": "DARA",
     "date": "2027-04-22",
@@ -29877,6 +30169,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Chase_Atlantic",
       "land": "Australien",
       "spotify": "https://open.spotify.com/artist/7cYEt1pqMgXJdq00hAwVpT"
+    }
+  },
+  {
+    "id": 2030258619,
+    "title": "Rasha Nahas",
+    "date": "2027-04-22",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-29",
+    "bandInfo": {
+      "genre": "Rock",
+      "text": "Musiker*in aus Haifa.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/6kA597KeEKoghJHvQ92RYO"
     }
   },
   {
@@ -30097,19 +30409,6 @@
     }
   },
   {
-    "id": 1509840094,
-    "title": "A Strange Night 2027 – The Cure & Depeche Mode Ritual Across Two Floors – Twice the Darkness",
-    "date": "2027-04-23",
-    "time": "21:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://shop.copilot.events/frannz/events/7322312e-66f2-41d8-a929-0b61d3d43bae",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-25"
-  },
-  {
     "id": 984936357,
     "title": "The Psychonauts + +Guest",
     "date": "2027-04-23",
@@ -30121,6 +30420,19 @@
     "spotifyUrl": "",
     "source": "wildatheart",
     "addedAt": "2026-11-20"
+  },
+  {
+    "id": 1509840094,
+    "title": "A Strange Night 2027 – The Cure & Depeche Mode Ritual Across Two Floors – Twice the Darkness",
+    "date": "2027-04-23",
+    "time": "21:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://shop.copilot.events/frannz/events/7322312e-66f2-41d8-a929-0b61d3d43bae",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-25"
   },
   {
     "id": 182853534,
@@ -30295,26 +30607,6 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": 1250358662,
-    "title": "MOONKID",
-    "date": "2027-04-24",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/artist/moonkid/moonkid-der-letzte-deutsche-rockstar-4187189/?srsltid=AfmBOopE8Q-lNqO2F1p5nL-Ai-Z1LDaKWFXeWNAlwZdAokoBCR8ughRT",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Pop",
-      "text": "Moonkid ist ein deutscher Sänger und Songwriter aus Kiel.",
-      "wiki": "https://de.wikipedia.org/wiki/Moonkid",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/3WxwK3gG6z16jveKwtThfv"
-    }
-  },
-  {
     "id": 1365306909,
     "title": "Waving The Guns",
     "date": "2027-04-24",
@@ -30371,6 +30663,26 @@
     "spotifyUrl": "",
     "source": "cassiopeia",
     "addedAt": "2026-12-23"
+  },
+  {
+    "id": 1250358662,
+    "title": "MOONKID",
+    "date": "2027-04-24",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/artist/moonkid/moonkid-der-letzte-deutsche-rockstar-4187189/?srsltid=AfmBOopE8Q-lNqO2F1p5nL-Ai-Z1LDaKWFXeWNAlwZdAokoBCR8ughRT",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Pop",
+      "text": "Moonkid ist ein deutscher Sänger und Songwriter aus Kiel.",
+      "wiki": "https://de.wikipedia.org/wiki/Moonkid",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/3WxwK3gG6z16jveKwtThfv"
+    }
   },
   {
     "id": 2105822799,
@@ -30573,26 +30885,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 378081528,
-    "title": "Krissy Matthews",
-    "date": "2027-04-25",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/krissy-matthews-guitarmania-2027-frannz-club-22121922",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-16",
-    "bandInfo": {
-      "genre": "Blues",
-      "text": "Krissy Matthews ist ein britisch-norwegischer Bluesrock-Gitarrist und Singer-Songwriter.",
-      "wiki": "https://de.wikipedia.org/wiki/Krissy_Matthews",
-      "land": "",
-      "spotify": ""
-    }
-  },
-  {
     "id": 1019620350,
     "title": "Remode",
     "date": "2027-04-25",
@@ -30610,6 +30902,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Remode",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/2PFBVbnWhehoeGaCJhXeHn"
+    }
+  },
+  {
+    "id": 378081528,
+    "title": "Krissy Matthews",
+    "date": "2027-04-25",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/krissy-matthews-guitarmania-2027-frannz-club-22121922",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-16",
+    "bandInfo": {
+      "genre": "Blues",
+      "text": "Krissy Matthews ist ein britisch-norwegischer Bluesrock-Gitarrist und Singer-Songwriter.",
+      "wiki": "https://de.wikipedia.org/wiki/Krissy_Matthews",
+      "land": "",
+      "spotify": ""
     }
   },
   {
@@ -30934,26 +31246,6 @@
     }
   },
   {
-    "id": 1442890947,
-    "title": "THE CORONAS",
-    "date": "2027-04-28",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Rock",
-      "text": "The Coronas ist eine irische Indie-Rock-Alternative-Band aus Terenure, Dublin.",
-      "wiki": "https://de.wikipedia.org/wiki/The_Coronas",
-      "land": "Irland",
-      "spotify": "https://open.spotify.com/artist/2tppd6KkhK4ULAd217Ecq1"
-    }
-  },
-  {
     "id": 1255377024,
     "title": "Samy Deluxe x DJ Desue",
     "date": "2027-04-28",
@@ -30991,6 +31283,26 @@
       "wiki": "",
       "land": "Deutschland",
       "spotify": ""
+    }
+  },
+  {
+    "id": 1442890947,
+    "title": "THE CORONAS",
+    "date": "2027-04-28",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17",
+    "bandInfo": {
+      "genre": "Rock",
+      "text": "The Coronas ist eine irische Indie-Rock-Alternative-Band aus Terenure, Dublin.",
+      "wiki": "https://de.wikipedia.org/wiki/The_Coronas",
+      "land": "Irland",
+      "spotify": "https://open.spotify.com/artist/2tppd6KkhK4ULAd217Ecq1"
     }
   },
   {
@@ -31133,26 +31445,6 @@
     }
   },
   {
-    "id": 1068005051,
-    "title": "This Is The Kit",
-    "date": "2027-04-29",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-09-23",
-    "bandInfo": {
-      "genre": "Alternative Rock · Indie Folk · Indie Rock",
-      "text": "Band aus Winchester, gegründet 2003.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/0ZUyFEafMwocvApBjTXvdo"
-    }
-  },
-  {
     "id": 1804364926,
     "title": "Fuffifufzich",
     "date": "2027-04-29",
@@ -31170,6 +31462,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Vanessa_Loibl",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/0OTPSlPphf1sKeK7rjl2uv"
+    }
+  },
+  {
+    "id": 1068005051,
+    "title": "This Is The Kit",
+    "date": "2027-04-29",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-09-23",
+    "bandInfo": {
+      "genre": "Alternative Rock · Indie Folk · Indie Rock",
+      "text": "Band aus Winchester, gegründet 2003.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/0ZUyFEafMwocvApBjTXvdo"
     }
   },
   {
@@ -31585,26 +31897,6 @@
     "addedAt": "2026-12-10"
   },
   {
-    "id": 1106580211,
-    "title": "Jazzkantine",
-    "date": "2027-05-02",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/jazzkantine-bang-bang-tour-2027-frannz-club-22314724/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-10-21",
-    "bandInfo": {
-      "genre": "Jazz",
-      "text": "Die Jazzkantine ist eine Jazz-Rap-Band aus Braunschweig.",
-      "wiki": "https://de.wikipedia.org/wiki/Jazzkantine",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/0uJX9YwS8rkQw0mxxD2dMW"
-    }
-  },
-  {
     "id": 1444752622,
     "title": "ELLICE",
     "date": "2027-05-02",
@@ -31641,6 +31933,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Los_Pibes_Chorros",
       "land": "Argentinien",
       "spotify": "https://open.spotify.com/artist/3TINnlLcMBQA88OoalsvYR"
+    }
+  },
+  {
+    "id": 1106580211,
+    "title": "Jazzkantine",
+    "date": "2027-05-02",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/jazzkantine-bang-bang-tour-2027-frannz-club-22314724/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-10-21",
+    "bandInfo": {
+      "genre": "Jazz",
+      "text": "Die Jazzkantine ist eine Jazz-Rap-Band aus Braunschweig.",
+      "wiki": "https://de.wikipedia.org/wiki/Jazzkantine",
+      "land": "Deutschland",
+      "spotify": "https://open.spotify.com/artist/0uJX9YwS8rkQw0mxxD2dMW"
     }
   },
   {
@@ -32368,26 +32680,6 @@
     }
   },
   {
-    "id": 588381575,
-    "title": "Cardinal Black",
-    "date": "2027-05-08",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-06",
-    "bandInfo": {
-      "genre": "Indie Rock · R&B · Rock",
-      "text": "Band, gegründet 2020.",
-      "wiki": "",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/39oKFGoKzTEZlc8PMP7kQ3"
-    }
-  },
-  {
     "id": 969153379,
     "title": "Crystal F",
     "date": "2027-05-08",
@@ -32457,6 +32749,26 @@
       "wiki": "https://de.wikipedia.org/wiki/Jennifer_Rostock",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/6Sh3owUrsFjZ4qCjtpPV7G"
+    }
+  },
+  {
+    "id": 588381575,
+    "title": "Cardinal Black",
+    "date": "2027-05-08",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Indie Rock · R&B · Rock",
+      "text": "Band, gegründet 2020.",
+      "wiki": "",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/39oKFGoKzTEZlc8PMP7kQ3"
     }
   },
   {
@@ -32604,6 +32916,19 @@
     "addedAt": "2026-12-03"
   },
   {
+    "id": 1132861037,
+    "title": "Delta Sleep",
+    "date": "2027-05-09",
+    "time": "20:00",
+    "locationId": 36,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://cassiopeia-berlin.de/event/delta-sleep-111714888",
+    "spotifyUrl": "",
+    "source": "cassiopeia",
+    "addedAt": "2026-12-20"
+  },
+  {
     "id": 923972471,
     "title": "Bokassa",
     "date": "2027-05-09",
@@ -32622,19 +32947,6 @@
       "land": "Norwegen",
       "spotify": "https://open.spotify.com/artist/3QgBKy7myJIAIMe1A1y7uq"
     }
-  },
-  {
-    "id": 1132861037,
-    "title": "Delta Sleep",
-    "date": "2027-05-09",
-    "time": "20:00",
-    "locationId": 36,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://cassiopeia-berlin.de/event/delta-sleep-111714888",
-    "spotifyUrl": "",
-    "source": "cassiopeia",
-    "addedAt": "2026-12-20"
   },
   {
     "id": 1220622850,
@@ -32696,6 +33008,25 @@
     "addedAt": "2026-10-21"
   },
   {
+    "id": 317110711,
+    "title": "CHARLOTTE CARDIN",
+    "date": "2027-05-10",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 30,
+    "source": "metropol",
+    "ticketUrl": "https://metropol-berlin.de/event/2027-05-10-charlotte-cardin/",
+    "spotifyUrl": "",
+    "addedAt": "2026-10-25",
+    "bandInfo": {
+      "genre": "Pop · Bedroom Pop · Chanson Québécoise",
+      "text": "Charlotte Cardin-Goyer ist eine kanadische Sängerin und Songwriterin.",
+      "wiki": "https://de.wikipedia.org/wiki/Charlotte_Cardin",
+      "land": "Kanada",
+      "spotify": "https://open.spotify.com/artist/1G0YV9WooUBjrwDq0Q7EFK"
+    }
+  },
+  {
     "id": 1057383962,
     "title": "RAF",
     "date": "2027-05-10",
@@ -32713,25 +33044,6 @@
       "wiki": "https://de.wikipedia.org/wiki/Raf_(S%C3%A4nger)",
       "land": "Italien",
       "spotify": "https://open.spotify.com/artist/3rlKqNmhaP9UiC0wFQyFS3"
-    }
-  },
-  {
-    "id": 317110711,
-    "title": "CHARLOTTE CARDIN",
-    "date": "2027-05-10",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 30,
-    "source": "metropol",
-    "ticketUrl": "https://metropol-berlin.de/event/2027-05-10-charlotte-cardin/",
-    "spotifyUrl": "",
-    "addedAt": "2026-10-25",
-    "bandInfo": {
-      "genre": "Pop · Bedroom Pop · Chanson Québécoise",
-      "text": "Charlotte Cardin-Goyer ist eine kanadische Sängerin und Songwriterin.",
-      "wiki": "https://de.wikipedia.org/wiki/Charlotte_Cardin",
-      "land": "Kanada",
-      "spotify": "https://open.spotify.com/artist/1G0YV9WooUBjrwDq0Q7EFK"
     }
   },
   {
@@ -34057,19 +34369,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 914186608,
-    "title": "Christoph Sakwerda",
-    "date": "2027-05-22",
-    "time": "19:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-08-17"
-  },
-  {
     "id": 1528742454,
     "title": "Tyler Hilton",
     "date": "2027-05-22",
@@ -34088,6 +34387,19 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/1bKdOEfMk4ftojJQdyV2Ik"
     }
+  },
+  {
+    "id": 914186608,
+    "title": "Christoph Sakwerda",
+    "date": "2027-05-22",
+    "time": "19:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-08-17"
   },
   {
     "id": 1634139168,
@@ -35129,6 +35441,19 @@
     "addedAt": "2026-12-20"
   },
   {
+    "id": 960862344,
+    "title": "Iggy Pop",
+    "date": "2027-06-03",
+    "time": "20:00",
+    "locationId": 47,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://citadel-music-festival.de/event/2027-06-03-iggy-pop",
+    "spotifyUrl": "",
+    "source": "zitadellespandau",
+    "addedAt": "2026-12-16"
+  },
+  {
     "id": 1830773808,
     "title": "Night in Athens",
     "date": "2027-06-03",
@@ -35147,19 +35472,6 @@
       "land": "Großbritannien",
       "spotify": "https://open.spotify.com/artist/3PXKzr1DgudRXMJo92NX4e"
     }
-  },
-  {
-    "id": 960862344,
-    "title": "Iggy Pop",
-    "date": "2027-06-03",
-    "time": "20:00",
-    "locationId": 47,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://citadel-music-festival.de/event/2027-06-03-iggy-pop",
-    "spotifyUrl": "",
-    "source": "zitadellespandau",
-    "addedAt": "2026-12-16"
   },
   {
     "id": 1149988098,
@@ -35429,6 +35741,18 @@
     }
   },
   {
+    "id": 933678609,
+    "title": "Daughtry",
+    "date": "2027-06-09",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 30,
+    "source": "metropol",
+    "ticketUrl": "https://metropol-berlin.de/event/2027-06-09-daughtry/",
+    "spotifyUrl": "",
+    "addedAt": "2026-12-20"
+  },
+  {
     "id": 1749271567,
     "title": "Point North",
     "date": "2027-06-09",
@@ -35440,18 +35764,6 @@
     "spotifyUrl": "",
     "source": "frannz",
     "addedAt": "2026-12-09"
-  },
-  {
-    "id": 933678609,
-    "title": "Daughtry",
-    "date": "2027-06-09",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 30,
-    "source": "metropol",
-    "ticketUrl": "https://metropol-berlin.de/event/2027-06-09-daughtry/",
-    "spotifyUrl": "",
-    "addedAt": "2026-12-20"
   },
   {
     "id": 1023226290,
@@ -35747,6 +36059,18 @@
     "addedAt": "2026-12-16"
   },
   {
+    "id": 806786890,
+    "title": "3OH!3",
+    "date": "2027-06-16",
+    "time": "20:00",
+    "type": "konzert",
+    "locationId": 34,
+    "source": "hole44",
+    "ticketUrl": "https://hole-berlin.de/event/2027-06-16-3oh3/",
+    "spotifyUrl": "",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": 942628734,
     "title": "Prong",
     "date": "2027-06-16",
@@ -35765,18 +36089,6 @@
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/6SER9tY2pDIDVWVf5Ql97B"
     }
-  },
-  {
-    "id": 806786890,
-    "title": "3OH!3",
-    "date": "2027-06-16",
-    "time": "20:00",
-    "type": "konzert",
-    "locationId": 34,
-    "source": "hole44",
-    "ticketUrl": "https://hole-berlin.de/event/2027-06-16-3oh3/",
-    "spotifyUrl": "",
-    "addedAt": "2026-12-09"
   },
   {
     "id": 426885710,
@@ -38500,26 +38812,6 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 1831877460,
-    "title": "D/TROIT",
-    "date": "2027-10-08",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/dtroit-frannz-club-22026353/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-11-01",
-    "bandInfo": {
-      "genre": "Soul",
-      "text": "D/troit ist eine Soul-Band aus Kopenhagen.",
-      "wiki": "https://de.wikipedia.org/wiki/D%2Ftroit",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/4tq47Sky0d5VYZLD1DepwV"
-    }
-  },
-  {
     "id": 682641543,
     "title": "Tom Twers",
     "date": "2027-10-08",
@@ -38571,6 +38863,26 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 1831877460,
+    "title": "D/TROIT",
+    "date": "2027-10-08",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/dtroit-frannz-club-22026353/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-11-01",
+    "bandInfo": {
+      "genre": "Soul",
+      "text": "D/troit ist eine Soul-Band aus Kopenhagen.",
+      "wiki": "https://de.wikipedia.org/wiki/D%2Ftroit",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/4tq47Sky0d5VYZLD1DepwV"
+    }
   },
   {
     "id": 993484551,
@@ -40619,19 +40931,6 @@
     }
   },
   {
-    "id": 2028584893,
-    "title": "Roller Derby",
-    "date": "2027-11-13",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/noapp/event/roller-derby-live-2027-frannz-club-22412196",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-09"
-  },
-  {
     "id": 1646576287,
     "title": "SCHILLER",
     "date": "2027-11-13",
@@ -40670,6 +40969,19 @@
       "land": "Königreich Dänemark",
       "spotify": "https://open.spotify.com/artist/1rKrEdI6GKirxWHxIUPYms"
     }
+  },
+  {
+    "id": 2028584893,
+    "title": "Roller Derby",
+    "date": "2027-11-13",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/noapp/event/roller-derby-live-2027-frannz-club-22412196",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-09"
   },
   {
     "id": 1398623951,
@@ -41263,19 +41575,6 @@
     }
   },
   {
-    "id": 416343059,
-    "title": "Wylhelm",
-    "date": "2027-11-24",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://frannz.eu/",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-10"
-  },
-  {
     "id": 834072599,
     "title": "Tophouse",
     "date": "2027-11-24",
@@ -41320,6 +41619,19 @@
     "spotifyUrl": "",
     "source": "waschhaus",
     "addedAt": "2026-11-06"
+  },
+  {
+    "id": 416343059,
+    "title": "Wylhelm",
+    "date": "2027-11-24",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://frannz.eu/",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-10"
   },
   {
     "id": 1619488195,
@@ -41374,19 +41686,6 @@
     "addedAt": "2026-12-09"
   },
   {
-    "id": 580713103,
-    "title": "Alexander Knappe",
-    "date": "2027-11-25",
-    "time": "20:00",
-    "locationId": 6,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.eventim.de/event/knappe-blick-zurueck-nach-vorn-tour-2027-frannz-club-22518407/?affiliate=TUG",
-    "spotifyUrl": "",
-    "source": "frannz",
-    "addedAt": "2026-12-23"
-  },
-  {
     "id": 436896358,
     "title": "RE6CE",
     "date": "2027-11-25",
@@ -41438,6 +41737,19 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/6xyJPaGMOPyGyVlqAU2GqE"
     }
+  },
+  {
+    "id": 580713103,
+    "title": "Alexander Knappe",
+    "date": "2027-11-25",
+    "time": "20:00",
+    "locationId": 6,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.eventim.de/event/knappe-blick-zurueck-nach-vorn-tour-2027-frannz-club-22518407/?affiliate=TUG",
+    "spotifyUrl": "",
+    "source": "frannz",
+    "addedAt": "2026-12-23"
   },
   {
     "id": 238983576,
