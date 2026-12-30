@@ -920,25 +920,12 @@ async function scrapeHornsErben() {
         const href  = link.attr('href') || 'https://horns-erben.de/veranstaltungen/'
         if (!title || title.length < 2) return
 
-        // Datum + Zeit: "18. März / 19:30 - 22:00"
-        const dateText = $(el).text()
-        const dateMatch = dateText.match(/(\d{1,2})\.\s+(Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\s+\/\s+(\d{2}):(\d{2})/)
-        if (!dateMatch) return
-
-        const monthMap = {
-          'Januar':'01','Februar':'02','März':'03','April':'04','Mai':'05','Juni':'06',
-          'Juli':'07','August':'08','September':'09','Oktober':'10','November':'11','Dezember':'12'
-        }
-        const day   = String(dateMatch[1]).padStart(2, '0')
-        const month = monthMap[dateMatch[2]]
-        const now   = new Date()
-        const year  = parseInt(month) < now.getMonth() + 1 - 1
-          ? now.getFullYear() + 1
-          : now.getFullYear()
-        const date  = `${year}-${month}-${day}`
+        // Datum aus <time datetime="YYYY-MM-DD">, Zeit aus "31. Dezember 2026 / 21:00" (The Events Calendar)
+        const date = $(el).find('time[datetime]').first().attr('datetime') || ''
+        const timeMatch = $(el).find('.tribe-event-date-start').first().text().match(/(\d{1,2}):(\d{2})/)
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return
         if (date < today()) return
-
-        const time = `${dateMatch[3]}:${dateMatch[4]}`
+        const time = timeMatch ? `${timeMatch[1].padStart(2, '0')}:${timeMatch[2]}` : '20:00'
 
         const key = date + title
         if (seen.has(key)) return
