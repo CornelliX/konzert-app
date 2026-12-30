@@ -98,26 +98,6 @@
     }
   },
   {
-    "id": 1374513105,
-    "title": "LaFee",
-    "date": "2026-12-30",
-    "time": "19:30",
-    "locationId": 33,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.uber-eats-music-hall.de/events/detail/lafee/2026-12-30-1930",
-    "spotifyUrl": "",
-    "source": "ubereatsmusichall",
-    "addedAt": "2026-08-17",
-    "bandInfo": {
-      "genre": "Rock · Pop",
-      "text": "LaFee ist eine deutsche Pop-Rock-Sängerin und Schauspielerin.",
-      "wiki": "https://de.wikipedia.org/wiki/LaFee",
-      "land": "Deutschland",
-      "spotify": "https://open.spotify.com/artist/3qhf2c1F1pN57xQ6cqoBwI"
-    }
-  },
-  {
     "id": 1107938547,
     "title": "Corrupted Blood",
     "date": "2026-12-30",
@@ -489,19 +469,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 886720070,
-    "title": "Baile Trama NYE – Lark & Fitzroy",
-    "date": "2026-12-31",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/baile-trama-nye/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-18"
-  },
-  {
     "id": 2105140934,
     "title": "Zig Zag Silvesterparty - Mike Russells Funky Soul Kitchen",
     "date": "2026-12-31",
@@ -675,6 +642,19 @@
     "spotifyUrl": "",
     "source": "dunckerclub",
     "addedAt": "2026-11-15"
+  },
+  {
+    "id": 886720070,
+    "title": "Baile Trama NYE – Lark & Fitzroy",
+    "date": "2026-12-31",
+    "time": "23:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/baile-trama-nye/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-18"
   },
   {
     "id": 19849317,
@@ -1175,6 +1155,19 @@
     "spotifyUrl": "",
     "source": "madameclaude",
     "addedAt": "2026-11-28"
+  },
+  {
+    "id": 227547608,
+    "title": "Dark Mønday",
+    "date": "2027-01-04",
+    "time": "21:00",
+    "locationId": 61,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://www.dunckerclub.de/start.html",
+    "spotifyUrl": "",
+    "source": "dunckerclub",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 1547531016,
@@ -5756,6 +5749,19 @@
     }
   },
   {
+    "id": 1538622104,
+    "title": "a night and a day double ep release party",
+    "date": "2027-01-22",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/a-night-and-a-day-double-ep-release-party/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-12-03"
+  },
+  {
     "id": 729928213,
     "title": "Dramatist + Gebrüder Manns",
     "date": "2027-01-22",
@@ -5872,19 +5878,6 @@
     "spotifyUrl": "",
     "source": "kesselhaus",
     "addedAt": "2026-12-30"
-  },
-  {
-    "id": 1538622104,
-    "title": "a night and a day double ep release party",
-    "date": "2027-01-22",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "party",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/a-night-and-a-day-double-ep-release-party/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-12-03"
   },
   {
     "id": 292722905,
@@ -6194,6 +6187,26 @@
     }
   },
   {
+    "id": 24615471,
+    "title": "Sainte Vie",
+    "date": "2027-01-23",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/sainte-vie/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Deep House · Downtempo · Electronic",
+      "text": "Musiker*in aus Ciudad de México.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/30oVwXZSlElygdNpcUIFBk"
+    }
+  },
+  {
     "id": 415838349,
     "title": "Hellzel + Crashpad + Tough Mother",
     "date": "2027-01-23",
@@ -6382,26 +6395,6 @@
     "spotifyUrl": "",
     "source": "columbiahalle",
     "addedAt": "2026-12-16"
-  },
-  {
-    "id": 24615471,
-    "title": "Sainte Vie",
-    "date": "2027-01-23",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/sainte-vie/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Deep House · Downtempo · Electronic",
-      "text": "Musiker*in aus Ciudad de México.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/30oVwXZSlElygdNpcUIFBk"
-    }
   },
   {
     "id": 931200945,
@@ -10373,6 +10366,25 @@
     }
   },
   {
+    "id": 2082460779,
+    "title": "Iskander Moon",
+    "date": "2027-02-06",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/iskander-moon-2/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Singer-Songwriter · Folk · Indie Pop",
+      "text": "Musiker*in aus Zelzate.",
+      "wiki": "",
+      "land": ""
+    }
+  },
+  {
     "id": 1615464839,
     "title": "Dope Purple",
     "date": "2027-02-06",
@@ -10635,25 +10647,6 @@
       "wiki": "",
       "land": "Taiwan",
       "spotify": ""
-    }
-  },
-  {
-    "id": 2082460779,
-    "title": "Iskander Moon",
-    "date": "2027-02-06",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/iskander-moon-2/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Singer-Songwriter · Folk · Indie Pop",
-      "text": "Musiker*in aus Zelzate.",
-      "wiki": "",
-      "land": ""
     }
   },
   {
@@ -11483,6 +11476,19 @@
     "addedAt": "2026-12-03"
   },
   {
+    "id": 635696612,
+    "title": "ELI",
+    "date": "2027-02-10",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/eli/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-02"
+  },
+  {
     "id": 1492859984,
     "title": "Quizcarraldo",
     "date": "2027-02-10",
@@ -11654,19 +11660,6 @@
     "addedAt": "2026-12-20"
   },
   {
-    "id": 635696612,
-    "title": "ELI",
-    "date": "2027-02-10",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/eli/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-02"
-  },
-  {
     "id": 2082193998,
     "title": "Lutzilla",
     "date": "2027-02-10",
@@ -11757,6 +11750,19 @@
     "spotifyUrl": "",
     "source": "badehaus",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": 505682449,
+    "title": "Oscar Lindsey",
+    "date": "2027-02-11",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/oscar-lindsey/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-02"
   },
   {
     "id": 1030450557,
@@ -11967,19 +11973,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/0quqEXdtbPoN1TMUnrCB2R"
     }
-  },
-  {
-    "id": 505682449,
-    "title": "Oscar Lindsey",
-    "date": "2027-02-11",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/oscar-lindsey/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-02"
   },
   {
     "id": 646243377,
@@ -16591,6 +16584,26 @@
     "addedAt": "2026-11-20"
   },
   {
+    "id": 1703090844,
+    "title": "NEØV",
+    "date": "2027-02-26",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/neov/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Dream Pop · Indie Pop",
+      "text": "Band aus Juankoski, gegründet 2012.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/6TgS8LDntw71vz2Wf7TJ8h"
+    }
+  },
+  {
     "id": 1445918134,
     "title": "Mad Foxes",
     "date": "2027-02-26",
@@ -16900,26 +16913,6 @@
     }
   },
   {
-    "id": 1703090844,
-    "title": "NEØV",
-    "date": "2027-02-26",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/neov/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Dream Pop · Indie Pop",
-      "text": "Band aus Juankoski, gegründet 2012.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/6TgS8LDntw71vz2Wf7TJ8h"
-    }
-  },
-  {
     "id": 1124501356,
     "title": "Jazzclub live: HYMN | Maxine Troglauer",
     "date": "2027-02-26",
@@ -17123,6 +17116,26 @@
     }
   },
   {
+    "id": 1520423851,
+    "title": "LEILA – 20 SOMETHING CLUB TOUR",
+    "date": "2027-02-27",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/leila-20-something-club-tour/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-02",
+    "bandInfo": {
+      "genre": "Trip-Hop · Electronic · Ambient",
+      "text": "Musiker*in aus Tehran.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/77uSxZ20fMeBEI804UuGX8"
+    }
+  },
+  {
     "id": 1359785350,
     "title": "Blues Bumps Festival",
     "date": "2027-02-27",
@@ -17279,26 +17292,6 @@
       "wiki": "https://de.wikipedia.org/wiki/Trentem%C3%B8ller",
       "land": "Königreich Dänemark",
       "spotify": "https://open.spotify.com/artist/4O71i7ke5iIBX6RNSFoZbS"
-    }
-  },
-  {
-    "id": 1520423851,
-    "title": "LEILA – 20 SOMETHING CLUB TOUR",
-    "date": "2027-02-27",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/leila-20-something-club-tour/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-02",
-    "bandInfo": {
-      "genre": "Trip-Hop · Electronic · Ambient",
-      "text": "Musiker*in aus Tehran.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/77uSxZ20fMeBEI804UuGX8"
     }
   },
   {
@@ -17886,6 +17879,19 @@
     }
   },
   {
+    "id": 2011287633,
+    "title": "Wishy",
+    "date": "2027-03-03",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/wishy/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-12-03"
+  },
+  {
     "id": 1545071978,
     "title": "THE NEXT MOVEMENT",
     "date": "2027-03-03",
@@ -18042,19 +18048,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/6u8KyY2rfBGDtDejRJ9JaQ"
     }
-  },
-  {
-    "id": 2011287633,
-    "title": "Wishy",
-    "date": "2027-03-03",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/wishy/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-12-03"
   },
   {
     "id": 2117248853,
@@ -18675,6 +18668,19 @@
     }
   },
   {
+    "id": 318448215,
+    "title": "MERLIN STORM",
+    "date": "2027-03-05",
+    "time": "20:00",
+    "locationId": 24,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://www.berghain.berlin/de/event/82297/",
+    "spotifyUrl": "",
+    "source": "kantine",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": 1265457828,
     "title": "LENA & LINUS",
     "date": "2027-03-05",
@@ -19269,6 +19275,19 @@
       "land": "",
       "spotify": "https://open.spotify.com/artist/2qBsB4qXCLciWT8DMSyXD7"
     }
+  },
+  {
+    "id": 1982691023,
+    "title": "Move iT! - die 90er Party",
+    "date": "2027-03-06",
+    "time": "22:00",
+    "locationId": 29,
+    "type": "party",
+    "description": "",
+    "ticketUrl": "https://www.kesselhaus.net/de/calendar/-P7MT3KULtmQ9yM6uysH",
+    "spotifyUrl": "",
+    "source": "kesselhaus",
+    "addedAt": "2026-12-30"
   },
   {
     "id": 1359861101,
@@ -22647,6 +22666,19 @@
     }
   },
   {
+    "id": 106844581,
+    "title": "EALA",
+    "date": "2027-03-19",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/eala/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-06"
+  },
+  {
     "id": 665231066,
     "title": "Tash Sultana",
     "date": "2027-03-19",
@@ -22864,19 +22896,6 @@
     "addedAt": "2026-11-02"
   },
   {
-    "id": 106844581,
-    "title": "EALA",
-    "date": "2027-03-19",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/eala/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-06"
-  },
-  {
     "id": 353183696,
     "title": "ZIG ZAG HALL: Stella Cole",
     "date": "2027-03-19",
@@ -23030,6 +23049,26 @@
       "wiki": "",
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/7mi56yFiPlaLW2PtsZnoWF"
+    }
+  },
+  {
+    "id": 632181546,
+    "title": "Finn Forster",
+    "date": "2027-03-20",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/finn-forster/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-06",
+    "bandInfo": {
+      "genre": "Singer-Songwriter:innen",
+      "text": "",
+      "wiki": "",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/5wNzkW6AOF8pl4tCuPdVZh"
     }
   },
   {
@@ -23200,26 +23239,6 @@
       "wiki": "https://de.wikipedia.org/wiki/April_Art",
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/5SIU6vqESwt2muetzRSX7f"
-    }
-  },
-  {
-    "id": 632181546,
-    "title": "Finn Forster",
-    "date": "2027-03-20",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/finn-forster/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-06",
-    "bandInfo": {
-      "genre": "Singer-Songwriter:innen",
-      "text": "",
-      "wiki": "",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/5wNzkW6AOF8pl4tCuPdVZh"
     }
   },
   {
@@ -23897,6 +23916,26 @@
     "addedAt": "2026-12-20"
   },
   {
+    "id": 1442001849,
+    "title": "Sofie Birch",
+    "date": "2027-03-25",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/sofie-birch/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-07",
+    "bandInfo": {
+      "genre": "Ambient · Drone · Free Folk",
+      "text": "",
+      "wiki": "",
+      "land": "Dänemark",
+      "spotify": "https://open.spotify.com/artist/6kEyGr2dFnzcKGxpHmnJnn"
+    }
+  },
+  {
     "id": 564785865,
     "title": "Michael Schenker Group",
     "date": "2027-03-25",
@@ -24040,26 +24079,6 @@
     "spotifyUrl": "",
     "source": "cassiopeia",
     "addedAt": "2026-12-20"
-  },
-  {
-    "id": 1442001849,
-    "title": "Sofie Birch",
-    "date": "2027-03-25",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/sofie-birch/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-07",
-    "bandInfo": {
-      "genre": "Ambient · Drone · Free Folk",
-      "text": "",
-      "wiki": "",
-      "land": "Dänemark",
-      "spotify": "https://open.spotify.com/artist/6kEyGr2dFnzcKGxpHmnJnn"
-    }
   },
   {
     "id": 1238942276,
@@ -24278,6 +24297,19 @@
     "addedAt": "2026-10-07"
   },
   {
+    "id": 1731409997,
+    "title": "Tempers",
+    "date": "2027-03-27",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/tempers/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-12-16"
+  },
+  {
     "id": 1091225784,
     "title": "Frack & Spitzenhöschen #19",
     "date": "2027-03-27",
@@ -24374,19 +24406,6 @@
       "land": "Deutschland",
       "spotify": "https://open.spotify.com/artist/215Kid3OrwPnoRKyp9yZ0z"
     }
-  },
-  {
-    "id": 1731409997,
-    "title": "Tempers",
-    "date": "2027-03-27",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/tempers/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-12-16"
   },
   {
     "id": 446579520,
@@ -24673,6 +24692,26 @@
     }
   },
   {
+    "id": 520600043,
+    "title": "Honahlei",
+    "date": "2027-03-30",
+    "time": "19:30",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/honahlei/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-07",
+    "bandInfo": {
+      "genre": "Singer-Songwriter:innen",
+      "text": "Band, gegründet 2024.",
+      "wiki": "",
+      "land": "",
+      "spotify": "https://open.spotify.com/artist/7MDlzyZFI4z01Tnyblyhwy"
+    }
+  },
+  {
     "id": 1010380366,
     "title": "Mallory Knox",
     "date": "2027-03-30",
@@ -24756,26 +24795,6 @@
       "wiki": "",
       "land": "",
       "spotify": "https://open.spotify.com/artist/0JXwYf8x27ZfMO2gGuh6HO"
-    }
-  },
-  {
-    "id": 520600043,
-    "title": "Honahlei",
-    "date": "2027-03-30",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/honahlei/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-07",
-    "bandInfo": {
-      "genre": "Singer-Songwriter:innen",
-      "text": "Band, gegründet 2024.",
-      "wiki": "",
-      "land": "",
-      "spotify": "https://open.spotify.com/artist/7MDlzyZFI4z01Tnyblyhwy"
     }
   },
   {
@@ -25279,6 +25298,19 @@
     "addedAt": "2026-10-21"
   },
   {
+    "id": 66991773,
+    "title": "Fright Years",
+    "date": "2027-04-02",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/fright-years/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-08"
+  },
+  {
     "id": 102750298,
     "title": "ACID ARAB live @ HUXLEYS",
     "date": "2027-04-02",
@@ -25448,19 +25480,6 @@
     "ticketUrl": "https://hole-berlin.de/event/2027-04-02-deadline/",
     "spotifyUrl": "",
     "addedAt": "2026-10-14"
-  },
-  {
-    "id": 66991773,
-    "title": "Fright Years",
-    "date": "2027-04-02",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/fright-years/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-08"
   },
   {
     "id": 1354475027,
@@ -26625,6 +26644,19 @@
     }
   },
   {
+    "id": 1205903634,
+    "title": "HAQAT & CAZAL",
+    "date": "2027-04-09",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/haqat-cazal/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-11"
+  },
+  {
     "id": 2109286448,
     "title": "Comedyflash (Show 1)",
     "date": "2027-04-09",
@@ -26837,19 +26869,6 @@
     "addedAt": "2026-12-16"
   },
   {
-    "id": 1205903634,
-    "title": "HAQAT & CAZAL",
-    "date": "2027-04-09",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/haqat-cazal/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-11"
-  },
-  {
     "id": 431188216,
     "title": "die ärzte",
     "date": "2027-04-09",
@@ -26952,6 +26971,26 @@
     "spotifyUrl": "",
     "source": "cassiopeia",
     "addedAt": "2026-12-20"
+  },
+  {
+    "id": 637780692,
+    "title": "Dressed Like Boys",
+    "date": "2027-04-10",
+    "time": "18:30",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/dressed-like-boys/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-15",
+    "bandInfo": {
+      "genre": "Indie Pop · Indie",
+      "text": "Band, gegründet 2023.",
+      "wiki": "",
+      "land": "Belgien",
+      "spotify": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
+    }
   },
   {
     "id": 890201865,
@@ -27216,26 +27255,6 @@
       "wiki": "",
       "land": "Rumänien",
       "spotify": "https://open.spotify.com/artist/1mt59DYWCzi39PbAM6QdLT"
-    }
-  },
-  {
-    "id": 637780692,
-    "title": "Dressed Like Boys",
-    "date": "2027-04-10",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/dressed-like-boys/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-15",
-    "bandInfo": {
-      "genre": "Indie Pop · Indie",
-      "text": "Band, gegründet 2023.",
-      "wiki": "",
-      "land": "Belgien",
-      "spotify": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
     }
   },
   {
@@ -29175,6 +29194,26 @@
     }
   },
   {
+    "id": 348069788,
+    "title": "Prima Queen",
+    "date": "2027-04-19",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/prima-queen-2/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-18",
+    "bandInfo": {
+      "genre": "Indie Pop · Indie Rock · Indie",
+      "text": "",
+      "wiki": "",
+      "land": "Großbritannien",
+      "spotify": "https://open.spotify.com/artist/52fhNGn51RhUvjlapHT5T2"
+    }
+  },
+  {
     "id": 522551879,
     "title": "TILAR",
     "date": "2027-04-19",
@@ -29297,26 +29336,6 @@
       "text": "Jack Kays is an American musician and singer-songwriter from Cincinnati, Ohio.",
       "wiki": "https://en.wikipedia.org/wiki/Jack_Kays",
       "spotify": "https://open.spotify.com/artist/24qqDoA4BBXVnPOdHBjT54"
-    }
-  },
-  {
-    "id": 348069788,
-    "title": "Prima Queen",
-    "date": "2027-04-19",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/prima-queen-2/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-18",
-    "bandInfo": {
-      "genre": "Indie Pop · Indie Rock · Indie",
-      "text": "",
-      "wiki": "",
-      "land": "Großbritannien",
-      "spotify": "https://open.spotify.com/artist/52fhNGn51RhUvjlapHT5T2"
     }
   },
   {
@@ -29637,6 +29656,19 @@
     "addedAt": "2026-08-17"
   },
   {
+    "id": 1061259801,
+    "title": "Tom River",
+    "date": "2027-04-22",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/tom-river/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-20"
+  },
+  {
     "id": 830602319,
     "title": "Freundinnen müsste man sein",
     "date": "2027-04-22",
@@ -29826,19 +29858,6 @@
       "land": "",
       "spotify": "https://open.spotify.com/artist/21H6paZGGR6dQpVmAqbdzV"
     }
-  },
-  {
-    "id": 1061259801,
-    "title": "Tom River",
-    "date": "2027-04-22",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/tom-river/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-20"
   },
   {
     "id": 1314741327,
@@ -31186,6 +31205,19 @@
     }
   },
   {
+    "id": 435767289,
+    "title": "Felipe Baldomir",
+    "date": "2027-04-30",
+    "time": "19:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/felipe-baldomir/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-20"
+  },
+  {
     "id": 330250824,
     "title": "BREAKDOWN OF SANITY + Support: DALI",
     "date": "2027-04-30",
@@ -31288,19 +31320,6 @@
     "ticketUrl": "https://metropol-berlin.de/event/2027-04-30-dave-hills-slade/",
     "spotifyUrl": "",
     "addedAt": "2026-12-20"
-  },
-  {
-    "id": 435767289,
-    "title": "Felipe Baldomir",
-    "date": "2027-04-30",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/felipe-baldomir/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-20"
   },
   {
     "id": 1047003357,
@@ -32454,6 +32473,19 @@
     "addedAt": "2026-12-16"
   },
   {
+    "id": 548040159,
+    "title": "Momcore",
+    "date": "2027-05-09",
+    "time": "15:00",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/momcore/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-28"
+  },
+  {
     "id": 343400205,
     "title": "PSYCHO-FRAME & NO CURE",
     "date": "2027-05-09",
@@ -32603,19 +32635,6 @@
     "spotifyUrl": "",
     "source": "cassiopeia",
     "addedAt": "2026-12-20"
-  },
-  {
-    "id": 548040159,
-    "title": "Momcore",
-    "date": "2027-05-09",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/momcore/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-28"
   },
   {
     "id": 1220622850,
@@ -36558,6 +36577,26 @@
     "addedAt": "2026-12-16"
   },
   {
+    "id": 63189601,
+    "title": "Mike Love",
+    "date": "2027-07-29",
+    "time": "19:30",
+    "locationId": 39,
+    "type": "konzert",
+    "description": "",
+    "ticketUrl": "https://larkberlin.com/event/mike-love-2/",
+    "spotifyUrl": "",
+    "source": "lark",
+    "addedAt": "2026-11-25",
+    "bandInfo": {
+      "genre": "Pop · Rock · Surf",
+      "text": "Michael Edward „Mike“ Love ist ein US-amerikanischer Musiker.",
+      "wiki": "https://de.wikipedia.org/wiki/Mike_Love",
+      "land": "USA",
+      "spotify": "https://open.spotify.com/artist/7lIlJTlWaSIBTMJxpIvd8f"
+    }
+  },
+  {
     "id": 1499832787,
     "title": "JOHN BUSH",
     "date": "2027-07-29",
@@ -36575,26 +36614,6 @@
       "wiki": "https://de.wikipedia.org/wiki/John_Bush_(Musiker)",
       "land": "USA",
       "spotify": "https://open.spotify.com/artist/4bKtCAuiawng7u01bT0ElG"
-    }
-  },
-  {
-    "id": 63189601,
-    "title": "Mike Love",
-    "date": "2027-07-29",
-    "time": "20:00",
-    "locationId": 39,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://larkberlin.com/event/mike-love-2/",
-    "spotifyUrl": "",
-    "source": "lark",
-    "addedAt": "2026-11-25",
-    "bandInfo": {
-      "genre": "Pop · Rock · Surf",
-      "text": "Michael Edward „Mike“ Love ist ein US-amerikanischer Musiker.",
-      "wiki": "https://de.wikipedia.org/wiki/Mike_Love",
-      "land": "USA",
-      "spotify": "https://open.spotify.com/artist/7lIlJTlWaSIBTMJxpIvd8f"
     }
   },
   {
@@ -41057,19 +41076,6 @@
       "land": "Kanada",
       "spotify": "https://open.spotify.com/artist/3HR1xtIsUefdFnkI1XHgeA"
     }
-  },
-  {
-    "id": 1572213070,
-    "title": "Oswald",
-    "date": "2027-11-20",
-    "time": "20:00",
-    "locationId": 29,
-    "type": "konzert",
-    "description": "",
-    "ticketUrl": "https://www.kesselhaus.net/de/calendar/-OqAiMZ-_uoRuoI0OUKN",
-    "spotifyUrl": "",
-    "source": "kesselhaus",
-    "addedAt": "2026-12-30"
   },
   {
     "id": 2100498792,
