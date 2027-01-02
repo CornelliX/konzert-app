@@ -6,6 +6,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **LiveLords** (written LIVELORDS in the in-app header logo; formerly "LE.BE LIVE") is a PWA concert and club event discovery app for Berlin and Leipzig. It combines a Vite-based frontend, a Node.js multi-venue scraper, and Supabase for auth/bookmarks.
 
+## Arbeitsweise (Cloud / Handy)
+
+Das Projekt wird als Claude-Projekt geführt, kleine Updates kommen oft vom Handy. Antworten auf Deutsch.
+
+- **Jeder Push auf `main` geht live** (`deploy.yml`: Scrape, Build, GitHub Pages, ca. 8 Min.). Änderungen deshalb auf einem eigenen Branch ab aktuellem `main` machen und erst nach ausdrücklichem Ja in `main` übernehmen. Ein Pull Request nur auf Wunsch.
+- **Vor dem Ja zeigen:** `npm run build` muss fehlerfrei laufen. Bei sichtbaren Änderungen `npx vite preview --port 4173` starten, `http://localhost:4173/konzert-app/` mit Playwright (iPhone-Profil, `serviceWorkers: 'block'`, ca. 8 s warten wegen des C64-Intros) aufnehmen und den Screenshot schicken.
+- **Nach dem Veröffentlichen:** den Lauf von "Deploy & Scrape" abwarten und das Ergebnis melden.
+- **Scraper:** Die Venue-Seiten sind in der Cloud-Umgebung gesperrt. Scraper-Änderungen über den Workflow "Scraper-Check" (`workflow_dispatch`) auf dem Branch testen. `events.json` und `band-cache.json` pflegt die CI: nicht von Hand committen.
+- **Supabase:** Die Datenbank ist die echte mit Nutzerdaten, eine Testdatenbank gibt es nicht. Schema- oder Datenänderungen nur nach Rücksprache, neues SQL zusätzlich unter `supabase/` ablegen.
+- **Nichts ohne Rücksprache löschen** (Dateien, Inhalte, Daten, Branches).
+- **Projekt-Log:** Jede nennenswerte Änderung oder Entscheidung kurz in `docs/projekt-log.md` eintragen (neueste oben), im selben Commit. Der Obsidian-Vault ist aus der Cloud nicht erreichbar, das Log ist die Vorlage dafür. Das Repository ist öffentlich: keine privaten Angaben, keine Schlüssel.
+
 ## Commands
 
 ```bash
